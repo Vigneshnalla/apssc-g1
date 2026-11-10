@@ -1,0 +1,145 @@
+# Pushyabhuti Dynasty and Harshavardhana – Corrected PYQ Notes
+
+I've corrected your points, fixed spelling mistakes and added important distinctions for APPSC Group 2. I've also marked facts that are commonly confused in MCQs.
+
+## 1. Pushyabhuti Dynasty – General information
+
+| Topic           | Correct information                                |
+| --------------- | -------------------------------------------------- |
+| Dynasty         | Pushyabhuti dynasty (also called Vardhana dynasty) |
+| Founder         | Pushyabhuti                                        |
+| First capital   | Thaneshwar (Thanesar), in present-day Haryana      |
+| Second capital  | Kannauj                                            |
+| Important ruler | Harshavardhana                                     |
+| Harsha's reign  | 606–647 CE                                         |
+| Main language   | Sanskrit                                           |
+
+## 2. Harshavardhana – Family and rule
+
+| Topic   | Correct information                 |
+| ------- | ----------------------------------- |
+| Father  | Prabhakaravardhana                  |
+| Brother | Rajyavardhana                       |
+| Sister  | Rajyashri                           |
+| Reign   | 606–647 CE                          |
+| Capital | Initially Thaneshwar; later Kannauj |
+| Empire  | A large part of northern India      |
+
+- Harshavardhana became ruler after the death of his brother Rajyavardhana.
+- He expanded his kingdom across much of northern India.
+- His expansion towards the Deccan was stopped by Pulakeshin II.
+
+## 3. Harshavardhana and Pulakeshin II
+
+Important PYQ
+
+- Harshavardhana was defeated by Pulakeshin II, the Chalukya ruler.
+- The conflict took place near the Narmada River.
+- The Narmada became the boundary between Harsha's northern empire and Pulakeshin II's southern sphere of influence.
+- This victory is recorded in the Aihole inscription.
+
+## 4. Literature and authors
+
+| Book / Work   | Author         |
+| ------------- | -------------- |
+| Harshacharita | Banabhatta     |
+| Kadambari     | Banabhatta     |
+| Ratnavali     | Harshavardhana |
+| Priyadarshika | Harshavardhana |
+| Nagananda     | Harshavardhana |
+
+- Banabhatta was Harsha's court poet.
+- Harshacharita is a biography of Harshavardhana written by Banabhatta.
+- Harshavardhana himself was also a writer.
+
+## 5. Religion
+
+- Harshavardhana initially followed Shaivism (worship of Lord Shiva).
+- Later, he became a great patron of Mahayana Buddhism.
+- He supported other religions as well.
+- He patronised Buddhist scholars and monasteries.
+
+Important: For MCQs, Harsha is commonly associated with Mahayana Buddhism, but don't assume he followed only Buddhism throughout his life.
+
+## 6. Chinese traveller – Hiuen Tsang
+
+| Topic              | Correct information                               |
+| ------------------ | ------------------------------------------------- |
+| Name               | Hiuen Tsang (Xuanzang)                            |
+| Country            | China                                             |
+| Period of visit    | During Harshavardhana's reign                     |
+| Religion           | Buddhist                                          |
+| Purpose            | To study Buddhism and collect Buddhist scriptures |
+| Famous description | Sometimes called the Prince of Pilgrims           |
+| Book               | Si-Yu-Ki (Records of the Western World)           |
+
+- Hiuen Tsang visited India during Harsha's reign.
+- Harsha welcomed him and honoured him.
+- He attended the religious assembly organised by Harsha at Kannauj.
+
+## 7. Religious assemblies
+
+| Place              | Important information                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------- |
+| Kannauj            | Harsha organised a grand religious assembly in honour of Mahayana Buddhism; Hiuen Tsang participated |
+| Prayag (Allahabad) | Harsha held a religious and charitable assembly every five years                                     |
+
+Remember:
+
+- Kannauj → Religious assembly associated with Hiuen Tsang and Mahayana Buddhism.
+- Prayag → Five-yearly religious and charitable assembly, also known as the Mahamoksha Parishad.
+
+## 8. Important inscriptions
+
+Aihole inscription
+
+- Associated with Chalukya ruler Pulakeshin II.
+- Written by Ravikirti.
+- Composed in Sanskrit.
+- Records the military achievements of Pulakeshin II, including his victory over Harshavardhana near the Narmada River.
+- Dated to 634 CE.
+
+## 9. Important titles and descriptions
+
+- Harshavardhana is sometimes described as the last great Hindu emperor of northern India.
+- This is a traditional historical description, not a universally accepted historical title.
+
+## 10. Bhadra Vihara – Kannauj
+
+Important PYQ
+
+Your point is correct.
+
+- Bhadra Vihara was a Buddhist monastery at Kannauj.
+- Hiuen Tsang stayed there for approximately three months.
+- He studied Buddhist texts under the teacher Viryasena.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://ignca.gov.in\&sz=32)
+
+  IGNCA+1
+
+## Quick revision – Important one-line questions
+
+| Question                                          | Answer                              |
+| ------------------------------------------------- | ----------------------------------- |
+| Founder of Pushyabhuti dynasty                    | Pushyabhuti                         |
+| Harshavardhana's reign                            | 606–647 CE                          |
+| Father of Harsha                                  | Prabhakaravardhana                  |
+| Court poet of Harsha                              | Banabhatta                          |
+| Biography of Harsha                               | Harshacharita                       |
+| Author of Kadambari                               | Banabhatta                          |
+| Harsha's first capital                            | Thaneshwar                          |
+| Harsha's second capital                           | Kannauj                             |
+| Who defeated Harsha?                              | Pulakeshin II                       |
+| River where Harsha was defeated                   | Narmada                             |
+| Chinese pilgrim during Harsha's reign             | Hiuen Tsang                         |
+| Hiuen Tsang's book                                | Si-Yu-Ki                            |
+| Harsha's religion/patronage                       | Mahayana Buddhism (later patron)    |
+| Five-yearly assembly                              | Prayag                              |
+| Religious assembly in honour of Mahayana Buddhism | Kannauj                             |
+| Buddhist monastery at Kannauj                     | Bhadra Vihara                       |
+| Inscription recording Pulakeshin II's victory     | Aihole inscription                  |
+| Author of Aihole inscription                      | Ravikirti                           |
+| Plays written by Harsha                           | Ratnavali, Priyadarshika, Nagananda |
+
+One important distinction: The Kannauj assembly and Prayag assembly are two different events. Don't interchange them in the exam.
