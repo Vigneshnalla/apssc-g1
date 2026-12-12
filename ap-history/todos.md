@@ -1,0 +1,1 @@
+write social religious things in seperate
