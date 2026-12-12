@@ -2,7 +2,7 @@
 
 **Syllabus Covered:** *The Satavahanas: Socio-Economic and Religious Conditions, Literature, Art and Architecture.*
 
-## Satavahanas - 1sr - 3rd CE -  first south indian dynasty to controll the entire deccan and sway over magadha
+## Satavahanas - 1st - 3rd CE -  first south indian dynasty to control the entire deccan and sway over magadha
 
 they saved dakshinapatha from foreign invader
 - They emerged after the decline of Mauryan power in the Deccan.
@@ -10,7 +10,7 @@ they saved dakshinapatha from foreign invader
   **Mauryas → Shungas → Kanvas → Andhras / Satavahanas**
 **names -**
   - Satavahana: Used exclusively in inscriptions and coins (the rulers never called themselves "Andhras" in their own epigraphs or coins, instead using clan/family names like Satavahana-kula or Sadvahana).
-- Andhra: Used in the Puranas (such as the Matsya, Vayu, and Vishnu Puranas, which list them as Andhra-jatiyah or Andhra kings) as well as early Sanskrit literature like the Aitareya Brahmana. amd mpt ised satavajama
+- Andhra: Used in the Puranas (such as the Matsya, Vayu, and Vishnu Puranas, which list them as Andhra-jatiyah or Andhra kings) as well as early Sanskrit literature like the Aitareya Brahmana.
 - Andhrabhritya: Appears in some Puranic traditions (meaning either "servants of the Andhras"—indicating they were originally feudatories/officials under the Mauryas—or "Andhras who were servants"), and its exact historical meaning remains debated among historians.
 
 The **Aitareya Brahmana** mentions the **Andhras** alongside other communities - 
@@ -24,8 +24,7 @@ The **Aitareya Brahmana** mentions the **Andhras** alongside other communities -
 - The **Vayu Purana** tradition gives a shorter list, commonly reported as **17–19 rulers**. - 300yrs
 - Puranic accounts connect **Simuka** with the overthrow of • Vishnu & Bhagavata Puranas: Mention the dynasty's rise when Simuka overthrew Susarman, the last ruler of the Kanva dynasty (establishing the sequence: Mauryas → Shungas → Kanvas → Andhras).
 
-• If the question specifically says "conquered Magadha / Pataliputra" and includes Pulomavi I in the options (especially in APPSC Group 1/2 papers based on Telugu Akademi textbooks), B) Pulomavi I is the intended answer.
-• If the question asks simply "According to the Puranas, who founded the dynasty by killing Susarman?" (or if Pulomavi I is not in the options), choose D) Simuka.
+- Use Pulomavi I if asked who conquered Magadha/Pataliputra; use Simuka if asked who overthrew Susarman in the Puranic account.
 
 ### 1.5 Origin theories and archaeological evidence
 - Sukthankar = Bellary (Karnataka) (most frequently tested single name).
@@ -49,7 +48,7 @@ The **Aitareya Brahmana** mentions the **Andhras** alongside other communities -
 - His name appears in different forms in textual traditions:
 
 
-• B) Vayu Purana - sisuka , (Matsya Purana calls him Sisuka/Simuka; Vishnu Purana calls him Balipuchchaka).
+- Vayu Purana: Sisuka (Matsya Purana calls him Sisuka/Simuka; Vishnu Purana calls him Balipuchchaka).
 
 
 - His name also appears among the royal portrait labels at **Naneghat**.
@@ -69,7 +68,7 @@ The **Aitareya Brahmana** mentions the **Andhras** alongside other communities -
 
 - Satakarni I: First great imperial ruler of the Satavahana dynasty; expanded power across the Deccan and central India (Malwa/Vidisha).
 - Queen Naganika (Nayanika): Wife of Satakarni I and daughter of Maharathi Tranakayira (a powerful western Deccan feudatory); she issued the famous Naneghat Inscription (Pune district, Maharashtra) after his death.
- was contemporary to Kalinga ruler Kharavela, who sent an army to the west disregarding him?
+- Contemporary to Kalinga ruler Kharavela (Hathigumpha inscription mentions his army marching west up to the Kannabenna/Krishna river disregarding Satakarni I).
 - Titles (from Naneghat Inscription): Dakshinapathapati (Lord of the Deccan), Apratihata-chakra (One whose wheel of sovereignty is unobstructed), Vira, and Sura.
 - Vedic Sacrifices & Donations (Naneghat Record):
   - Performed two Ashvamedha (horse sacrifices for sovereignty), one Rajasuya (royal consecration), Agnyadheya, and Aptoryama sacrifices.
@@ -79,6 +78,13 @@ The **Aitareya Brahmana** mentions the **Andhras** alongside other communities -
 
 - Satakarni II: Longest-reigning Satavahana ruler (56 years according to the Matsya Purana); expanded Satavahana authority northward into Malwa and Vidisha (Madhya Pradesh).
 - Sanchi Gateways (Toranas): An inscription on the Southern Gateway of the Sanchi Stupa records a donation by Ananda, the foreman of artisans (Avesanin) of King Siri Satakarni (widely identified as Satakarni II).
+
+### 2.5 Hala (17th Ruler)
+
+- Hala was traditionally known by the title **Kavi-vatsala**.
+- **Gathasaptashati** (also called **Sattasai**) is traditionally associated with Hala and contains 700 verses in Maharashtri Prakrit.
+- **Gunadhya** is traditionally credited with **Brihatkatha**, written in Paisachi.
+- **Sarvavarman** is associated with **Katantra Vyakarana**, a Sanskrit grammar work.
 
 ### 2.6 Gautamiputra Satakarni (23rd Ruler)
 
@@ -133,9 +139,6 @@ Titles & Epithets (From Nasik Cave 3 Prasasti):
 - Myakadoni Inscription (Bellary District, Karnataka): Dated to his 8th regnal year, it records that a householder (Gahapati) named Samba excavated a tank in the village of Vepura, located inside the territorial division (Ahara) called Satavahanihara, which was governed by a military commander (Mahasenapati) named Skandanaga.
 - Historical Significance: Proves that by the end of Satavahana rule, military governors (Mahasenapati) replaced civil ministers (Amatya) in administering provinces—marking the feudalization and decline of the empire.
 
-Your Section 3 (3.1–3.4) is well-structured, but it still repeats several terms across prose and tables. For instance, Gulma, Gaulmika, Rajakam Kheta, Mahasenapati, Maharathi, Mahabhoja, Shreni, and Sartha are stated twice.
-Here is the tightened, zero-repetition version of Sections 3.1 to 3.4—everything is consolidated into clean tables with zero redundant prose so you can scan it in 60 seconds:
-
 ## 3. Administration, Guilds & Economic Organization
 
 ### 3.1 Territorial & Administrative Divisions
@@ -182,8 +185,6 @@ Here is the tightened, zero-repetition version of Sections 3.1 to 3.4—everythi
 | Kolika | Weaver |
 | Gandhika | Perfumer |
 | Gahapati (Grihapati) | Substantial householder or wealthy landowning farmer |
-
-Here is your tightened, zero-repetition version of Sections 3.5 to 3.9, cutting the redundant prose and keeping every single APPSC exam fact in one clean, scannable block:
 
 ### 3.4 Agriculture, Trade, Ports & Coinage
 
@@ -252,8 +253,6 @@ Kondapur (Sangareddy, Telangana), excavated by G. Yazdani, was a major Satavahan
 - **Prakrit** was the principal language used in many Satavahana inscriptions.
 - **Brahmi** was the script used in these inscriptions.
 - Sanskrit also developed as an important language of learning and literary composition.
-
-Here is your tightened, zero-repetition version of Section 5 (Literature, Art & Architecture)—since Hala, Gunadhya, Sarvavarman, and Kutuhala are already grouped under Section 2.5 (King Hala), Section 5.1 only needs a crisp language overview plus a quick summary table, followed by a clean, non-repetitive Art & Architecture block:
 
 ### 5.2 Amaravati School of Art & Mahachaitya
 
@@ -335,14 +334,5 @@ Here is your tightened, zero-repetition version of Section 5 (Literature, Art & 
 25. **Amaravati School of Art is famous for Buddhist limestone sculptures and narrative reliefs.**
 
 
-14. Who was the Pratihari (female door-keeper/chamberlain) who drafted/conveyed the royal order for Gautami Balasri's Nasik grant?
-• A) Lota
-• B) Bhattapalika
-• C) Naganika
-• D) Dakshamitra
-• Answer: A) Lota.
-
-Raja, Mahabhoja, Maharathi
-
-6. What were 'Deyameya' and 'Karukara' in Satavahana revenue terminology?
-• A) Agricultural land tax and tax on artisans/craftsmen
+26. **Lota** was the Pratihari (female door-keeper/chamberlain) who drafted or conveyed the royal order for Gautami Balasri's Nasik grant.
+27. **Deyameya** was the agricultural land tax, and **Karukara** was the tax on artisans/craftsmen.
