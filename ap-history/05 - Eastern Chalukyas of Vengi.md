@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- The Eastern Chalukyas of Vengi
+
+---
+
 • Pistapura (Pithapuram, Kakinada belt) — earliest base.
 • Vengi (Pedavegi, Eluru belt) — main seat that gave the dynasty its name.
 • Rajamahendravaram (Rajahmundry) — later center anchored to Rajaraja Narendra.

@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Role of Press and Newspapers in the Andhra Movement - Role of Library Movement and Folk and Tribal Culture
+
+---
+
 # APPSC Group 2 – Andhra History, Unit 4
 
 ## Press, Library Movement, Folk Culture and Tribal Culture

@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- The Vishnukundins
+
+---
+
 ## 1. Kings, rulers and political history
 
 **Q1. Who is considered the founder of the Vishnukundin dynasty?**

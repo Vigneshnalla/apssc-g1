@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Advent of Europeans - Trade centers - Andhra under the Company - 1857 Revolt and its Impact on Andhra - Establishment of British Rule
+
+---
+
 # **APPSC Group 2 – Modern Andhra History**
 
 ## **Final Consolidated Notes: Advent of Europeans, British Expansion, Company Administration and the Revolt of 1857**

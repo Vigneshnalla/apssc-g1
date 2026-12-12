@@ -1,3 +1,12 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Events leading to the formation of Andhra State 1953
+- Events leading to the Formation of Andhra Pradesh State - Visalandhra Mahasabha - States Reorganization Commission and its Recommendations - Gentlemen Agreement - Important Social and Cultural Events between 1956 to 2014.
+
+---
+
 # **APPSC Group 2 – Andhra History**
 
 ## **Unit 5: Formation of Andhra Pradesh and Important Social and Cultural Events (1956–2014)**
@@ -1227,7 +1236,7 @@ Telugu History+3
 5. **Andhra University's headquarters shifted to Visakhapatnam in 1929.**
 6. **The first Vishalandhra Mahasabha was established by Ayyadevara Kaleswara Rao in Vijayawada in November 1949.**
 7. **The first Vishalandhra Mahasabha meeting was held at Warangal in February 1950.**
-8. **The SRC was chaired by Syed Fazl A17.UNIT 5.MDli, with H.N. Kunzru and K.M. Panikkar as members.**
+8. **The SRC was chaired by Syed Fazl ALI.UNIT 5.MDli, with H.N. Kunzru and K.M. Panikkar as members.**
 9. **The SRC submitted its report on 30 September 1955.**
 10. **The SRC proposed a separate Telangana State initially, with a possible merger after a two-thirds majority.**
 11. **Potti Sriramulu began his fast on 19 October 1952 at Bulusu Sambamurti's residence in Madras.**

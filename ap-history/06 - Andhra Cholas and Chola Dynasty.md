@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Andhra Cholas: Society, Religion, Telugu Language, Art and Architecture
+
+---
+
 # CHOLA DYNASTY – COMPLETE CONSOLIDATED NOTES
 
 Chola Administration + Andhra Cholas | APPSC Group 2 Prelims

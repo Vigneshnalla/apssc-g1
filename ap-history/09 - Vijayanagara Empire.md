@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Various Major and minor dynasties that ruled Andhradesa between 11th and 16th centuries A.D.
+
+---
+
 # **Vijayanagara Empire (1336–1646 CE) – APPSC Group 2 Notes**
 
 ## **1. Foundation & Four Dynasties (Chronology & Rulers)**

@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Various Major and minor dynasties that ruled Andhradesa between 11th and 16th centuries A.D.
+
+---
+
 # **APPSC Group 2 – Medieval Andhra History**
 
 ## **Leftover Dynasties (Items 4–16)**

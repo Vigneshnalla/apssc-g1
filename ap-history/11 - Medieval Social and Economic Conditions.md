@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Socio-Religious and Economic Conditions
+
+---
+
 Yes. We can prepare the notes through **independent research**, even without good YouTube transcripts. I’ll use reliable historical and inscription-based sources, cross-check important dates, names and technical terms, and organise the material for **APPSC Group 2 objective questions**.
 
 I’ll keep the four headings and the crisp, one-line PYQ style you requested. I’ll also separate doubtful or disputed claims instead of presenting them as confirmed facts.The research already points to a strong foundation: **Cynthia Talbot’s academic study of medieval Andhra inscriptions** is especially useful because it reconstructs society from actual inscriptions rather than relying only on later descriptions. It covers the period around **1000–1650 CE**, including the Kakatiya and Vijayanagara eras.&#x20;

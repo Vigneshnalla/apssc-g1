@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- The Satavahanas
+
+---
+
 # SATAVAHANA DYNASTY
 
 1.1 Dynastic sequence

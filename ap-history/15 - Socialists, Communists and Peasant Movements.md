@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Role of Socialists - Communists - Anti-Zamindari and Kisan Movements - Growth of Nationalist Poetry, Revolutionary Literature, Nataka Samasthalu and Women Participation.
+
+---
+
 1. Socialists & Communists in Andhra (1930s–1940s)
 1.1 Andhra Socialist Party – 1934
 - The Andhra Socialist Party was established at Vijayawada in June 1934.

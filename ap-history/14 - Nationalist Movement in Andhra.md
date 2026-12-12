@@ -1,3 +1,13 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Growth of Nationalist Movement in Andhra between 1885 to 1947
+- Origin and Growth of Andhra Movement - Role of Andhra Mahasabhas - Prominent Leaders - Events leading to the formation of Andhra State 1953
+- Events leading to the Formation of Andhra Pradesh State - Visalandhra Mahasabha - States Reorganization Commission and its Recommendations - Gentlemen Agreement
+
+---
+
 You're right. You need **one complete set of notes**, not the earlier Andhra Movement notes followed by a separate Freedom Struggle section.
 
 Below is the merged master document, arranged chronologically from the early nationalist activities to the formation of Andhra Pradesh in 1956. Every movement is grouped with its leaders, causes, important events and results. Repeated information is combined, and there are no images.

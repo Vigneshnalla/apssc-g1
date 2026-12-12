@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- Socio-Cultural Awakening, Justice Party/Self Respect Movement
+
+---
+
 # **APPSC Group 2 – Social and Cultural Awakening in Andhra Pradesh**
 
 Consolidated final notes · Person-wise and movement-wise arrangement · Exam-oriented

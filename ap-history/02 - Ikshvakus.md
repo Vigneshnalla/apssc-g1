@@ -1,3 +1,11 @@
+# APPSC Group 2 – Andhra Pradesh History
+
+**Syllabus Covered in This File:**
+
+- The Ikshvakus: Socio-Economic and Religious Conditions, Literature, Art and Architecture
+
+---
+
 # The Ikshvakus
 
 The Ikshvakus succeeded the Satavahanas in the lower Krishna valley.
