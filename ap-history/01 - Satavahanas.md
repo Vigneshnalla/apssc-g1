@@ -1,915 +1,892 @@
-# APPSC Group 2 – Andhra Pradesh History
+> **APPSC Group 2 – AP History (Unit 1: Ancient Andhra)**\
+> **Syllabus Covered:** *Pre-Historic Cultures – The Satavahanas: Socio-Economic and Religious Conditions, Literature, Art and Architecture.*
 
-**Syllabus Covered in This File:**
+# **SATAVAHANA DYNASTY**
 
-- The Satavahanas
+These notes consolidate the uploaded material into one exam-oriented master sheet. Repeated explanations and lecture conversations have been removed. Important Telugu-derived terms are retained in bold with simple meanings.
 
----
+**Important approach:** Where the uploaded notes contain uncertain claims—especially the exact capital sequence, the identity of the last ruler, and literary associations—I distinguish the standard exam point from what should be treated cautiously.
 
-# SATAVAHANA DYNASTY
+## **1. Origin, Capitals & Political Chronology**
 
-1.1 Dynastic sequence
-Mauryas → Shungas → Kanvas → Satavahanas
-- The Matsya, Vayu and Vishnu Puranas mention Simuka as the founder of the Andhra/Satavahana dynasty.
-- According to Puranic tradition, Simuka killed Susarman, the last ruler of the Kanva dynasty, and brought Kanva rule to an end.
-- The Matsya Purana tradition refers to 30 Andhra kings.
+### **1.1 Origin and rise of the dynasty**
 
-### 1.2 Names of the Dynasty
+- The **Satavahanas** were an important ancient dynasty that ruled large parts of the **Deccan**.
+- Their rule is generally placed between approximately the **1st century BCE and the 3rd century CE**. The exact beginning and end dates remain debated.
+- They emerged after the decline of Mauryan power in the Deccan.
+- Some historians consider them former **Mauryan feudatories** (subordinate rulers), but this should be treated as a historical interpretation rather than a firmly established fact.
+- The dynastic sequence commonly given in Puranic accounts is:
 
-| Name | Usage |
-|---|---|
-| Satavahanas | Name used in inscriptions and coins |
-| Andhras | Name used in the Puranas |
-| Andhrabhrityas | Another term used in some Puranic traditions; needs verification |
+**Mauryas → Shungas → Kanvas → Andhras / Satavahanas**
 
-### 1.3 Language and Script
+\- The Puranas associate the rise of the Satavahanas with the end of Kanva rule.
 
-- **Language | Raja basha :** Mainly Prakrit.
-- **Script:** Brahmi.
+### **1.2 Names of the dynasty**
 
-### 1.4 Origin Theories
+| Name              | Where it is used                                                                         |
+| ----------------- | ---------------------------------------------------------------------------------------- |
+| **Satavahana**    | Used in inscriptions and coins                                                           |
+| **Andhra**        | Used in the Puranas                                                                      |
+| **Andhrabhritya** | A term found in some Puranic traditions; its precise meaning and application are debated |
 
-**Western Deccan Theory**
-- Some historians believe that the Satavahanas originated in the Western Deccan.
-- Important places:
-  - Naneghat
-  - Nasik
-  - Karle
-  - Junnar
-- Pratishthana (modern Paithan, Maharashtra) was an important capital.
+### **1.3 Origin theories**
 
-**Andhra / Eastern Deccan Theory**
-- The Puranas refer to the dynasty as the Andhras.
-- Early Satavahana-related coins have been discovered at Kotilingala in Telangana.
+The original homeland of the Satavahanas is debated.
 
-Historian	View mentioned in your material
-V. S. Sukthankar	Bellary region of present-day Karnataka was the original homeland
-P. T. Srinivasa Iyengar	Maharashtra was the original homeland
-S. A. Joglekar	Also associated with the Maharashtra homeland theory
+| Theory / Historian      | View mentioned in the notes                                                                                         |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Western Deccan theory   | The dynasty originated in the Maharashtra region                                                                    |
+| V. S. Sukthankar        | Associated the original homeland with the Bellary region of present-day Karnataka                                   |
+| P. T. Srinivasa Iyengar | Supported the Maharashtra homeland theory                                                                           |
+| S. A. Joglekar          | Also associated with the Maharashtra homeland theory                                                                |
+| Eastern Deccan evidence | Early Satavahana-related coins found at Kotilingala support the importance of Telangana in early Satavahana history |
 
-2. Important Centres and Capitals
-No.	Place	Importance
-1	Kotilingala, Telangana	Important early Satavahana centre; early coins associated with Simuka were discovered here
-2	Pratishthana (Paithan), Maharashtra	Principal Satavahana capital
-3	Amaravati / Dhanyakataka, Andhra Pradesh	Important Buddhist and political centre in the Krishna valley
+**Important places connected with the origin debate:**
 
----
+- **Naneghat** – Maharashtra.
+- **Nasik** – Maharashtra.
+- **Karle** – Maharashtra.
+- **Junnar** – Maharashtra.
+- **Kotilingala** – Telangana.
 
-## 2. Important Sources
+The early inscriptions at Naneghat and Nasik are important evidence for the dynasty's early presence in the western Deccan. Coins found at Kotilingala provide important evidence for its early connections with Telangana. These discoveries do not, by themselves, settle the question of the dynasty's original homeland.&#x20;
 
-### 2.1 Inscriptions
+[image](https://www.google.com/s2/favicons?domain=https://www.egyankosh.ac.in\&sz=32)
 
-3.1 Inscriptions
-Inscription / Place	Historical importance
-Naneghat inscription	Information about Satakarni I, Queen Naganika and Vedic sacrifices
-Nasik inscription of Gautami Balashri	Describes the achievements and titles of Gautamiputra Satakarni
-Nasik cave inscription of Kanha	Mentions a Mahamatra associated with Buddhist monks
-Other Nasik cave inscriptions	Information about rulers, donations and administration
-Karle inscriptions	Evidence of religious donations and trade-related communities
-Amaravati inscriptions	Evidence of Satavahana presence in the Krishna region
-Junagadh inscription of Rudradaman I	Around 150 CE; records victories over a Satakarni ruler
+Egyankosh+2
 
-3.2 Coins
-- Early Satavahana-related coins were discovered at Kotilingala.
-- Coins bearing a legend read as Sri Chimuka Satavahana have been associated with Simuka.
-- Gautamiputra Satakarni restruck silver coins of Nahapana with Satavahana marks.
-- Jogalthembi hoard, near Nasik, contained Nahapana's silver coins, many of which were restruck by Gautamiputra.
-- Yajna Sri Satakarni issued ship-type coins, which are evidence of maritime trade
 
----
 
-## 3. Important Rulers
+### **1.4 Capitals and important political centres**
 
-4.1 Simuka
-- Traditionally regarded as the founder of the Satavahana dynasty.
-- Other names found in different traditions:
-  - Srimukha
-  - Shishuka
-  - Sindhuka
-  - Sipraka
-- According to Puranic tradition, he killed Susarman, the last Kanva ruler.
-- Historian P. V. Parabrahma Sastry associated coins discovered at Kotilingala with Simuka.
-- A coin legend read as Sri Chimuka Satavahana has been associated with him.
-- His name appears in forms such as Srimukha Satavahana.
-- According to the tradition in your source material, he initially patronised Jainism and later Brahmanism.
+| Order / importance       | Place                        | Significance                                                                       |
+| ------------------------ | ---------------------------- | ---------------------------------------------------------------------------------- |
+| Early centre             | **Kotilingala**              | Important early Satavahana centre; coins associated with Simuka have been reported |
+| Principal capital        | **Pratishthana / Paithan**   | Major Satavahana capital in the western Deccan                                     |
+| Important eastern centre | **Dhanyakataka / Amaravati** | Important political and Buddhist centre in the Krishna valley                      |
 
-4.2 Krishna (Kanha)
+**Kotilingala findings – important for APPSC:**
 
-- Extended Satavahana authority towards the western Deccan, reaching the Nasik region.
-- His figure is absent from the Naneghat royal inscription.
-Nasik Cave inscription
-- An inscription associated with Kanha's reign was found at the Nasik caves.
-- It mentions an official called a Mahamatra.
-- The official was associated with the Sramanas (Buddhist monks) at Nasik.
+- Coins associated with early Satavahana rulers, including Simuka, have been reported from Kotilingala.
+- Coins of local rulers who preceded or coexisted with the Satavahanas have also been found.
+- Punch-marked coins, pottery, beads, seals and other archaeological remains indicate early settlement, craft and trade activity.
+- The site is important evidence for the early history of Telangana.
+
+**Capital sequence – exam caution:** Some regional study materials give the sequence **Kotilingala → Pratishthana → Dhanyakataka**. However, Kotilingala is more securely described as an important early centre, while Pratishthana is the principal capital identified in major historical accounts. Dhanyakataka was an important eastern centre. Do not present the three-place sequence as an undisputed, universally accepted succession of imperial capitals.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.egyankosh.ac.in\&sz=32)
+
+Egyankosh+1
+
+
+
+### **1.5 Puranic accounts**
+
+- The **Matsya Purana**, **Vayu Purana** and **Vishnu Purana** contain lists of Andhra/Satavahana rulers.
+- The **Matsya Purana** tradition is commonly associated with a list of **30 Andhra kings**.
+- Puranic accounts connect **Simuka** with the overthrow of **Susarman**, the last Kanva ruler.
+- The Puranic lists differ in names, spellings, number of rulers and reign lengths.
+
+**Puranic tradition:** Simuka killed Susarman and ended Kanva rule.
+
+**Historical caution:** The traditional account should not automatically be treated as a precisely dated event. The chronology reconstructed from inscriptions and coins does not fit neatly with every Puranic date or succession list.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://sahitya.marathi.gov.in\&sz=32)
+
+Sahitya+1
+
+
+
+## **2. Important Satavahana Rulers, Titles & Inscriptions**
+
+### **2.1 Simuka – Founder**
+
+- **Simuka** is traditionally regarded as the founder of the Satavahana dynasty.
+- His name appears in different forms in textual traditions:
+  - **Simuka**
+  - **Srimukha**
+  - **Shishuka**
+  - **Sindhuka**
+  - **Sipraka**
+- The Puranas connect him with the defeat of **Susarman**, the last Kanva ruler.
+- Coins bearing a legend read as **Sri Chimuka Satavahana** have been associated with him.
+- Coins associated with Simuka have been reported from **Kotilingala**.
+- The Naneghat royal portrait labels also include Simuka's name.
+
+**APPSC point:** Simuka = founder of the Satavahana dynasty.
+
+### **2.2 Krishna (Kanha)**
+
+- **Krishna**, also called **Kanha**, is traditionally regarded as the brother and immediate successor of Simuka.
+- He is generally placed as the second ruler in the early dynastic sequence.
+- His reign is associated with the expansion of Satavahana authority into the western Deccan.
+
+**Nasik Cave 19 inscription**
+
+- An inscription from **Nasik Cave 19** belongs to the reign of Kanha.
+- It mentions an official called a **Mahamatra**.
+- The official is associated with the **Sramanas** (Buddhist monks).
 - The inscription records the excavation of a cave for Buddhist monks.
-- The reference to Mahamatra is important because the title was also used in Mauryan administration.
-Inscription	Associated ruler / person	Important point
-Kanha's Nasik cave inscription	Krishna (Kanha)	Mentions a Mahamatra associated with Sramanas
-Nasik Cave 3 Prashasti	Gautami Balashri	Praises her son Gautamiputra Satakarni
+- It is an important early inscriptional record of Satavahana authority in the Nasik region.
 
-APPSC point: The early Satavahana ruler associated with the Nasik cave inscription mentioning a Mahamatra is Krishna (Kanha).
+**Do not confuse these two Nasik records:**
 
-### 3.3 Satakarni I
+| Inscription              | Associated person       | Main information                              |
+| ------------------------ | ----------------------- | --------------------------------------------- |
+| Nasik Cave 19            | Krishna / Kanha's reign | Mentions a Mahamatra associated with Sramanas |
+| Nasik Cave 3 inscription | Gautami Balashri        | Praises Gautamiputra Satakarni                |
 
-- An important early Satavahana ruler.
-- Expanded his kingdom by capturing:
-  - Anupa
-  - Malwa
-  - Narmada Valley
-  - Western Ghats passes, including Naneghat.
-- The Naneghat inscription describes him as **Dakshinapathapati**, meaning Lord of the Deccan.
- ISSUED COINS WITH BRAHMI LEGEND " SIREI SATAKNISA"
+The early Nasik inscription is particularly important because it shows Satavahana authority in the western Deccan during Kanha's period.&#x20;
 
-**Titles:**
+[image](https://www.google.com/s2/favicons?domain=https://centipedia.org\&sz=32)
 
-| Title | Meaning |
-|---|---|
-| Vira | Brave person |
-| Sura | Hero or warrior |
-| Dakshinapathapati | Lord of the Deccan |
-| Apratihata-chakra | Wielder of the unchecked wheel of sovereignty |
+Centipedia+1
 
-- Satakarni I is associated with Pushyamitra Shunga and Kharavela.
-The Hathigumpha inscription of Kharavela mentions a Satakarni.
-This is used to discuss the relationship or rivalry between Kharavela and the Satavahanas.
+
+
+### **2.3 Satakarni I**
+
+- **Satakarni I** was one of the earliest powerful Satavahana rulers.
+- He expanded Satavahana influence in the Deccan.
+- His achievements are recorded in the **Naneghat inscription**, issued by his queen **Naganika**.
+
+**Important titles**
+
+| Title                 | Meaning                                        |
+| --------------------- | ---------------------------------------------- |
+| **Dakshinapathapati** | Lord of the Deccan / Dakshinapatha             |
+| **Apratihata-chakra** | One whose wheel of sovereignty is unobstructed |
+| **Vira**              | Brave                                          |
+| **Sura**              | Hero / warrior                                 |
+
+**How did he earn the title Dakshinapathapati?**
+
+- The title reflects his claim to authority over the Deccan.
+- His military expansion and control over important regions and routes strengthened his position.
+- The Naneghat inscription records the title and his royal achievements.
 
 **Queen Naganika**
-- Wife of Satakarni I.
-- Daughter of Maharathi Iranakayira.
-- Issued the Naneghat inscription.
-- Glorified the achievements of Satakarni I.
 
-**Sacrifices performed by Satakarni I:**
+- Naganika was the wife of Satakarni I.
+- She was the daughter of **Maharathi Tranakayira** (the name is also written differently in some sources).
+- She issued the famous **Naneghat inscription**.
+- The inscription records the royal lineage, achievements and Vedic sacrifices of the royal family.
 
-| Sacrifice | Meaning |
-|---|---|
-| Ashvamedha | Horse sacrifice; associated with royal sovereignty |
-| Rajasuya | Royal consecration ceremony |
-| Agnyadheya | Establishment of the sacred fire |
-| Aptoryama | A type of Soma sacrifice |
+**Vedic sacrifices**
 
-According to the Naneghat inscription, Satakarni I performed:
-- Two Ashvamedha sacrifices.
-- One Rajasuya sacrifice.
-- Other Vedic rituals and ceremonies.
+The Naneghat inscription records important Vedic sacrifices performed by Satakarni I.
 
-### 3.4 Satakarni II
+| Sacrifice      | Meaning                                            |
+| -------------- | -------------------------------------------------- |
+| **Ashvamedha** | Horse sacrifice, associated with royal sovereignty |
+| **Rajasuya**   | Royal consecration ceremony                        |
+| **Agnyadheya** | Establishment of the sacred fire                   |
+| **Aptoryama**  | A type of Soma sacrifice                           |
 
-- Associated with the expansion of Satavahana power towards northern India.
-- Considered the first South Indian dynasty ruler to establish influence over northern regions.
-- His name is associated with the Sanchi gateways.
-- According to the historical account in the supplied material:
-  - After the death of Pushyamitra Shunga of Magadha, he advanced towards Vidisha.
-  - He extended his influence towards Kalinga.
+**Most important exam facts:**
 
-### 3.5 Gautamiputra Satakarni
+- Two **Ashvamedha** sacrifices.
+- One **Rajasuya** sacrifice.
+- Naneghat inscription – Naganika.
+- **Dakshinapathapati** – Satakarni I.
 
-- Generally regarded as the greatest ruler of the Satavahana dynasty.
-- Before his rule, the Satavahanas faced challenges from the Western Kshatrapas.
-- Nahapana was a powerful ruler of the Western Kshatrapas belonging to the Kshaharata family.
+The Naneghat inscription is a key source for early Satavahana royal authority and Vedic ritual claims.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.academia.edu\&sz=32)
+
+Academia+1
+
+
+
+### **2.4 Satakarni II**
+
+- Satakarni II is associated with the expansion of Satavahana influence towards northern and central India.
+- His name is linked in historical accounts with the **Sanchi gateways**.
+- His reign is often connected with Satavahana activity around Vidisha and Malwa.
+- The details of his campaigns and exact chronology are not equally well established in all sources.
+
+**APPSC point:** Remember Satakarni II in connection with the Sanchi gateways and northern expansion, but avoid treating every detail of the campaign narrative as certain.
+
+### **2.5 Hala**
+
+- **Hala** is traditionally counted as the **17th Satavahana ruler** in some dynastic lists.
+- He is famous for the literary work **Gathasaptashati**.
+- He is associated with the title **Kavivatsala** (one who loves or patronises poets).
+- The work is also known as **Sattasai**.
+
+**Gathasaptashati**
+
+| Feature                                  | Information                                             |
+| ---------------------------------------- | ------------------------------------------------------- |
+| Author / patron traditionally associated | Hala                                                    |
+| Work                                     | **Gathasaptashati**                                     |
+| Language                                 | Maharashtri Prakrit                                     |
+| Verses                                   | Traditionally 700                                       |
+| Genre                                    | Short lyrical poetry, especially love and everyday life |
+
+### **2.6 Gautamiputra Satakarni**
+
+- **Gautamiputra Satakarni** is generally regarded as the greatest Satavahana ruler.
+- He restored Satavahana power after the expansion of the Western Kshatrapas.
+- His major rival was **Nahapana**, a ruler of the **Kshaharata** family of Western Kshatrapas.
 
 **Victory over Nahapana**
+
 - Gautamiputra Satakarni defeated Nahapana.
-- Recovered territories that had been under Nahapana's control.
-- Restruck Nahapana's silver coins with Satavahana marks.
+- He recovered territories that had come under Nahapana's control.
+- He restruck many of Nahapana's silver coins with Satavahana marks.
 
 **Jogalthembi coin hoard**
-- A large hoard of Nahapana's silver coins was discovered at Jogalthembi near Nasik.
-- Many coins were restruck by Gautamiputra Satakarni.
+
+- A hoard of Nahapana's silver coins was discovered at **Jogalthembi**, near Nasik.
+- Many coins had been restruck by Gautamiputra Satakarni.
 - This is important numismatic evidence of his victory over Nahapana.
 
 **Nasik inscription of Gautami Balashri**
-- Gautami Balashri was the mother of Gautamiputra Satakarni.
-- The inscription praises his military success and royal qualities.
 
-**Important titles:**
+- **Gautami Balashri** was the mother of Gautamiputra Satakarni.
+- Her inscription at Nasik praises her son and records his achievements.
+- It is an important source for his military victories, royal qualities and territorial claims.
 
-| Title | Meaning |
-|---|---|
-| Eka-Brahmana | Often translated as the unique or excellent Brahmana |
-| Khakharata-vamsa-niravasesa-kara | Destroyer of the Kshaharata family |
-| Satavahana-kula-yasa-pratisthapana-kara | Restorer of the glory of the Satavahana family |
-| Trisamudra-toya-pita-vahana | One whose horses drank the waters of the three seas |
-| Shaka-Yavana-Pahlava-nisudana | Destroyer of the Shakas, Yavanas and Pahlavas |
+**Important titles**
 
-### 3.6 Vasisthiputra Sri Pulumavi
+| Title                                       | Meaning                                                |
+| ------------------------------------------- | ------------------------------------------------------ |
+| **Eka-Brahmana**                            | Commonly interpreted as a unique or excellent Brahmana |
+| **Khakharata-vamsa-niravasesa-kara**        | Destroyer of the Kshaharata family                     |
+| **Satavahana-kula-yasa-pratisthapana-kara** | Restorer of the glory of the Satavahana family         |
+| **Tri-samudra-toya-pita-vahana**            | One whose horses drank the waters of the three seas    |
+| **Shaka-Yavana-Pahlava-nisudana**           | Destroyer of the Shakas, Yavanas and Pahlavas          |
 
-- Son and successor of Gautamiputra Satakarni in the commonly accepted sequence.
-- **Title:** Navanagaraswami.
+**APPSC points:**
 
-### 3.7 Vasisthiputra Sri Satakarni
+- Gautamiputra Satakarni defeated **Nahapana**.
+- **Jogalthembi** – restruck Nahapana coins.
+- **Gautami Balashri** – Nasik inscription.
+- **Shaka-Yavana-Pahlava-nisudana** – Gautamiputra Satakarni.
 
-- Important for his conflict with Rudradaman I.
-- Rudradaman I was a powerful Western Kshatrapa ruler.
-- His Junagadh inscription, dated around 150 CE, records that he defeated a Satakarni ruler twice.
-- The Satakarni defeated by Rudradaman is generally identified as Vasisthiputra Sri Satakarni.
-- Rudradaman's daughter was married into the Satavahana royal family, according to historical tradition.
-• Who was the Satavahana king who built and gifted a Mahavihara (great monastery) at Sriparvata to Acharya Nagarjuna?"
-• Answer: Yajna Sri Satakarni (
+[image](https://www.google.com/s2/favicons?domain=https://mmrhcs.org.in\&sz=32)
 
-### 3.8 Yajna Sri Satakarni - 27th
+mmrhcs.org.in+2
 
-| Feature | Information |
-|---|---|
-| Importance | Last great Satavahana ruler |
-| Special coins | Ship-type coins |
-| Significance | Maritime trade and political revival |
+### **2.7 Vasishthiputra Sri Pulumavi**
 
-### 3.9 Last Satavahana Ruler
+- **Vasishthiputra Sri Pulumavi** was the son and successor of Gautamiputra Satakarni in the commonly accepted sequence.
+- He is associated with the title **Navanagaraswami** (Lord of the New City).
+- His name is also found in the Nasik inscriptional record.
+- The Nasik Cave 3 inscription of Gautami Balashri belongs to the period of his rule.
+- Ptolemy refers to a city called **Baithana**, generally identified with Pratishthana, as the capital of a ruler called Siri Polemaios, usually identified with Pulumavi.
 
-- Pulumavi III is mentioned as the last Satavahana ruler in some lists.
+**APPSC point:** Navanagaraswami = Vasishthiputra Sri Pulumavi.
 
----
+### **2.8 Vasishthiputra Sri Satakarni and Rudradaman I**
 
-## 4. Administration
+- Vasishthiputra Sri Satakarni was involved in conflict with **Rudradaman I**, the Western Kshatrapa ruler.
+- Rudradaman's **Junagadh inscription**, dated to approximately 150 CE, records that he defeated a Satakarni ruler twice.
+- The Satakarni is generally identified as **Vasishthiputra Sri Satakarni**.
+- A marriage alliance connected the Satavahana royal family with Rudradaman's family.
 
-### 4.1 Administrative Officers
+**Marriage alliance**
 
-| Officer | Function |
-|---|---|
-| Amatya | Minister / administrative officer |
-| Mahamatra | High-ranking administrative officer |
-| Mahasenapati | Senior military commander |
-| Heranika | Treasurer |
-| Bhandagarika | Officer associated with treasury or storehouse |
-| Lekhaka | Writer / record-keeper |
-| Nibandhakara | Registrar / record-keeper of documents |
-| Avesanin | Foreman or supervisor of artisans |
+- The Satavahana ruler is generally identified as Vasishthiputra Sri Satakarni.
+- He married a daughter of Rudradaman I.
+- The marriage did not end all political conflict: Rudradaman's inscription still claims two victories over a Satakarni ruler.
 
-### 4.2 Feudatory Titles
+**Exam caution:** Do not confuse Vasishthiputra Sri Satakarni with Vasishthiputra Pulumavi merely because both names begin with “Vasishthiputra.” The identification of the ruler defeated by Rudradaman and the marriage details should be read alongside the relevant inscriptions.
 
-| Title | Meaning |
-|---|---|
-| Maharathi | Powerful subordinate chief / feudatory |
-| Mahabhoja | Important subordinate chief / feudatory |
+### **2.9 Kuntala Satakarni**
 
-**Remember:** Maharathi and Mahabhoja were not ordinary administrative officers. They were important subordinate ruling groups.
+- **Kuntala Satakarni** appears in literary traditions associated with the Satavahana rulers.
+- He is linked in traditional accounts with **Vatsyayana**, the author of the **Kamasutra**.
+- Some exam materials identify him as a contemporary of Vatsyayana.
+- He is also traditionally connected with the patronage of **Sarvavarman**, author of **Katantra Vyakarana**.
 
-### 4.3 Administrative Divisions and Local Institutions
+**Caution:** The precise historical date and identity of Kuntala Satakarni are not firmly established. The claim that he replaced Prakrit with Sanskrit as the official court language should not be treated as a proven administrative change.
 
-| Term | Meaning |
-|---|---|
-| Ahara | Territorial administrative division |
-| Grama | Village |
-| Nigama | Town / market settlement |
-| Nigama Sabha | Town assembly |
+### **2.10 Yajna Sri Satakarni**
 
-### 4.4 Other Important Terms
+- **Yajna Sri Satakarni** was one of the last great Satavahana rulers.
+- He is associated with the revival of Satavahana power and maritime trade.
+- He issued coins with a **ship motif**, indicating the importance of seafaring and maritime commerce.
 
-| Term | Meaning / importance |
-|---|---|
-| Shreni | Guild or occupational association |
-| Agriculture | Important source of revenue |
-| Trade | Important source of revenue |
-| Nasik inscription | Evidence of land grants and administrative privileges |
+**Association with Acharya Nagarjuna**
 
-### 4.5 Important APPSC Distinctions
+- Regional traditions and some exam materials connect Yajna Sri Satakarni with **Acharya Nagarjuna** and a Mahavihara at **Sriparvata**.
+- Nagarjuna is associated with the **Madhyamika** school of Mahayana Buddhism.
+- The exact details of the king's personal patronage and the construction of a specific monastery should be treated cautiously unless the question follows a prescribed textbook or source.
 
-- **Heranika** = Treasurer.
-- **Bhandagarika** = Treasury / storehouse-related officer.
-- **Mahasenapati** = Military commander.
-- **Maharathi** = Feudatory title.
-- **Mahabhoja** = Feudatory title.
-- **Ahara** = Territorial division.
-- **Grama** = Village.
-- **Nigama** = Town.
-- **Shreni** = Guild.
+**APPSC point:** Ship-motif coins = Yajna Sri Satakarni.
 
----
+### **2.11 Last Satavahana ruler**
 
-## 5. Social Conditions
+- The identity of the final Satavahana ruler differs across historical and Puranic lists.
+- Some lists mention **Pulumavi III**; others include **Pulumavi IV**.
+- The name **Pulumavi IV** appears in some regional study materials as the last ruler.
 
-- Gautamiputra Satakarni claimed to protect the fourfold Varna system.
-- A matronymic is a name derived from the mother's name or lineage.
-- Examples:
-  - Gautamiputra
-  - Vasisthiputra
-- The head of a household was known as **Grihapati**.
+**Exam approach:** If a question gives a specific textbook or Puranic list, follow that source. Do not treat Pulumavi III and Pulumavi IV as interchangeable names.
 
-### Important Occupations
+## **3. Administration, Economy, Trade & Coinage**
 
-| Term | Occupation |
-|---|---|
-| Kolika | Weaver |
-| Gandhika | Perfumer |
+### **3.1 Central and provincial administration**
 
-### Foreign Communities
+- The king was the head of the administration.
+- The kingdom was divided into territorial units for effective administration.
+- **Ahara** was an important territorial administrative division.
+- An **Amatya** (minister or administrative officer) was associated with the administration of an Ahara.
 
-- Yavanas made donations to Buddhist monasteries.
+| Term                | Meaning / function                                        |
+| ------------------- | --------------------------------------------------------- |
+| **Raja / Maharaja** | King                                                      |
+| **Ahara**           | Territorial administrative division                       |
+| **Amatya**          | Minister or administrative officer                        |
+| **Mahamatra**       | High-ranking official                                     |
+| **Vishaya**         | Administrative sub-division; its use and hierarchy varied |
+| **Grama**           | Village                                                   |
+| **Nigama**          | Town or market settlement                                 |
 
----
+### **3.2 Military and feudatory titles**
 
-## 6. Religious Conditions
+| Title            | Meaning / function                                               |
+| ---------------- | ---------------------------------------------------------------- |
+| **Mahasenapati** | Senior military commander                                        |
+| **Maharathi**    | Powerful subordinate chief or feudatory                          |
+| **Mahabhoja**    | Important subordinate chief or feudatory                         |
+| **Gaulmika**     | Officer associated with a military group or local administration |
 
-- Brahmanism and Buddhism existed during the Satavahana period.
-- Jainism was also present.
-- Satavahana rulers performed Vedic sacrifices.
-- Queen Naganika's Naneghat inscription records the sacrifices performed by Satakarni I.
-
-### Important Sacrifices
-
-| Sacrifice | Meaning |
-|---|---|
-| Ashvamedha | Horse sacrifice |
-| Rajasuya | Royal consecration ceremony |
-| Agnyadheya | Establishment of the sacred fire |
-| Aptoryama | A type of Soma sacrifice |
-
----
-
-## 7. Literature
-
-### 7.1 Hala – Gatha Saptashati - 17th
-
-| Feature | Information |
-|---|---|
-| Associated ruler | Hala |
-| Work | Gatha Saptashati |
-| Language | Maharashtri Prakrit |
-| Approximate number of verses | 700 |
-| Literary genre | Prakrit poetry |
-| Other names | Sattasai / Saptashati | kavivathaludu
-
-### 7.2 Gunadhya – Brihatkatha
-
-- Author: Gunadhya.
-- Work: Brihatkatha.
-- Language: Paisachi.
-- Meaning of Brihatkatha: Great Story.
-
-### 7.3 Sarvavarman – Katantra Vyakarana
-
-| Feature | Information |
-|---|---|
-| Work | Katantra Vyakarana |
-| Other name | Kalapa Vyakarana |
-| Author | Sarvavarman |
-| Traditional patron | Kuntala Satakarni / King Shatavahana |
-| Subject | Sanskrit grammar |
-
-### 7.4 Important Literary Personalities
-
-| Author | Work | Language / subject |
-|---|---|---|
-| Hala | Gatha Saptashati | Maharashtri Prakrit |
-| Gunadhya | Brihatkatha | Paisachi |
-| Sarvavarman | Katantra Vyakarana | Sanskrit grammar |
-
----
-
-## 8. Art and Architecture
-
-### 8.1 Amaravati Stupa
-
-- Amaravati has one of the most famous and largest Buddhist stupas in Andhra Pradesh.
-- Located on the banks of the **Krishna River**.
-- Main building material: **Limestone**.
-- Famous for Buddhist narrative sculptures.
-
-### 8.2 Buddhist Architecture
-
-| Structure | Meaning |
-|---|---|
-| Chaitya | Buddhist prayer hall |
-| Vihara | Buddhist monastery |
-
-**Important example:**
-- Karle – Famous for its large Chaitya hall.
-
-### 8.3 Important Features
-
-- Buddhist stupas.
-- Buddhist narrative sculptures.
-- Chaityas.
-- Viharas.
-- Limestone sculpture at Amaravati.
-
----
-
-## 9. Important APPSC Revision Points
-
-| Question | Answer |
-|---|---|
-| Founder of the Satavahana dynasty | Simuka |
-| Last Kanva ruler | Susarman |
-| Important capital | Pratishthana |
-| Early Satavahana-related coins | Kotilingala |
-| Naneghat inscription | Queen Naganika |
-| Dakshinapathapati | Satakarni I |
-| Two Ashvamedhas and one Rajasuya | Satakarni I |
-| Nasik inscription praising Gautamiputra | Gautami Balashri |
-| Defeated Nahapana | Gautamiputra Satakarni |
-| Jogalthembi coin hoard | Nahapana's coins restruck by Gautamiputra |
-| Shaka-Yavana-Pahlava-nisudana | Gautamiputra Satakarni |
-| Navanagaraswami | Vasisthiputra Sri Pulumavi |
-| Defeated twice by Rudradaman | Vasisthiputra Sri Satakarni (generally identified) |
-| Last great Satavahana ruler | Yajna Sri Satakarni |
-| Ship-type coins | Yajna Sri Satakarni |
-| Gatha Saptashati | Hala |
-| Language of Gatha Saptashati | Maharashtri Prakrit |
-| Brihatkatha | Gunadhya |
-| Language of Brihatkatha | Paisachi |
-| Katantra Vyakarana | Sarvavarman |
-| Subject of Katantra Vyakarana | Sanskrit grammar |
-| Treasurer | Heranika |
-| Military commander | Mahasenapati |
-| Feudatory title | Maharathi / Mahabhoja |
-| Territorial division | Ahara |
-| Village | Grama |
-| Town | Nigama |
-| Guild | Shreni |
-| Head of household | Grihapati |
-| Weaver | Kolika |
-| Perfumer | Gandhika |
-| Buddhist prayer hall | Chaitya |
-| Buddhist monastery | Vihara |
-| Famous large Chaitya hall | Karle |
-| Famous Buddhist stupa in Andhra Pradesh | Amaravati |
-| River associated with Amaravati | Krishna |
-| Main material used at Amaravati | Limestone |
-
-Administrative Unit	Modern Equivalent	Head / Governing Official
-Rajya
-	Kingdom / Empire	Raja / Maharaja (King)
-Ahara (or Rashtra)
-	Province / District	Amatya or Mahamatra
-Vishaya
-	Sub-division / Taluk	Vishayadhipati / Vishayapati
-Nigama
-	Town / Urban Center	Nigama Sabha (Merchant Guild Council)
-Grama
-	Village	Gramika or Gaulmika
-
----
-
-Lilavathi Parinayam (originally titled Lilavai) is a famous Maharashtri Prakrit romantic poem written by Kutuhala that narrates the love story and marriage of the 17th Satavahana king Hala and Princess Lilavati of Simhaladvipa (Sri Lanka).
-
-• Which was the main international port during the Satavahana period?"
-• Primary Answer: Bharukachcha
-
-• "Vatsyayana, who composed the text Kamasutra, was a contemporary of which Satavahana king -: Kuntala Satakarni (Correct Answer)
-Acharya Nagarjuna authored both Suhrullekha and Prajnaparamita Shastra.
-
-silver cons called as -
-
-Puranic tradition connects the rise of Simuka with the overthrow of the last Kanva ruler, Susarman
-
-is this right, like simuka  came to power by this
-
-Yes, that statement is completely accurate regarding what the Puranic texts say, though modern historians debate whether it actually happened that way.
-Texts like the Matsya, Vayu, and Vishnu Puranas explicitly state that Simuka (spelled Shishuka, Sindhuka, or Sipraka in various manuscripts) founded the Andhra/Satavahana dynasty by killing Susarman, the last ruler of the Kanva dynasty, and wiping out the remaining power of the Shungas.
-While the Puranas present this as the exact event that brought Simuka to power, historians look at it through two different lenses:
-
-The Puranic View (Traditional Chronology)
-
-• Direct Succession: The Puranas treat the dynasties of Magadha (Mauryas → Shungas → Kanvas → Satavahanas) as a single continuous timeline.
-• Rise to Power: In this narrative, Simuka was an Andhra chieftain or feudatory who rose up around 30–28 BCE, assassinated Susarman, and established Satavahana supremacy.
-• Exam Context: If you are studying for Indian competitive exams (like UPSC or state PSCs), this Puranic account is generally accepted as the standard textbook answer.
-
-The Modern Historical View (Epigraphic & Coin Evidence)
-
-• Earlier Rise in the Deccan: Inscriptions (like the Naneghat cave inscription) and early coins found in Telangana (such as at Kotilingala) strongly suggest that Simuka actually rose to power in the Deccan much earlier—either in the late 2nd century BCE (around 120–96 BCE) or even the 3rd century BCE, shortly after the decline of the Mauryan Empire.
-• A Later King Killed Susarman: Because Susarman ruled around 30 BCE, many modern historians argue Simuka would have been long dead by then. They believe a later Satavahana ruler defeated Susarman in Central India/Magadha, and the Puranic compilers simply credited the founder (Simuka) with the victory.
-• Revival Theory: A middle-ground theory by some scholars suggests the Satavahanas ruled earlier, were temporarily subdued by the Kanvas, and Simuka was the leader who overthrew Susarman to restore Satavahana rule.
-In short, according to Puranic tradition, yes, Simuka came to power by overthrowing Susarman. Historically, however, Simuka likely established Satavahana rule in the Deccan independently after the Mauryas collapsed, while one of his successors later ended the Kanva dynasty.
-Quick questions if you have time:
-• Did this answer what you needed?Missing exam-specific context
-Wanted primary Puranic verses
-Too much historical debate
-Yes, this is clear
-• How was the explanation's depth?Needed more on Kanvas
-Needed more on Satavahanas
-Too detailed
-Just right
-+8
-•
-Wikipedia
-Simuka - Wikipedia
-These are believed to be corrupted spellings of Simuka, resulting from copying and re-copying of manuscripts. was the person who r...
-•
-niharikaonlinelearning.in
-Bihar Study - Chapter 11: The Kanva Dynasty — Vasudeva's ...
-Exams accept the simple answer: the Kanvas were ended by the Satavahanas (Andhras). Puranas credit Simuka (chronology debated). Sa...
-•
-e-Adhyayan | Books for PG Courses
-Sunga, Kanva and Satavahana dynasties – Outlines of Indian history
-Sisuka (Simukha) was of the Andhra race; the third, Simukha who destroyed Susarman of the Kanva family with main force; Susarman's...
-Show all
-
-Krishna (Kanha)
-- Krishna, also known as Kanha, is traditionally regarded as the successor of Simuka.
-- He was an important early Satavahana ruler.
-- The Nasik cave inscription associated with him is an important source.
-- It refers to an official called a Mahamātra and provides evidence of early Satavahana authority in the western Deccan.
-
-explian m ehtis
-
-Krishna (also known as Kanha) was the brother and immediate successor of Simuka, the founder of the Satavahana dynasty. Each point in your notes covers a core aspect of his reign:
-
-Line-by-Line Breakdown
-
-• Successor of Simuka: According to both Puranic lists and the Naneghat cave inscription, Simuka did not immediately pass the throne to his young son (Satakarni I). Instead, his younger brother Krishna became the second Satavahana ruler.
-• Important Early Ruler: While Simuka laid the foundation of the dynasty, Krishna consolidated and expanded its territory westward, turning a local Deccan chiefdom into a major regional power.
-• The Nasik Cave Inscription: This is the oldest known Satavahana inscription, found in Cave 19 at the Pandavleni Caves (Nasik, Maharashtra). It is engraved in Prakrit using the Brahmi script and proves that the dynasty's influence had already reached western Maharashtra during his reign.
-• Reference to a Mahamātra: The inscription records that a high-ranking official (Mahamātra) in charge of Buddhist monks (Sramanas) at Nasik excavated the cave during King Kanha’s reign. Because Mahamātra was an administrative title originally used by the Mauryan Empire (especially Ashoka), this proves two things: the Satavahanas inherited Mauryan administrative systems, and their rule was firmly established in the western Deccan.
-
-Why This Matters for History
-
-• Geographic Expansion: It shows the Satavahanas quickly moved beyond their early core in the central/eastern Deccan (such as Telangana and Andhra) into the western Deccan.
-• Religious Patronage: Even though the Satavahanas were staunch followers of Vedic Brahmanism, Krishna appointed a dedicated officer to support Buddhist monks, showing early religious tolerance.
-Are you preparing these notes for a specific competitive exam (like UPSC, TGPSC, or APPSC), or would you like to cover the next ruler, Satakarni I, in the same format?
-
-what was the exam pyq points
-
-For Indian competitive exams (such as UPSC, TGPSC, APPSC, and MPSC), questions on Simuka and Krishna (Kanha) are frequently asked as direct factual matches, chronological ordering, or statement-based traps.
-
-High-Frequency PYQ Facts: Simuka
-
-• Founder & Dynasty: Repeatedly asked as a direct match question (e.g., MPSC 2024 Prelims): Simuka was the founder of the Satavahana dynasty.
-• Puranic Variants of His Name: Exams often list alternate names found in the Puranas to test identification—specifically Shishuka, Sindhuka, Shipraka, and Chhismaka.
-• Overthrow of the Kanvas: Tested in statement-based questions; according to the Puranas, he killed Susarman, the last Kanva ruler, ending Kanva power.
-• Coins & Early Capital (TGPSC/APPSC Favorite): Coins bearing the legend "Chimuka" (ascribed to Simuka) were discovered at Kotilingala (Jagtial district, Telangana), making it a key site for early Satavahana history.
-• Naneghat Inscription: He is depicted and named first in the royal portrait gallery inscription at Naneghat (issued later by Naganika).
-
-High-Frequency PYQ Facts: Krishna (Kanha)
-
-• Relation & Succession: Asked in chronological sequencing questions; he was the younger brother (not son) of Simuka and the second Satavahana ruler.
-• Oldest Satavahana Inscription: His inscription in Cave No. 19 at the Nasik Caves (Pandavleni) is tested as the earliest/oldest known Satavahana inscription (written in Prakrit language and Brahmi script).
-• The "Mahamatra" Question: Questions ask which Satavahana king's inscription mentions a Mauryan-style Mahamatra (specifically a Sramana-mahamatra or officer in charge of Buddhist monks) excavating a cave—the answer is Kanha.
-• Absence from Naneghat: In advanced statement questions, note that Kanha’s name is omitted from the Naneghat royal list (which focuses on Simuka and his direct line through Satakarni I).
-
-Common Exam Traps to Avoid
-
-• The Two "Nasik Inscriptions": Do not confuse Kanha's Cave 19 Nasik inscription (oldest Satavahana record, mentions Mahamatra) with the much more famous Cave 3 Nasik Prashasti issued by Gautami Balashri (which praises her son Gautamiputra Satakarni).
-• Direction of the Kanva Conflict: Questions often twist the relationship—Simuka ended the Kanva dynasty by killing Susarman; he was not a Kanva ruler, nor did the Kanvas overthrow him.
-• Religion vs. Patronage: Although the Satavahanas were Brahmanas who performed Vedic sacrifices, exam statements often test whether early kings like Kanha supported Buddhism—True, as proven by his Nasik cave grant for Sramanas.
-Would you like practice MCQs based on these PYQ patterns, or should we move on to the PYQ points for Satakarni I and Gautamiputra Satakarni?
-Try without personalization
-+9
-•
-Testbook
-Who among the following was the first to be enthroned in the ...
-November 17, 2026 — Simuka is historically recognized as the founder and the first king of the Satavahana dynasty, which ruled over the Deccan region ...
-•
-Wikipedia
-Kanha (Satavahana dynasty) - Wikipedia
-This is the oldest known Satavahana inscription, circa 100–70 BCE.
-•
-teluguhistory.org
-Krishna (Kanha) Satavahana - Telugu History
-October 19, 2026 — Krishna, called Kanha in the Prakrit of his time, was the second king of the Satavahana dynasty, in the second century BCE. The Pu...
-Show all
-
-Krishna (Kanha)
-- Krishna, also known as Kanha, is traditionally regarded as the successor of Simuka.
-- He was an important early Satavahana ruler.
-- The Nasik cave inscription associated with him is an important source.
-- It refers to an official called a Mahamātra and provides evidence of early Satavahana authority in the western Deccan.
-
-i ams asking from this only
-
-From your specific four bullet points, exams frame questions around five direct PYQ angles:
-
-Direct PYQ Points from Your Notes
-
-• Alias Identification (Krishna = Kanha): Questions directly ask who "Kanha" was, or ask you to identify Krishna as the early Satavahana ruler known by the Prakrit name Kanha in inscriptions.
-• Order of Succession: Chronological and statement-based questions test that Krishna (Kanha) immediately succeeded Simuka (making him the second ruler of the Satavahana dynasty).
-• Matching Ruler to Inscription: A standard match-the-following question pairs Kanha / Krishna with the Nasik Cave Inscription (specifically Cave 19, the earliest Satavahana record).
-• Administrative Continuity (Mahamātra): Exams ask which Satavahana inscription mentions a Mahamātra—a Mauryan-era official title—to test whether the Satavahanas continued Mauryan administrative practices.
-• Geographic Spread (Western Deccan): Statement-based questions test what the Nasik inscription proves: that early Satavahana rule had already expanded into the western Deccan (Maharashtra) during Kanha’s reign, rather than remaining confined to the eastern Deccan.
-
-How Exams Twist These 4 Points (Traps)
-
-• Founder vs. Successor: Options often falsely state that Krishna (Kanha) founded the dynasty; he was the successor of the founder (Simuka).
-• Western vs. Eastern Deccan: Statements may claim Satavahana authority in the western Deccan began much later under Gautamiputra Satakarni; your fourth point directly disproves this—it was already established under Kanha.
-Would you like 2–3 practice MCQs built strictly from these four lines, or do you want to share your next block of notes for the same PYQ breakdown?
-
-Dakshinapathapati how satakarni 1 got this
-
-Satakarni I earned the title Dakshinapathapati ("Lord of the Southern Region / Deccan") through major military conquests across central and western India, followed by Vedic imperial sacrifices recorded in his queen's inscription.
-
-How He Earned It (3 Key Reasons)
-
-• Military Expansion & Conquests: After succeeding Krishna (Kanha), Satakarni I turned the Satavahanas from a regional Deccan power into an empire. He annexed the Godavari Valley, conquered Western Malwa (from the declining Shungas), and brought Vidarbha (Berar) and the Narmada Valley under his control.
-• Control of Trade Routes (Dakshinapatha): Dakshinapatha literally meant the great southern trade route connecting northern India to the Deccan and western coastal ports. By capturing Malwa, the Narmada valley, and the Western Ghats passes (like Naneghat), Satakarni I gained monopoly control over this vital commercial highway.
-• Vedic Imperial Sacrifices: To formally proclaim his supreme sovereignty after these victories, he performed grand Vedic rituals—specifically two Ashvamedha (horse sacrifices) and one Rajasuya sacrifice.
-
-Where It Is Recorded (Exam Must-Know)
-
-• The Source: The title is explicitly mentioned in the Naneghat Cave Inscription (near Pune, Maharashtra), which was engraved by his queen Naganika (Nayanika).
-• Exact Epithets: In this inscription, she glorifies him as Dakshinapathapati (Lord of Dakshinapatha) alongside Apratihata-chakra ("Wielder of the unchecked wheel of sovereignty").
-Would you like the PYQ points for Satakarni I (including his marriage alliance and the Naneghat inscription), or should we move on to Gautamiputra Satakarni?
-Try without personalization
-+4
-•
-Testbook
-Lord of Dakshinpatha is the assumed title of which ... - Testbook
-2 Dec 2026 — 'Lord of Dakshinpatha' is the assumed title of Satakarni. He was considered as the first powerful Satvahana ruler. Satakarni was t...
-•
-Wikipedia
-Satakarni - Wikipedia
-Satakarni enjoyed a long reign of about 56 years. He seems to have conquered Western Malwa region from the Shungas. Dated to 70-60...
-•
-www.onlyiasexam.com
-Who was described as the "Dakshina Pathapati" meaning ...
-9 Mar 2024 — Satkarni-I assumed the title of Lord of Dakshinapatha as he conquered western Malwa, Vidharba (Berar), and parts of the south. For...
-Show all
-
-8. Vasisthiputra Sri Satakarni
-This ruler is particularly important because of his conflict with Rudradaman I.
-- Rudradaman I was a powerful Western Kshatrapa ruler.
-- His Junagadh inscription, dated around 150 CE, records that he defeated a Satakarni ruler twice.
-- The Satakarni ruler is generally identified as Vasisthiputra Sri Satakarni.
-- Rudradaman's daughter was married into the Satavahana royal family, according to the historical tradition.
-
-who married
-
-Vasisthiputra Sri Satakarni himself married the daughter of Rudradaman I, making the Shaka ruler his father-in-law.
-
-Key Facts About the Marriage
-
-• The Groom: Vasisthiputra Sri Satakarni (son of Gautamiputra Satakarni and younger brother of Vasisthiputra Pulumavi).
-• The Bride: Rudradaman I’s daughter. Her personal name is lost because the stone inscription recording it is broken at that exact spot, though some secondary sources refer to her as Rudradamanika.
-• Purpose of the Marriage: It was a political alliance to end the ongoing war between the Satavahanas and the Western Kshatrapas. As part of the settlement, Rudradaman granted the region of Aparanta (northern Konkan) back to his son-in-law as dowry.
-• How This Connects to the Junagadh Inscription: Even after the marriage, war broke out again. In his Junagadh (Girnar) Rock Inscription (c. 150 CE), Rudradaman boasts that although he defeated Satakarni twice in battle, he spared his life and kingdom solely because of their "nearness of connection" (their marriage tie).
-
-Exam Note (Important Distinction)
-
-• Proof Inscription: While the defeat is recorded in the Junagadh Inscription, the marriage itself is proven by a donor inscription at the Kanheri Caves (Mumbai), which identifies her as the queen of Vasisthiputra Satakarni and daughter of Mahakshatrapa Ru[dradaman].
-• Brother Confusion: A few older textbooks and exam questions occasionally name his elder brother Vasisthiputra Pulumavi as the groom because both brothers shared the title Vasisthiputra, so keep both names in mind for MCQ options.
-Would you like the high-frequency PYQ points from these notes on Vasisthiputra Sri Satakarni, or do you want to share your notes on the next ruler (such as Yajna Sri Satakarni)?
-+4
-•
-Wikipedia
-Vashishtiputra Satakarni - Wikipedia
-Satavahana king, His reign is dated 158–165 CE. Rudradaman I, whose daughter was married to Vashishtiputra Satakarni to form an al...
-•
-Wikipedia
-Rudradaman I - Wikipedia
-Rudradāman fought many battles against the Sātavāhanas … in an effort to end the hostilities, married the daughter of Rudradāman.
-•
-Testbook
-Which inscription informs about the marriage of the daughter ...
-August 26, 2026 — This inscription records the marriage alliance between the Saka Kshatrap Rudradaman I and the Satavahana ruler Vashishthiputra Pul...
-Show all
-
-lilavathi parinayam
-
-Lilavathi Parinayam (originally titled Lilavai) is a famous Maharashtri Prakrit romantic poem written by Kutuhala that narrates the love story and marriage of the 17th Satavahana king Hala and Princess Lilavati of Simhaladvipa (Sri Lanka).
-
-Story & Historical Context
-
-• The Military Campaign: According to the text, Hala’s commander-in-chief, Vijayananda, led a successful military expedition to Simhaladvipa (modern Sri Lanka).
-• Origin of the Romance: On his return journey, Vijayananda halted along the Godavari river and told King Hala about the beauty and virtues of Princess Lilavati, the daughter of the Simhala king.
-• The Marriage Venue: Hala subsequently traveled to meet her, and their wedding took place at Saptagodavari Bhimam, which is traditionally identified with the Bhimeshwara Temple at Draksharamam in the Godavari delta (and locally linked by some scholars to Vempalli Venkatraopet in Jagtial district).
-
-High-Frequency Exam PYQ Points
-
-• Author & Language: Match-the-following questions frequently test that Kutuhala (also spelled Kouhala) wrote Lilavathi Parinayam in Prakrit (specifically Maharashtri Prakrit), not Sanskrit or Telugu.
-• Key Historical Figures: Exams ask you to identify the Satavahana ruler featured in the work (Hala) and the name of his army commander mentioned in the text (Vijayananda).
-• Satavahana Literary Quartet: It is regularly grouped in questions with the three other landmark texts associated with Hala's reign: Gatha Saptashati by Hala (Prakrit), Brihatkatha by Gunadhya (Paishachi Prakrit), and Katantra Vyakaranam by Sarvavarman (Sanskrit).
-• Historical Value: While composed centuries later (around the 8th century CE) from older court legends, historians use it as a literary source for Satavahana geography, Deccan–Sri Lanka relations, and regional temple traditions.
-Would you like a comparison table of all major Satavahana literary works (authors, languages, and subjects) or practice MCQs on King Hala's reign?
-Try without personalization
-
-satavahanas first second hrid capitaol
-
-In regional Deccan history (especially for Telangana and Andhra exams), the three sequential capitals of the Satavahana dynasty are Kotilingala (first), Pratishthana (second), and Dhanyakataka (third). In pan-India UPSC/NCERT textbooks, however, Kotilingala is treated as an early archaeological hub, listing only Pratishthana (first) and Dhanyakataka (second) as the main imperial capitals.
-
-Chronological Sequence of Satavahana Capitals
-
-Order	Capital Name	Modern Location & River	Key Exam Significance
-1st Capital
-	Kotilingala	Jagtial district, Telangana (Godavari River)	Earliest political center; coins of founder Simuka (Chimuka) were excavated here.
-2nd Capital
-	Pratishthana (Paithan)	Chhatrapati Sambhajinagar, Maharashtra (Godavari River)	Main imperial capital as rule expanded westward; cited by Ptolemy as Pulumavi's capital.
-3rd Capital
-	Dhanyakataka (Amaravati / Dharanikota)	Palnadu/Guntur district, Andhra Pradesh (Krishna River)	Later capital shifted eastward (from Vasisthiputra Pulumavi onward) due to Shaka attacks in the west.
-
-Important Exam Nuances & PYQ Traps
-
-• UPSC vs. State PSC (TGPSC/APPSC) Framing: If an MCQ asks for the two main capitals of the Satavahanas, the answer is Pratishthana and Amaravati; if it asks for the earliest capital discovered through coins, select Kotilingala.
-• Traditional Puranic Seat: Older Andhra literary traditions occasionally cite Srikakulam (in Krishna district, Andhra Pradesh—not the modern north-coastal district) as an early Satavahana capital before Paithan.
-• Temporary Capitals: Inscriptions also mention Junnar (near Pune) and Benakataka (Nasik region, linked to Gautamiputra Satakarni) as secondary administrative centers.
-Would you like practice MCQs on Satavahana capitals and geography, or should we move on to Satavahana administration and coinage?
-Try without personalization
-+4
-•
-Testbook
-[Solved] What was the capital of the Satavahana Dynasty (60 BC - 225
-October 28, 2026 — Satavahana Dynasty: Pratishthana (capital of first king Simuka, built by King Ila, located on Godavari river in Aurangabad distric...
-•
-Wikipedia
-Satavahana dynasty
-The Nashik inscription describes Gautamiputra as the lord of Benakataka, suggesting that this was the name of his capital.
-•
-KP IAS Academy
-Ancient Telangana: Satavahanas, Ikshvakus and Vishnukundins
-30 Oct 2026 — Kotilingala was the first capital of the Satavahana dynasty. Coins with the seal of Simukha, the dynasty's founder, were discovere...
-Show all
-
-Kotilingala (Telangana) – An important early Satavahana centre; early Satavahana coins were discovered here.
-
-Pratishthana (Paithan, Maharashtra) – The principal capital of the Satavahanas.
-
-Amaravati (Andhra Pradesh) – An important Buddhist and political centre in the Krishna valley.
-
-just give number , name
-
-1. Kotilingala
-2. Pratishthana
-3. Amaravati
-Would you like to move on to Satavahana administration and society, or share your next set of notes?
-
-what we got in kotilingala
-
-Excavations at Kotilingala (conducted primarily between 1979 and 1983 under Dr. V. V. Krishna Sastry) unearthed coins of Simuka and pre-Satavahana kings, a massive mud fortification, Buddhist structures, and early urban trade artifacts.
-
-1. Numismatic Finds (Coins — Most Important for Exams)
-
-• Simuka’s Coins: Copper coins bearing the Brahmi legend "Siri Chimuka Sata" with an elephant and Ujjain symbol were found here, proving Simuka's historical rule in Telangana.
-• Pre-Satavahana Local Kings: Inscribed coins revealed previously unknown regional rulers who governed Telangana before the Satavahanas, specifically Gobhada, Samagopa, Narana, Kamvaya, and Sirivaya.
-• Punch-Marked Coins: A large hoard of around 400 silver and copper punch-marked coins from the Nanda and Mauryan periods proved the site's antiquity.
-• Feudatory & Later Coins: Excavators also recovered coins of later Satavahanas (like Kanha and Satakarni) alongside local chieftains titled Mahatalavara, Maharathi, and Mahasenapati.
-
-2. Fortifications & Urban Layout
-
-• Mud Fortification: Archaeologists uncovered a massive mud fort measuring roughly 1,054 meters by 330 meters, bounded by the Godavari River and Kapparaopeta Vagu.
-• Defensive Brick Structures: The fort walls featured baked-brick bastions and a prominent watchtower structure on the southeastern corner.
-• River Wharf: Remains of a brick landing facility near the Godavari bank confirmed that Kotilingala was a busy riverine trade port.
-
-3. Buddhist Remains
-
-• Stupa & Monasteries: Excavations revealed brick remains of an early Buddhist stupa, a vihara (monastery) complex, and chaitya grihas (prayer halls).
-• Buddhapadas & Sculptures: Later archaeological digs at the site also unearthed carved Buddhapadas (footprints of the Buddha) and early Buddhist stone sculptures.
-
-4. Daily Life, Craft & Trade Artifacts
-
-• Pottery & Seals: Finds included black-and-red ware, red-polished pottery, large storage jars, terracotta figurines, and inscribed seals made of bone and terracotta.
-• Beads & Ornaments: Artisans' presence was confirmed by shell bangles and beads crafted from semi-precious stones, crystal, glass, and terracotta.
-• Iron Implements: Everyday tools such as iron knives, nails, barber knives, and domestic stone querns were excavated across the 100-acre mound.
-Would you like the top exam PYQ traps specifically based on Kotilingala's coins, or should we move on to Satavahana administration and society?
-Try without personalization
-+9
-•
-Telangana360
-Kotilingala - Telangana360
-September 22, 2026 — Published studies record coins of Gobhada, Samagopa, Narana, Kamvaya/Sirivaya and other pre-Satavahana rulers, records 430 coins f...
-•
-Wikipedia
-Kotilingala - Wikipedia
-Excavated by V. V. Krishna Sastry; Satavahanas (coins of Chimuka/Simuka, Kanha, Satakarni; debated homeland/territory).
-•
-Exotic India Art
-A Catalogue of Kotalingala Coins | Exotic India Art
-A hoard of 400 punch marked coins were found as a hoard during the first year of excavations. Un-inscribed coins belonged imperial...
-Show all
-
-nashik guhalanu tolkapinchi raju
-
-నాసిక్ గుహలను (పాండవలేని గుహలు) శాతవాహన రాజులలో మొట్టమొదటగా కృష్ణుడు (కన్హుడు) తొలిపించాడు. అయితే, మొత్తం 24 గుహలున్న ఈ సముదాయాన్ని ఒకే రాజు కాకుండా పలువురు శాతవాహన రాజులు, శక పాలకులు వేర్వేరు కాలాల్లో తొలిపించారు.
-
-నాసిక్ గుహలను తొలిపించిన ముఖ్య శాతవాహన రాజులు
-
-• కృష్ణుడు / కన్హుడు (Krishna / Kanha): శాతవాహనులలో రెండవ రాజు. ఇతని పాలనలో 'మహామాత్ర' అనే అధికారి బౌద్ధ భిక్షువుల కోసం 19వ నంబర్ గుహను తొలిపించాడు. పరీక్షలలో "నాసిక్ గుహలను తొలిపించిన శాతవాహన రాజు ఎవరు?" అని అడిగితే ఇతని పేరే సరైన సమాధానం.
-• గౌతమీ బాలశ్రీ & వాశిష్ఠీపుత్ర పులోమావి: నాసిక్ గుహలలో అత్యంత పెద్దది, ప్రసిద్ధి చెందిన 3వ నంబర్ గుహను (Queen's Cave) గౌతమీపుత్ర శాతకర్ణి తల్లి గౌతమీ బాలశ్రీ తొలిపించి బౌద్ధ సంఘానికి దానం చేశారు. ఇది ఆమె మనవడు వాశిష్ఠీపుత్ర పులోమావి పాలనా కాలంలో పూర్తయింది.
-• యజ్ఞశ్రీ శాతకర్ణి (Yajna Sri Satakarni): ఇతని పాలనలో (7వ పాలనా సంవత్సరంలో) 20వ నంబర్ గుహ (విహారం) నిర్మాణం పూర్తయింది.
-• ఉషవదాతుడు (Ushavadata - శక పాలకుడు): శాతవాహనుల ప్రత్యర్థి అయిన క్షహరాట శక రాజు నహపానుడి అల్లుడు ఉషవదాతుడు ఇక్కడి 10వ నంబర్ గుహను (నహపాన విహారం) తొలిపించాడు.
-మీకు గౌతమీపుత్ర శాతకర్ణి నాసిక్ శాసనం (ప్రశస్తి) లోని ముఖ్య అంశాలు కావాలా, లేక మిగతా శాతవాహన రాజుల గురించి తెలుసుకోవాలనుకుంటున్నారా?
-+3
-•
-Wikipedia
-Nasik Caves - Wikipedia
-These are a group of twenty-four Early Buddhist caves whose excavation was financed by kings, merchants, devotees and foreigners w...
-•
-Facebook
-Pandu_lena caves,#Nasik - Facebook
-Popularly known as Pandu-lena or Pandava's Caves, the group of 24 cave excavation is located … 8 km southwest of Nasik town. The c...
-•
-KP IAS Academy
-Kanha Satavahana: Early Ruler & Buddhist Patron
-Satavahana early ruler, younger brother and successor of Simuka, and guardian to minor son Satakarni-I. Rule: Ruled for nearly eig...
-Show all
-
-whatis mean by tolapinchinia
-
-Tolipinchina (తొలిపించిన) is a Telugu word meaning "who got [it] carved out" or "commissioned the excavation of." In history, it is commonly used to describe rulers who funded and ordered artisans to carve rock-cut caves or dig wells out of solid stone.
-• Root Word: Toluchu (తొలుచు) means to carve, bore, hollow out, or engrave.
-• Causative Meaning: Because the king had workers carve the structure rather than digging it himself, Telugu uses the causative form tolipinchina ("caused to be carved").
-• Your Previous Phrase: "Nashik guhalanu tolipinchina raju" translates directly to "The king who got the Nasik caves excavated."
-Would you like to continue with your Satavahana history notes (in English or Telugu), or do you have another historical term you want translated?
-
-now explain the preivous telugu in english
-
-Among the Satavahana kings, Krishna (Kanha) was the first to commission the excavation of the Nasik Caves (Pandavleni Caves), though multiple Satavahana and Shaka rulers carved out different caves across this 24-cave complex over time.
-
-Key Rulers Who Excavated the Nasik Caves
-
-• Krishna (Kanha): As the second Satavahana king, he had a high-ranking official titled Mahamatra excavate Cave No. 19 for Buddhist monks, making him the standard exam answer for which Satavahana ruler initiated the Nasik caves.
-• Gautami Balashri and Vasisthiputra Pulumavi: The largest and most famous cave in the complex, Cave No. 3 (Queen's Cave), was commissioned by Gautamiputra Satakarni's mother, Gautami Balashri, for the Buddhist Sangha and was completed during the reign of her grandson Vasisthiputra Pulumavi.
-• Yajna Sri Satakarni: The excavation of Cave No. 20, a Buddhist monastery (vihara), was completed during the seventh regnal year of Yajna Sri Satakarni.
-• Ushavadata (Shaka Ruler): Ushavadata, the son-in-law of the Satavahanas' rival Kshaharata Shaka king Nahapana, commissioned Cave No. 10 (known as Nahapana Vihara) at the same site.
-Would you like the key exam points from Gautamiputra Satakarni's Nasik Prashasti inscription, or would you like to move on to the remaining Satavahana rulers?
-Try without personalization
-try to transalte the questiona dn answer inenglish onyu
-Yajna Sri Satakarni was the Satavahana king who built and gifted the Mahavihara at Sriparvata to Acharya Nagarjuna.
-
-English Translation of the Question
-
-• Question: "Who was the Satavahana king who built and gifted a Mahavihara (great monastery) at Sriparvata to Acharya Nagarjuna?"
-• Answer: Yajna Sri Satakarni (also known as Gautamiputra Yajna Sri Satakarni).
-
-Key Exam Facts
-
-• Location: Sriparvata is identified with modern-day Nagarjunakonda in the Krishna River valley.
-• Architectural Scale: According to the Chinese traveler Faxian (Fa-Hien), this monastery (also referred to as Parvata Vihara or Mahachaitya Vihara) was a massive five-story structure containing 1,500 rooms.
-• Royal Patronage: Yajna Sri Satakarni was the last great ruler of the Satavahana dynasty and a close contemporary and patron of Acharya Nagarjuna, the founder of the Madhyamika school of Mahayana Buddhism.
-Would you like more exam PYQ points on Yajna Sri Satakarni (such as his ship-motif coins and inscriptions), or do you have more Telugu quiz screenshots to translate and solve?
-Bharukachcha (modern Bharuch in Gujarat, known to Greco-Roman writers as Barygaza) was the most prominent international port during the Satavahana period, though Kalyan (Calliena) is also frequently accepted as the correct answer in exams when Bharukachcha is not listed among the options.
-
-English Translation of the Question
-
-• Question: "Which was the main international port during the Satavahana period?"
-• Primary Answer: Bharukachcha / Barygaza (modern Bharuch), followed by Kalyan and Sopara on the western coast.
-
-Key Exam Facts
-
-• Western Coast Ports (Indo-Roman Trade): Bharukachcha (Barygaza), Kalyan (Calliena), and Sopara (Supparaka) handled the bulk of maritime trade with the Roman Empire, Egypt, and Arabia, as documented in the Periplus of the Erythraean Sea.
-• Eastern Coast Ports (Southeast Asian Trade): Ghantasala (Kantakasela), Machilipatnam (Maisolia), Koddura (Gudur), and Motupalli were the primary ports facilitating trade with Burma (Suvarnabhumi) and Southeast Asia.
-• Trade Goods: Major exports included fine muslin textiles, ivory, pearls, spices, and semi-precious stones, while imports consisted of Roman gold and silver coins, wine, coral, lead, and glass.
-Would you like to share more Telugu quiz questions to translate and solve, or should we review Satavahana economy and coinage next?
-Option B — Kuntala Satakarni is the correct answer; Vatsyayana, the author of the Kamasutra, is traditionally associated with and mentions this Satavahana ruler in his text.
-
-English Translation of the Question
-
-• Question: "Vatsyayana, who composed the text Kamasutra, was a contemporary of which Satavahana king?"
-• Option A: Satakarni I
-• Option B: Kuntala Satakarni (Correct Answer)
-• Option C: Yajna Sri Satakarni
-• Option D: Simuka
-
-Key Exam Facts
-
-• Reference in Kamasutra: Vatsyayana explicitly mentions Kuntala Satakarni in the Kamasutra, noting that the king accidentally killed his chief queen, Malayavati, during passionate lovemaking.
-• Historical Nuance: Although modern historians date Vatsyayana's composition slightly later (around the 3rd century CE), state PSC exam keys treat him as a contemporary of Kuntala Satakarni based on this literary reference.
-• Language Shift: Kuntala Satakarni (the 13th Satavahana ruler) replaced Prakrit with Sanskrit as the official court language of the empire.
-• Court Scholars: His court hosted Sarvavarman, who wrote Katantra Vyakaranam to teach the king Sanskrit, and Gunadhya, who authored Brihatkatha in Paishachi Prakrit.
-Would you like to share more Telugu quiz screenshots to translate and solve, or review Satavahana literature and scholars in detail?
-Acharya Nagarjuna authored both Suhrullekha and Prajnaparamita Shastra.
-
-English Translation of the Question
-
-• Question: "Who authored the texts Suhrullekha and Prajnaparamita Shastra?"
-• Answer: Acharya Nagarjuna (often hailed in Indian history as the Second Buddha and the Indian Einstein).
-
-Key Exam Facts
-
-• Suhrullekha (Letter to a Friend): Written in Sanskrit as a friendly epistle of ethical and spiritual advice addressed to his close friend and royal patron, the Satavahana king Yajna Sri Satakarni.
-• Prajnaparamita Shastra: A foundational Mahayana Buddhist philosophical treatise explaining the doctrine of Sunyata (emptiness) and the perfection of wisdom.
-• Other Famous Works: Competitive exams frequently test his wider bibliography alongside these texts, including Madhyamika Karika, Ratnavali (which discusses the welfare state), Shunyata Saptati, and Rasaratnakara (on alchemy and medicine).
-• Connection to Satavahana History: He founded the Madhyamika school of Mahayana Buddhism and lived at Sriparvata (modern Nagarjunakonda), where Yajna Sri Satakarni built a massive Mahavihara for him.
-Would you like to share more Telugu quiz questions to translate and solve, or should we cover a complete list of Acharya Nagarjuna's titles and works for exam revision?
-•
-KP IAS Academy
-Acharya Nagarjuna: Life, Works & Philosophy
-Literary Works: Suhrullekha, Ratnavali (welfare state concept), Pragnaparamita Shastram, Aarogya Manjari, Rasavadham, Shunyata Sap...
-•
-Exotic India Art
-Nagarjuna's Philosophy as Presented in The Maha-Prajnaparamita Sastra | Exotic India Art
-Maha-prajnaparamita-sastra, a commentary ・ harmony with Sunyata, rejecting the misconstruction ・ causes clinging, conflict, and su...
-•
-Scribd
-Mahāprajñāpāramitāśāstra Overview | PDF | Śūnyatā | Mahayana
-Mahāprajñāpāramitāśāstra: Treatise on the Great Virtue of Wisdom by Nāgārjuna, translated from Sanskrit to Chinese by Kumārajīva (
-
- Satavahana gold coin was called Suvarna, and 1 Suvarna was equal to 35 silver Karshapanas.
- Karshapana (also called Kahapana in Prakrit) was the common name used for silver coins during the Satavahana period.
- •  In Naturalis Historia, Pliny notes that the Andhras (Satavahanas) possessed 30 fortified walled towns along with a massive army of 100,000 infantry, 2,000 cavalry, and 1,000 elephants.\\
-
-Vasisthiputra Pulumavi (also known as Pulumavi II) - His own inscription in Cave No. 3 at the Nasik Caves (dated to his 22nd regnal year) refers to him in Prakrit as Navanara-sami (Navanagara Swami), meaning "Lord of the New City."
-
-Acharya Nagarjuna is credited with constructing the stone railing (Shaila Prakaram) around the Amaravati Mahastupa, which was expanded and renovated under the royal patronage of later Satavahana kings such as Vasisthiputra Pulumavi and Yajna Sri Satakarni
-
-kolika [ kummari ] ruthi weavers
-
-Colonel Colin Mackenzie was the British archaeological surveyor who discovered the ruins of the Amaravati Stupa in 1797 CE
-n A Guide to Geography, Ptolemy mentions Pratishthana (modern Paithan) as Baithana and identifies it as the capital of the Satavahana king Siri Polemaios (Vasisthiputra Pulumavi) - ghantasal is the main port accoirdinbg to hium
-The only inscription issued by Pulumavi III—the Myakadoni rock inscription—was found in Bellary (Ballari) district of Karnataka.
-
-— V. S. Sukthankar is the correct answer; he argued that the Bellary region of present-day Karnataka was the original homeland (birthplace) of the Satavahanas.
- P. T. Srinivasa Iyengar (and S. A. Joglekar) is the correct answer; he argued that Maharashtra was the original homeland (Moola Nivasam) of the Satavahanas.
-
-vashista putra pulumavi shifted the cpaita form pratishtapnapura to amaravati
-potin coings made of copper, silver...
-karle chaity - largest and best preserved rock cut chaitya
-
-agrahara - tax exempt lands
-kalika - farmers / cultivators
-earliest evidence of land gratns - naneghat i
-
-mahasanghika / chaityaka buddhist sect flourished during satavahan periond i n amaravathi and nagarjunakonda
-dinarius - gold coing introduced druring trade with roman empoire
-• Amatya (Option A): A senior minister or provincial governor in charge of administering a district (Ahara) under the Satavahana system.
-• Shaulkika (Option B): The customs and toll officer responsible for collecting duties (Shulka) on merchandise at ports, trade routes, and market checkpoints.
-• Mahataraka (Option C): The royal chamberlain (chief palace official) who managed the internal affairs and security of the king's household.
-• Gaulmika (Option D): The rural military-cum-administrative headman who governed a village and commanded a small regiment (Gulma) of 9 chariots, 9 elephants, 25 horses, and 45 foot soldiers.
+**Important distinction:** **Maharathi** and **Mahabhoja** were important subordinate ruling groups, not ordinary village-level officers.
+
+### **3.3 Village and town administration**
+
+| Term             | Meaning                               |
+| ---------------- | ------------------------------------- |
+| **Gramika**      | Village headman                       |
+| **Grama**        | Village                               |
+| **Nigama**       | Town or market settlement             |
+| **Nigama Sabha** | Town or merchant-related assembly     |
+| **Gaulmika**     | Local military-administrative officer |
+
+**Note:** The exact duties and hierarchy of some local officers are reconstructed from limited inscriptions. Avoid memorising detailed troop numbers or a rigid administrative chart unless your prescribed textbook specifically gives them.
+
+### **3.4 Important administrative and occupational terms**
+
+| Term             | Meaning / function                                |
+| ---------------- | ------------------------------------------------- |
+| **Heranika**     | Treasurer                                         |
+| **Bhandagarika** | Officer connected with the treasury or storehouse |
+| **Lekhaka**      | Writer or record-keeper                           |
+| **Nibandhakara** | Registrar or record-keeper                        |
+| **Avesanin**     | Foreman or supervisor of artisans                 |
+| **Shaulkika**    | Customs or toll officer                           |
+| **Amatya**       | Minister / administrative officer                 |
+
+### **3.5 Guilds and economic life**
+
+- Agriculture was an important basis of the economy.
+- Trade and crafts also contributed significantly to economic activity.
+- Artisans and merchants organised themselves into occupational groups.
+
+Important terms:
+
+- **Shreni** – Guild or occupational association.
+- **Kulika** – Artisan or craft worker.
+- **Kolika** – Weaver.
+- **Gandhika** – Perfumer.
+- **Gahapati / Grihapati** – Household head or substantial householder.
+
+Guilds helped organise production, trade and economic activity. Inscriptions from the Deccan also record donations made by merchants, artisans and other social groups to Buddhist institutions.
+
+### **3.6 Agriculture and land**
+
+- Agriculture was an important source of wealth and revenue.
+- Irrigation and cultivation supported settled economic life.
+- **Agrahara** refers to a land grant, commonly associated with religious or Brahmanical beneficiaries and often carrying revenue privileges.
+- Land grants and donations are important evidence for the relationship between rulers, religious institutions and local society.
+
+**Fact check:** The Naneghat inscription is especially famous for royal genealogy and Vedic sacrifices. Do not label it as the earliest evidence of land grants without a specific supporting source.
+
+### **3.7 Trade and ports**
+
+The Satavahana period saw extensive inland and overseas trade. The Deccan was connected with western coastal ports, eastern coastal settlements and long-distance maritime routes.
+
+| Port / trading centre       | Modern identification / importance                                                                   |
+| --------------------------- | ---------------------------------------------------------------------------------------------------- |
+| **Bharukachcha / Barygaza** | Modern Bharuch, Gujarat; major western-coast international port                                      |
+| **Sopara / Supparaka**      | Important western-coast port                                                                         |
+| **Kalyan / Calliena**       | Western-coast port                                                                                   |
+| **Ghantasala**              | Important Andhra coastal trading centre                                                              |
+| **Koddura**                 | Ancient port or trading settlement identified in regional historical accounts                        |
+| **Maisolia**                | Name used by classical writers for a region or coastal trading area associated with the Andhra coast |
+
+**Main international port – exam answer:** **Bharukachcha / Barygaza** is a standard answer for the major western-coast international port. Ghantasala and other Andhra ports are important for regional coastal trade.
+
+### **3.8 Roman trade and foreign accounts**
+
+**Periplus of the Erythraean Sea**
+
+- An ancient Greek-language account of maritime trade.
+- Describes ports, coastal routes and commercial activity in the Indian Ocean.
+- Refers to **Barygaza**, an important western-coast trading port.
+- Provides evidence of trade between the Indian subcontinent and the Roman-Egyptian world.
+
+**Pliny the Elder**
+
+- His work **Naturalis Historia** contains information about India and its trade.
+- It describes the wealth and military strength attributed to the Andhras.
+- The account is a foreign literary source and should be treated as a classical report, not as a precise census of the Satavahana state.
+
+**Major exports and imports**
+
+| Exports                 | Imports            |
+| ----------------------- | ------------------ |
+| Textiles and fine cloth | Gold and silver    |
+| Ivory                   | Wine               |
+| Pearls                  | Coral              |
+| Spices                  | Glass              |
+| Semi-precious stones    | Other luxury goods |
+
+### **3.9 Coinage**
+
+Satavahana coins are important sources for political and economic history.
+
+| Coin / term               | Important information                                      |
+| ------------------------- | ---------------------------------------------------------- |
+| **Lead coins**            | A major feature of Satavahana coinage                      |
+| **Potin coins**           | Coins made from a copper-based alloy                       |
+| **Copper coins**          | Used in regional transactions                              |
+| **Silver coins**          | Less common; Gautamiputra restruck coins of Nahapana       |
+| **Karshapana / Kahapana** | A coin denomination or currency term used in ancient India |
+| **Suvarna**               | A term for a gold coin or gold monetary unit               |
+
+**Important coin evidence:**
+
+- Early Satavahana-related coins have been found at **Kotilingala**.
+- Coins bearing a legend read as **Sri Chimuka Satavahana** are associated with Simuka.
+- Gautamiputra Satakarni restruck silver coins of Nahapana.
+- The **Jogalthembi hoard** contains Nahapana's coins, many of them restruck.
+- **Yajna Sri Satakarni** issued coins bearing a ship motif.
+
+**Exam caution:** Do not memorise the statement “one Suvarna = 35 silver Karshapanas” as a universal Satavahana exchange rate. Coin values and standards varied by period and context. Also, do not describe Karshapana as exclusively a silver coin in every context.
+
+[image](https://www.google.com/s2/favicons?domain=https://digital.lib.washington.edu\&sz=32)
+
+Washington Digital Library+2
+
+## **4. Society, Religion & Literature**
+
+### **4.1 Social conditions**
+
+- Satavahana society included different social groups, occupational communities and religious traditions.
+- Agriculture, trade and crafts supported the growth of towns and settlements.
+- Inscriptions show donations by rulers, royal women, merchants, artisans and other individuals.
+
+### **4.2 Matronymics**
+
+- Satavahana rulers frequently used names derived from their mothers.
+- This naming practice is called a **matronymic** or **metronymic**.
+- It indicates the importance of the mother's name or lineage in royal identification.
+
+**Examples:**
+
+- **Gautamiputra** – associated with Gautami.
+- **Vasishthiputra** – associated with Vasishthi.
+
+**APPSC point:** Gautamiputra and Vasishthiputra are examples of matronymic names.
+
+### **4.3 Varna and social groups**
+
+- Gautamiputra Satakarni claimed to protect the fourfold **Varna** system.
+- His Nasik inscription uses titles that emphasise Brahmanical status and royal authority.
+- The Satavahana period also saw the presence and assimilation of people from different cultural backgrounds.
+
+**Foreign communities**
+
+- **Shakas** – Indo-Scythian groups.
+- **Yavanas** – a term used in Indian sources for Greeks and, in some contexts, other western foreigners.
+- **Pahlavas** – Parthians or people associated with the Iranian world.
+
+Gautamiputra Satakarni's title **Shaka-Yavana-Pahlava-nisudana** refers to his claim of defeating these groups.
+
+### **4.4 Household and occupational terms**
+
+| Term                     | Meaning                                        |
+| ------------------------ | ---------------------------------------------- |
+| **Gahapati / Grihapati** | Head of a household or substantial householder |
+| **Kolika**               | Weaver                                         |
+| **Gandhika**             | Perfumer                                       |
+| **Kulika**               | Artisan / craft worker                         |
+
+### **4.5 Religious conditions**
+
+Brahmanism, Buddhism and Jainism existed during the Satavahana period.
+
+#### **A. Brahmanism**
+
+- Satavahana rulers patronised Brahmanical religious traditions.
+- Some rulers performed Vedic sacrifices to express royal sovereignty.
+- Satakarni I's sacrifices are recorded in the **Naneghat inscription**.
+- Gautamiputra Satakarni's inscriptions emphasise his Brahmanical identity and protection of the Varna order.
+
+#### **B. Buddhism**
+
+- Buddhist institutions received donations from rulers, royal women, merchants and other donors.
+- Buddhist stupas, monasteries and cave complexes developed in the Deccan.
+- Important Buddhist centres included **Amaravati**, **Nasik**, **Karle** and **Nagarjunakonda**.
+- The **Mahasanghika** tradition and groups associated with the **Chaityaka** tradition are connected with the Buddhist history of the Andhra region.
+
+**Important Buddhist architectural terms:**
+
+- **Chaitya** – Buddhist prayer hall or worship space.
+- **Vihara** – Buddhist monastery or residence for monks.
+- **Mahavihara** – Large monastery.
+- **Stupa** – Buddhist commemorative and worship structure.
+
+#### **C. Jainism**
+
+- Jainism was also present in the Deccan during the Satavahana period.
+- The evidence does not justify describing every Satavahana ruler as exclusively Buddhist, Jain or Brahmanical.
+
+**APPSC distinction:** Satavahana rulers could perform Vedic sacrifices while Buddhist institutions also received donations. These traditions existed side by side.
+
+### **4.6 Acharya Nagarjuna and Buddhism**
+
+- **Acharya Nagarjuna** is associated with the development of the **Madhyamika** school of Mahayana Buddhism.
+- His philosophy emphasised **Sunyata** (emptiness).
+- Nagarjuna is traditionally associated with **Sriparvata**, identified in regional traditions with the Nagarjunakonda area.
+- Some accounts connect him with Yajna Sri Satakarni.
+
+**Works traditionally attributed to Nagarjuna:**
+
+| Work                       | Subject / importance                                                 |
+| -------------------------- | -------------------------------------------------------------------- |
+| **Suhrullekha**            | Letter containing ethical and spiritual advice                       |
+| **Prajnaparamita Shastra** | Buddhist philosophical work associated with the perfection of wisdom |
+| **Madhyamika Karika**      | Important work on Madhyamika philosophy                              |
+| **Ratnavali**              | Ethical and political advice                                         |
+
+**Caution:** Nagarjuna's dates, the identification of different Nagarjunas in tradition, and his exact relationship with particular Satavahana rulers remain debated. Treat the Yajna Sri–Nagarjuna association as a traditional or textbook association, not a securely dated contemporary relationship.
+
+### **4.7 Language and literature**
+
+- **Prakrit** was the principal language used in many Satavahana inscriptions.
+- **Brahmi** was the script used in these inscriptions.
+- Sanskrit also developed as an important language of learning and literary composition.
+
+#### **A. Hala – Gathasaptashati**
+
+| Feature    | Information                                               |
+| ---------- | --------------------------------------------------------- |
+| Ruler      | Hala                                                      |
+| Work       | **Gathasaptashati**                                       |
+| Other name | **Sattasai**                                              |
+| Language   | Maharashtri Prakrit                                       |
+| Verses     | Traditionally 700                                         |
+| Nature     | Short lyrical poems, especially on love and everyday life |
+
+- Hala is traditionally associated with the title **Kavivatsala**.
+- The work is an important example of Prakrit literature.
+
+#### **B. Gunadhya – Brihatkatha**
+
+| Feature  | Information     |
+| -------- | --------------- |
+| Author   | Gunadhya        |
+| Work     | **Brihatkatha** |
+| Language | Paisachi        |
+| Meaning  | Great Story     |
+
+- **Brihatkatha** is traditionally associated with Gunadhya.
+- The original work is lost.
+- Later Sanskrit works preserve stories connected with the Brihatkatha tradition.
+
+#### **C. Sarvavarman – Katantra Vyakarana**
+
+| Feature    | Information            |
+| ---------- | ---------------------- |
+| Author     | Sarvavarman            |
+| Work       | **Katantra Vyakarana** |
+| Other name | Kalapa Vyakarana       |
+| Language   | Sanskrit               |
+| Subject    | Grammar                |
+
+- Sarvavarman is traditionally connected with the Satavahana court and Kuntala Satakarni.
+- The work is associated with Sanskrit grammar.
+
+#### **D. Kutuhala – Lilavati / Lilavati Parinayam**
+
+- **Kutuhala** is traditionally credited with **Lilavai**, also called **Lilavati Parinayam**.
+- It is associated with Maharashtri Prakrit.
+- The story concerns King Hala and Princess Lilavati.
+- It is a literary tradition about Hala, not a contemporary inscriptional record.
+
+**Important literature match table**
+
+| Author / ruler | Work                             | Language                           |
+| -------------- | -------------------------------- | ---------------------------------- |
+| Hala           | **Gathasaptashati**              | Maharashtri Prakrit                |
+| Gunadhya       | **Brihatkatha**                  | Paisachi                           |
+| Sarvavarman    | **Katantra Vyakarana**           | Sanskrit                           |
+| Kutuhala       | **Lilavai / Lilavati Parinayam** | Prakrit, traditionally Maharashtri |
+
+[image](https://www.google.com/s2/favicons?domain=https://medhaai.in\&sz=32)
+
+TGPSC Paper I+1
+
+## **5. Art & Architecture (Amaravati School of Art)**
+
+### **5.1 Amaravati Mahachaitya**
+
+[drum-slab | British Museum](https://images.openai.com/static-rsc-4/tqWTrL_wkQNxXab5ajifOy-l585rUVN-RvHxzW01C0w1jDCLOqbSCPNmVhxC5in8TQ0_QozMjvJuwq3D9-QPHth6rtMPQOAZKtef7myBtfpy1q28ukzQ9454Yk9fzo9CaWPw24NQbInWnZOw7wHV74qhhx1P1QoaZFKtSFEhZV0?purpose=inline)
+
+[The Amaravati Marbles at the British Museum – Kevin Standage](https://images.openai.com/static-rsc-4/ldD9VcV1cFPu56n6pi4-BPpdOTDMycEegVTdD8v59XPKPmy_JaAc7mlDH_4seKDgxd_nzUot19ElmmU0EC-5tOIC0uJytGO_kIgdvp4fpL-QVbSRNtmHwoHn-xgr3pWpCYE8qb5uZ0HzvIq-ewDyTYrvLByEe9QpWAgxCZCMCcE?purpose=inline)
+
+[A history of storytelling through pictures | British Museum](https://images.openai.com/static-rsc-4/KxOE2aE9TMP_VfYG5aUH5QN9FoTsk8Mu_0fzAXe-txM-OaM7BAO2nhD6ICxVlatZ31BohA_wWzIbRt0qBsK_MDmH_HDohLQ0HTd_P2YOjsyJ4XPZtTMJz5b6XH_fHjuATteoIc8Efw2803EwZh72WkxliMcikRv5UjjL8_ith68?purpose=inline)
+
+13
+
+- **Amaravati Mahachaitya** was one of the most important Buddhist stupas in ancient Andhra.
+- It is situated near the **Krishna River**.
+- The monument developed over several stages, with important phases of construction and enlargement during the Satavahana and later periods.
+- It is famous for its detailed Buddhist narrative sculptures.
+- Its sculptures were mainly made of **limestone**, not white marble.
+- The art is known for movement, detailed human figures, decorative designs and scenes from Buddhist traditions.
+
+**Amaravati School of Art**
+
+- The Amaravati School is an important tradition of Buddhist sculpture.
+- It is recognised for narrative relief panels and elaborate stupa decoration.
+- Sculptures depict events from the life of the Buddha, Jataka stories and Buddhist symbols.
+
+**APPSC point:** Amaravati School of Art = Buddhist sculpture + limestone + narrative reliefs.
+
+### **5.2 Nagarjunakonda**
+
+[File:1st to 4th century Mahayana Buddhist site, Nagarjunakonda Andhra Pradesh, India - 22.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/gD4x_i0_NRp_J9nAjMXMEqjcQaYWFw_sI2UqnVNymeKe2_kUoC1Tt4qITvebzGUvGiD3HOkY7J_VITn9kZAOZ36esd8z3v51DVbNeQXZdl5TZ8lJswb0BoYjs9bGL9LG6uyPw2TPQJwVUmOJpp3xbDWNvAAjEyDHmsyDL3KpD3s?purpose=inline)
+
+[Nagarjunakonda Museum, Andhra Pradesh](https://images.openai.com/static-rsc-4/4KG7YZsIWBTVvDHpjkzWAqz6dSP-LlQkjoHQAJKz-EGNynDBQ33GkVWVnH5I_i2-VP0qdLXOlUML6KuvCWq7jDn0UqVWgL7FoAt3u85GCtbO5_5SYAFaHADx3i6bzAegPV0s30vf04Q8JBYtzIvjNtkWpGwAHz1DQCAI2bqb39I?purpose=inline)
+
+[Bharat Darshan – The Discovery of my Buddhist Heritage – Whole Dude – Whole Spirituality](https://images.openai.com/static-rsc-4/SbjfUSfIiXY3Ng7efrtWQhW51wcmo4locnweq0t3TtnRG-b0BVqKc3-llasPfFCcoo8tcSmSTBKPRAImBCKp4M8WdJLqLHf5-mdd5GC3JD_HFPMzb3aL9w8UvfkmyVvhlAg6_MzGkoZ7hGGbGtbQaIFNz6bxPa8NeYilSeQxlrg?purpose=inline)
+
+[National Portal and Digital Repository](https://images.openai.com/static-rsc-4/51BCdJ5EiQbb-uuFZ66E_z8GGnvo234qMRkuVQ9yD1yb428yvQubK8tuoBZfCza_UNM_qVIA0dX277w5rLSAl670qMTujxVuUkIAcPeInvxPK07Eu3aa94b4lkm6GJoQv5y05F2daWIwdiRRyskbQnNSxElsQLBVZmCQIKxmO-M?purpose=inline)
+
+[Nagarjunakonda Museum, Andhra Pradesh](https://images.openai.com/static-rsc-4/8-x3pnynYfwB14QHCOIkusemMUDMt_uLeKNhKCjUJ-ZLzn2-96rI-FGKPTtn8IPSubr6Wv6z-6eElglWn3gQEjaRMOOOLXL1Ee1HkiAnAs9DeY_jNiXTuYSXxM1vVZxHJzSjwHzLW7xWKgmKl8LmM6oY-tKohhnKBBgpxW8J-Hc?purpose=inline)
+
+[Travel Guide | Nagarjuna Sagar, Telangana, India](https://images.openai.com/static-rsc-4/v4tcFIZ2yt8dVsqjDfoAA50PeeZWQqvKs6DoKyel6BQjnYifZrXuw14yLHu4bg0QanEJEIE7mGmKJsJ4SSMzbGmFPcdwYPY6abXyj8YjCNmHBleYzNZ1ItLHgLnjViIVrtA_xj8a5Y1KNAeTtbCPaVOlzX2mc-vrqWekwvRQEaY?purpose=inline)
+
+[National Portal and Digital Repository](https://images.openai.com/static-rsc-4/7uYSo0115p9pn46Y7vplCg95a8wdtBVv5RkhmTxPpUC0yGTh2gqrGY350sDj4VlwC7LY915tMSXcZEOcyij5RTth0_UUUfjdL_Bcau1wKfCkzmhRKusNrQZtjfPKvFCWPcZx6KWc-YDNf1bZ_h64ITWqHFIRTk-UZ6VCpuZnEFU?purpose=inline)
+
+[Book tickets to Hills Of Nagarjunkonda With Ancient Remains](https://images.openai.com/static-rsc-4/uyKyBw91lbvhVFlHDrcM7b-_LGoXYi3vgnO7tp0ZKeg89CmUdilZXS9d5pAKLA9cgi827RF2e9mq0xupXCgH5WKFqqHCJ51QO9BuumKffbpeLzGhtjHJFD1x2fCQ2_iO5Jbbt7Fhd4zntupICmj2irgho_u408NDcJhJdyGLxeU?purpose=inline)
+
+[National Portal and Digital Repository](https://images.openai.com/static-rsc-4/9HkYmI6XQU0CnLMS8T6z0johDnsUr5RJ9_v_kfE5pQptcFOny93k0HYMfESZOPVvak_oEDRlZFXnsFioayErMHBIVNBWucltg1P7zYft1PO_z-6gun77nYCIHN-EvTONjnneaEgq-QfGnjmdC4YoCxMqwbtaD4BHGlO2jwnkOHM?purpose=inline)
+
+- **Nagarjunakonda** was an important Buddhist centre in the Krishna valley.
+- It is associated especially with the Ikshvaku period, although its Buddhist history connects with the wider early historic Andhra region.
+- The site contains remains of stupas, monasteries, religious structures and inscriptions.
+- It is traditionally associated with **Sriparvata** and Acharya Nagarjuna.
+
+**Exam caution:** Do not attribute all Nagarjunakonda monuments exclusively to the Satavahanas. Many important structures belong to the succeeding Ikshvaku period.
+
+### **5.3 Bhattiprolu**
+
+[en.wikipedia.org](https://en.wikipedia.org/wiki/Andhra_Pradesh?utm_source=chatgpt.com)
+
+- **Bhattiprolu** is an important early Buddhist archaeological site in Andhra Pradesh.
+- It is famous for its stupa and inscriptions.
+- The inscriptions are important for the study of early Brahmi script and regional writing traditions.
+- It provides evidence of the early spread of Buddhism in the Andhra region.
+
+### **5.4 Guntupalli**
+
+[Photographs from Cave and Stūpa Sites in Andhra Pradesh – Dharma Records](https://images.openai.com/static-rsc-4/ROj9UK69dv_4LN5-pW19r-f3Ig7ZD2rP-QK_6dSuM_fmjTR-dwVLqkBd31BFFRA6KOADplxdnHDfXd-w3CO9vTTtJ5ZYryjdacDrNyCjuQDD-kUxqaAQsEqPSeioviaiHnswLxvEduH8vzRP1okViXhqSwA2PaK0wubYQ_5CsPw?purpose=inline)
+
+[dharma-records.buddhasasana.net](https://dharma-records.buddhasasana.net/photos/photographs-from-cave-and-stupa-sites-in-andhra-pradesh?utm_source=chatgpt.com)
+
+- **Guntupalli** is an important Buddhist archaeological site in Andhra Pradesh.
+- It contains rock-cut caves, stupas and other Buddhist remains.
+- It is important for understanding early Buddhist architecture in the region.
+
+### **5.5 Jaggayyapeta**
+
+[Ox-hide ingot and other hieroglyphs on Jaggayyapeta frieze detailing wealth of a Cakravartin](https://images.openai.com/static-rsc-4/9bhkDxZ1Vgm32R1T7A7AEgU4teuJbsgliMamQUOSZraBcfXpCu9lcUy1tTpHcxlkFOaoYUro2G6ubH05vTmBMlFqbRDYOZEtZ3ZNkuBs25sK_hcaftosfeTYNGUFHduMT4LpUg77ZeE0_hLtfxZDunQB0GMsvOZWw5dA1DTFhgg?purpose=inline)
+
+[bharatkalyan1.rssing.com](https://bharatkalyan1.rssing.com/chan-6237423/article3863.html?utm_source=chatgpt.com)
+
+- **Jaggayyapeta** is an important Buddhist archaeological site.
+- It is associated with a Buddhist stupa and sculptural remains.
+- Its art is part of the wider Buddhist sculptural tradition of the Krishna valley.
+
+### **5.6 Ghantasala**
+
+[Four Stūpa Sites in Andhradesa](https://images.openai.com/static-rsc-4/jy8xSv1FY3RUCiXUKXGhZkQs6ayLzM8VdCwfaXFg1DzSE-yVVtwXQZjiX4De9FsLAq5xNOh2VUOC-Zs61VV6D-vZnqPfEu93w8S_a5YBfzqNMGc2Vat79Xfzx1dqCIcmyVPlJyyvxU8f9MPb_UsrIK9D18AePQP3oJieXIUvw-4?purpose=inline)
+
+[photodharma.net](https://photodharma.net/India/Stupa-Sites-in-Andhra/?utm_source=chatgpt.com)
+
+- **Ghantasala** was an important Buddhist and trading centre.
+- It is known for Buddhist stupa remains and archaeological evidence.
+- It is also associated with coastal trade.
+
+### **5.7 Karle and Nasik caves**
+
+[Blogs | Athiva Hotels & Resorts](https://images.openai.com/static-rsc-4/74GzxYUXaYQsQzOCBHTckjUz7I_Ku6d9EbRQ3DQPJ7RQBHkdv6GZS8NcPi3cJElEMv5y0KmT7OPvsdfEz3sUVjR7InDBUHjrjJOA7qF9OIdckcjPQQuklyHuGP-pfZkDxtbxyDYNTvKxOtWWfKSOZvVfcfG_J89yEDf2H3wB9AQ?purpose=inline)
+
+[Gautamiputra Satakarni | Military Wiki | Fandom](https://images.openai.com/static-rsc-4/oZ7ITuRKG6ifTp_EYel9jbB549B6KhvDV7cfW6NKha5aedDHjtW9DU1r8ZLQ980oN-a6OM1eBORpYCv5gLyu-AQtqwfP3-5DdmAEl3y_RBqa1L7MBpkw1W7AfOqWZgJ1kngIKvYI_0YVRYoFhnB8ez9vUy_uRJvLUMhpJJl9wqs?purpose=inline)
+
+[File:040 Cave 10, Inscription (33928437016).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/RQUcghzg-e7DfuQRZJJzhgXC1Q_r5NQEntTsiyJ30g0bky7DhJ_Lpqm4-rmlRBDc8Htvty71UZRCJUJrgYixjLdGoVdgBbj151619t4Zw5HYkfnoRnw2a-cfzq-TdWleQ-72011Fblie4fQOQJDhLuCHhJJHrBnzjAnx5aRVIJE?purpose=inline)
+
+[Nashik Travel Guide: Temples, Caves and Vineyards](https://images.openai.com/static-rsc-4/rRlBsQWbSe-f1UxsvRlRvPmpigPxEzPNg9S5RQAZTSBK4lyonTQ0QltUOmCl8tRYpJKlsscdkjYh6RHktXhvt9lIMy4VrmEZrsDojRwATHwPc8vHZtgLLU6Vxvp2JqpGKl-4NIhE1HD_hnQkAgnOR2ADKVGnEJsGzczEH5jsQH0?purpose=inline)
+
+[Carla Caves2](https://images.openai.com/static-rsc-4/CZq9UfbEQflqb0PJFEOou2ojZNEGV1AGvYLlTUeKIVk6XoS0JVGNo_FYYDcIilIs9yZ5caW47oDEpPNFeJFpj65d_xiEQRBtiPh2c_APWof7eQjsxwlkFwgQJVlw5livZXDTbzGm9XrPVYtf-CsqKdBqF5oQlh5iHyf5O-gOsLY_KQJQJrTmhZyTQ2dAFOas?purpose=inline)
+
+[Cave 12 and 13 : Facade of Vihara of Pandavleni Caves, Nasik, Maharashtra, India.](https://images.openai.com/static-rsc-4/6dOBpv4hrHTSkazSQJ1ZBG1v9dkW_YF768IfREtVU8Zcyz2ANyYmfBqyAQfEnIXPbAg7Tapse8Q66vaCpJ77ntP7WFhQ6dVvEAM9l_x-_KEzN9-TILDMmjoX7VUuUr5qd8_VCygrvL_nDtEugyVTV27GAVUEzLO75fC2nwzrdjPROxwsfxlzd4cQ3wUiCnTB?purpose=inline)
+
+[Satavahanas: Deccan’s First Empire Builders (100 BCE – 3rd CE)](https://images.openai.com/static-rsc-4/7WWwfU1AsfBpHZy9fh9Bwe4hADqryp-CL64E4TfJUi6Vsu4MKTXaX-PbI0nBtZUp_r1TT-FaRhpSEPnouVpqDoG6PPuBIO0oJS4vHY0LqzXO2LdfR66s-2EmbcAjfAWmfJi8pIcHVUyA3PjMEhu_R2TtQqIA4BkzI2Z0mHxPV6A?purpose=inline)
+
+[Cave 18 : Facade of chaitya of Pandavleni Cave. Contains beautiful carvings and stupa. Nasik, Maharashtra, India.](https://images.openai.com/static-rsc-4/Mqe4Yee-5wx0eLrHXhe1N7d2j0x8CCdmy8Piuxn2Tq0BgZkr9v-C08XsTgqBm3ffuLeSCcf7ep4LhGLolCeGExR4op-6EcfKLx7Pd2nuCIUXiR5NUf9cqgg51rmFGpPtgsj_86Rq_Ehov4HbituLSrf4-O1JHU_2DCZ9gHr2is0VksLTEMKhuamnS8QzG1Rh?purpose=inline)
+
+[Pandavleni or The Trirashmi Caves or Nashik Caves](https://images.openai.com/static-rsc-4/LjUjhF8npHuqNknIHJ_KkwNO4BJAdFM3sEDvxpal3F6_wCZfFSe6HYLYBKouft9MebiPdN6w0n3iRPUKRXZsu8pvKlT-YRLBM_YLtXZ5mnn8GN2h3C01hiGbfvp_5SsnYzShQI2qyacEJsJc7Nl_U9wOszGHtkcHFh_h9qkXcxyQiW2S_Fxo2UpLqtd86BMK?purpose=inline)
+
+**Karle**
+
+- Located in Maharashtra.
+- Famous for its large rock-cut **Chaitya** hall.
+- Important for Buddhist architecture and inscriptions recording donations.
+
+**Nasik / Pandavleni**
+
+- Located in Maharashtra.
+- Contains a group of Buddhist caves.
+- Important inscriptions are associated with Kanha, Gautami Balashri, Gautamiputra Satakarni and other donors.
+- **Cave 19** is associated with the early Satavahana period and Kanha.
+- **Cave 3** is associated with the famous inscription of Gautami Balashri.
+
+### **5.8 Quick monument revision**
+
+| Site               | Important feature                                    |
+| ------------------ | ---------------------------------------------------- |
+| **Amaravati**      | Mahachaitya; limestone Buddhist sculptures           |
+| **Nagarjunakonda** | Buddhist centre; stupas and monasteries              |
+| **Bhattiprolu**    | Buddhist stupa and early inscriptions                |
+| **Guntupalli**     | Rock-cut Buddhist caves and stupas                   |
+| **Jaggayyapeta**   | Buddhist stupa and sculptures                        |
+| **Ghantasala**     | Buddhist remains and coastal trade                   |
+| **Karle**          | Famous rock-cut Chaitya hall                         |
+| **Nasik**          | Buddhist caves and important Satavahana inscriptions |
+
+**Archaeological fact:** Colonel Colin Mackenzie is associated with the discovery of the Amaravati Stupa ruins in 1797. The Amaravati museum's archaeological records identify Satavahana-period stupa sculptures as limestone objects.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://nmma.nic.in\&sz=32)
+
+Natl Mission for Music+2
+
+
+
+## **6. Summary Tables, APPSC Traps & 25 Bold One-Line Revision Bits**
+
+### **6.1 Match the following – Rulers, inscriptions and achievements**
+
+| Ruler / person               | Inscription / title / evidence                      | Key achievement or importance                                               |
+| ---------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------- |
+| Simuka                       | Coins associated with Kotilingala; Puranic accounts | Founder of the dynasty                                                      |
+| Krishna / Kanha              | Nasik Cave 19 inscription                           | Mahamatra associated with Buddhist monks                                    |
+| Satakarni I                  | Naneghat inscription; Dakshinapathapati             | Vedic sacrifices and early expansion                                        |
+| Naganika                     | Naneghat inscription                                | Records royal lineage and sacrifices                                        |
+| Satakarni II                 | Sanchi gateway tradition                            | Associated with northern expansion                                          |
+| Hala                         | Gathasaptashati                                     | Prakrit literary patron                                                     |
+| Gautamiputra Satakarni       | Nasik inscription of Gautami Balashri               | Defeated Nahapana                                                           |
+| Vasishthiputra Pulumavi      | Navanagaraswami                                     | Successor of Gautamiputra                                                   |
+| Vasishthiputra Sri Satakarni | Junagadh inscription of Rudradaman I                | Satakarni ruler defeated twice by Rudradaman, generally identified with him |
+| Yajna Sri Satakarni          | Ship-motif coins                                    | Last great Satavahana ruler; maritime trade                                 |
+| Pulumavi III / IV            | Different dynastic lists                            | Identity of the final ruler varies by list                                  |
+
+### **6.2 Match the following – Authors, books and languages**
+
+| Author / ruler    | Book                             | Language / subject                     |
+| ----------------- | -------------------------------- | -------------------------------------- |
+| Hala              | **Gathasaptashati**              | Maharashtri Prakrit                    |
+| Gunadhya          | **Brihatkatha**                  | Paisachi                               |
+| Sarvavarman       | **Katantra Vyakarana**           | Sanskrit grammar                       |
+| Kutuhala          | **Lilavai / Lilavati Parinayam** | Prakrit, traditionally Maharashtri     |
+| Acharya Nagarjuna | **Suhrullekha**                  | Sanskrit; ethical and spiritual advice |
+| Acharya Nagarjuna | **Madhyamika Karika**            | Buddhist philosophy                    |
+
+### **6.3 Important inscriptions and their significance**
+
+| Inscription / site | Associated ruler / person         | What it tells us                                  |
+| ------------------ | --------------------------------- | ------------------------------------------------- |
+| Naneghat           | Naganika and Satakarni I          | Royal genealogy, titles and Vedic sacrifices      |
+| Nasik Cave 19      | Kanha's reign                     | Mahamatra and Buddhist monks                      |
+| Nasik Cave 3       | Gautami Balashri                  | Praise of Gautamiputra Satakarni                  |
+| Junagadh           | Rudradaman I                      | Two victories over a Satakarni ruler              |
+| Amaravati          | Various donors and rulers         | Buddhist establishment and regional history       |
+| Kotilingala coins  | Early Satavahana and local rulers | Early political and economic history of Telangana |
+
+### **6.4 APPSC Traps & Fact Checks**
+
+| Common statement / confusion                                                      | Correct understanding                                                                                                                          |
+| --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Simuka is the son of Kanha                                                        | Simuka is traditionally followed by his brother Krishna / Kanha.                                                                               |
+| Simuka's defeat of Susarman is established by contemporary inscription            | It is the Puranic account; the exact historical chronology is debated.                                                                         |
+| Satavahanas are called only Andhras                                               | Inscriptions and coins use Satavahana forms; the Puranas commonly use Andhra.                                                                  |
+| Andhrabhritya is unquestionably the same as Satavahana                            | Its precise meaning and application are debated.                                                                                               |
+| The dynasty definitely originated at Kotilingala                                  | Kotilingala is an important early centre; the original homeland remains debated.                                                               |
+| Kotilingala, Pratishthana and Amaravati were three undisputed successive capitals | Pratishthana is the principal capital in major historical accounts; Kotilingala was an early centre and Amaravati an important eastern centre. |
+| Krishna / Kanha founded the dynasty                                               | Simuka is the traditional founder; Kanha was his successor.                                                                                    |
+| Kanha's inscription is the same as Gautami Balashri's Nasik inscription           | Kanha is associated with Cave 19; Gautami Balashri's famous inscription is in Cave 3.                                                          |
+| Satakarni I's wife was Gautami Balashri                                           | Naganika was Satakarni I's queen; Gautami Balashri was Gautamiputra Satakarni's mother.                                                        |
+| Dakshinapathapati refers to Gautamiputra alone                                    | The title is associated with Satakarni I in the Naneghat tradition; a related title also occurs in later records.                              |
+| Gautamiputra defeated Rudradaman                                                  | Gautamiputra defeated Nahapana; Rudradaman later claimed victories over a Satakarni ruler.                                                     |
+| Nahapana was a Satavahana ruler                                                   | Nahapana belonged to the Western Kshatrapa / Kshaharata line.                                                                                  |
+| Rudradaman defeated Gautamiputra Satakarni                                        | The ruler defeated twice is generally identified as Vasishthiputra Sri Satakarni.                                                              |
+| Pulumavi and Vasishthiputra Sri Satakarni are the same ruler                      | They are distinct rulers in the commonly accepted sequence.                                                                                    |
+| Hala wrote Brihatkatha                                                            | Hala is associated with Gathasaptashati; Gunadhya with Brihatkatha.                                                                            |
+| Gathasaptashati was written in Sanskrit                                           | It is in Maharashtri Prakrit.                                                                                                                  |
+| Gunadhya wrote Brihatkatha in Sanskrit                                            | It is traditionally associated with Paisachi.                                                                                                  |
+| Sarvavarman wrote a Prakrit grammar                                               | Katantra Vyakarana is a Sanskrit grammar work.                                                                                                 |
+| Amaravati sculptures were made of white marble                                    | The principal material was limestone.                                                                                                          |
+| Nagarjunakonda's monuments all belong to the Satavahanas                          | Many important monuments belong to the succeeding Ikshvaku period.                                                                             |
+| Karle is famous for its Vihara only                                               | Karle is especially famous for its large rock-cut Chaitya hall.                                                                                |
+| Karshapana was always a silver coin                                               | Karshapana is a coin denomination / currency term; do not assume one metal in every context.                                                   |
+| One Suvarna always equalled 35 silver Karshapanas                                 | This should not be memorised as a universal Satavahana exchange rate.                                                                          |
+| Yajna Sri Satakarni was the first Satavahana ruler                                | He was one of the last great rulers.                                                                                                           |
+| Pulumavi III is definitely the last ruler                                         | Some lists give Pulumavi III, while others mention Pulumavi IV; the lists differ.                                                              |
+
+### **6.5 Additional facts from the uploaded material – use with caution**
+
+These details appeared in the supplied notes but need more careful treatment before being used as fixed APPSC facts:
+
+1. **Kuntala Satakarni and Vatsyayana:** Traditional literary association; exact dates and historical contemporaneity are uncertain.
+2. **Kuntala Satakarni and the Sanskrit court language:** Do not state that he formally replaced Prakrit with Sanskrit as the official language without a reliable inscriptional source.
+3. **Yajna Sri Satakarni and Acharya Nagarjuna:** A traditional association, but exact contemporary dates and the specific monastery-building story are not firmly established.
+4. **Faxian and the five-storey monastery:** Faxian travelled centuries after the Satavahana period. His account cannot independently prove that Yajna Sri built a monastery for Nagarjuna.
+5. **Naneghat as the earliest land-grant evidence:** The famous Naneghat record is primarily important for royal genealogy and Vedic sacrifices. Do not use it as a land-grant fact without a separate source.
+6. **Pulumavi III / IV:** The last ruler's identity varies among lists. Follow the specific textbook used for the question.
+7. **Ptolemy and ports:** Classical place-name identifications such as Maisolia and Ghantasala require care; do not assume every ancient geographical name refers to a single modern town with certainty.
+
+### **6.6 25 Bold One-Line Revision Bits**
+
+1. **Simuka is traditionally regarded as the founder of the Satavahana dynasty.**
+2. **The Puranas commonly refer to the Satavahanas as the Andhras.**
+3. **The Matsya Purana tradition is associated with a list of 30 Andhra kings.**
+4. **The Puranas connect Simuka with the overthrow of Susarman, the last Kanva ruler.**
+5. **Kotilingala is an important early Satavahana archaeological centre in Telangana.**
+6. **Pratishthana, identified with Paithan, was the principal Satavahana capital.**
+7. **Dhanyakataka / Amaravati was an important political and Buddhist centre in the Krishna valley.**
+8. **Krishna, also called Kanha, is traditionally regarded as the successor of Simuka.**
+9. **Nasik Cave 19 is associated with Kanha's reign and mentions a Mahamatra.**
+10. **Naganika, the wife of Satakarni I, issued the famous Naneghat inscription.**
+11. **Satakarni I is associated with the titles Dakshinapathapati and Apratihata-chakra.**
+12. **The Naneghat inscription records two Ashvamedha sacrifices and one Rajasuya sacrifice.**
+13. **Hala is traditionally associated with Gathasaptashati in Maharashtri Prakrit.**
+14. **Gathasaptashati is also known as Sattasai and traditionally contains 700 verses.**
+15. **Gunadhya is the traditional author of Brihatkatha in Paisachi.**
+16. **Sarvavarman is associated with Katantra Vyakarana, a Sanskrit grammar work.**
+17. **Gautamiputra Satakarni defeated Nahapana of the Kshaharata Western Kshatrapa line.**
+18. **The Jogalthembi hoard contains Nahapana's silver coins, many restruck by Gautamiputra Satakarni.**
+19. **Gautami Balashri's Nasik inscription praises her son Gautamiputra Satakarni.**
+20. **Tri-samudra-toya-pita-vahana is a title associated with Gautamiputra Satakarni.**
+21. **Vasishthiputra Pulumavi is associated with the title Navanagaraswami.**
+22. **Rudradaman's Junagadh inscription records two victories over a Satakarni ruler.**
+23. **Yajna Sri Satakarni is famous for issuing coins with a ship motif.**
+24. **Amaravati Mahachaitya is famous for Buddhist limestone sculptures and narrative reliefs.**
+25. **Satavahana inscriptions mainly used Prakrit language and Brahmi script.**
+
+**Final exam reminder:** For APPSC, give special priority to the Naneghat inscription, Nasik inscriptions, Gautamiputra's victory over Nahapana, Satavahana literary works, administrative terminology, Kotilingala coins, Amaravati sculpture and the distinction between Satavahana and Ikshvaku monuments.
