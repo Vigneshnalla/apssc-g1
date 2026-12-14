@@ -71,10 +71,11 @@
 * **Buddhist Conversion Sculptures:** Some interpretations of stone reliefs at Nagarjunakonda connect Virapurushadatta with a shift from Brahmanism to Buddhism; this interpretation is **debated** and should not be treated as an established fact.
 
 ### **3.3 Vasishthiputra Ehuvala Chamtamula (3rd Ruler)**
-* **First Sanskrit Inscriptions in South India:** Transitioned royal epigraphs from Prakrit towards **Sanskrit**, issuing some of the earliest known Sanskrit inscriptions in South India at Nagarjunakonda (such as the *Pushpabhadrasvamin* and *Ashtabhujaswami* records).
+* **Earliest Long Sanskrit Inscriptions in South India:** Transitioned royal epigraphs from Prakrit to pure **Sanskrit**, issuing the **earliest known long Sanskrit inscriptions in South India** at Nagarjunakonda (such as the *Pushpabhadrasvamin* and *Ashtabhujaswami* records; distinct from Rudradaman I's Junagadh inscription, which is the earliest in all India).
 * **Rise of Brahmanical Temples:** Witnessed a major revival of structural Brahmanical temples at Nagarjunakonda—notably dedicated to **Karttikeya (Skanda / Mahasena)**, **Pushpabhadrasvamin** (Shiva), **Sarvadeva**, and **Ashtabhujaswami** (Vishnu).
 * **Continued Buddhist Patronage:** Buddhism continued to flourish alongside Brahmanism—his queen **Khamduvula** and sister **Kodabalisiri** donated monasteries (*Viharas*) to Buddhist sects (including the *Bahushrutiya* and *Mahishasaka* sects).
-* **Language Transition:** His reign is an important stage in the transition from **Prakrit to Sanskrit** in official inscriptions.
+
+
 
 ### **3.4 Vasishthiputra Rudrapurushadatta (Last Known Ruler)**
 * **Inscriptions & Lineage:** Fourth and last known ruler in the principal inscriptional genealogy; his mother **Vammabhatta** belonged to the Saka Kshatrapa family of Ujjain (recorded on her *Chhaya Stambha* at Nagarjunakonda). His **Gurazala inscription** (dated to his **11th regnal year**, published in *Epigraphia Indica*) is an important late record.
@@ -100,9 +101,13 @@
 ### **4.2 Economy, Trade & Land Measurement**
 * **Maritime Trade:** Economy was boosted by overseas trade through the major coastal port of **Ghantasala** (classical *Kantakasela*) in the Krishna delta.
 * **Roman Trade:** Roman coins found in the wider Andhra region are evidence of trade links with the **Roman Empire**. They should be treated as evidence of regional trade connections rather than proof that every coin belonged specifically to the Ikshvaku state.
-* **Merchant and Artisan Guilds (*Shrenis*):** **Shreni** was the term for an organised guild of merchants or artisans. Guilds played a role in trade, craft production and donations to religious institutions.
-* **Abhira Vasushena Inscription:** This inscription is associated with religious and public works at Nagarjunakonda. Do not identify it as direct proof of merchant-guild donations without additional evidence.
+- **Merchant & Artisan Guilds (*Shrenis*):** **Shrenis** were organized guilds of merchants and artisans that regulated trade, craft production, and permanent monetary endowments (*Akshaya Nivi*).
+  - **Nagarjunakonda Guild Inscriptions:** Epigraphs at **Nagarjunakonda** (dated to the reigns of Virapurushadatta and Ehuvala Chamtamula) provide direct evidence of guilds and donations, specifically mentioning the **Parnika Shreni** (guild of betel-leaf sellers) and **Pusina / Puvika Shreni** (guild of sweetmeat makers).
+- **Abhira Vasushena Inscription (Year 30):** Found at **Nagarjunakonda**, this Sanskrit-Prakrit record documents the installation of a wooden image of eight-armed Vishnu (**Ashtabhujasvamin**) on *Setagiri* hill and the excavation of two water tanks by Abhira general **Shivasepa** and allies (Saka Rudradaman of Avanti and Vishnu-rudra-shivalananda Satakarni of Vanavasi).
+
 * **Land Measurement:** **Hala** (plough-measure) served as a standard unit of agricultural land measurement (reflected in Chamtamula I's *Hala-shata-sahasra* land donations).
+- **Jaggayyapeta Inscription (Krishna / NTR District):** Dated to the **20th regnal year of Mathariputra Virapurushadatta** (Prakrit-Brahmi); records the erection of five *Ayaka* pillars at the *Velagiri* Mahachaitya by an artisan (**Avesanin**) named **Siddhartha** (son of merchant Nakachanda of Mahakandurura), serving as key APPSC exam evidence for **artisan/merchant guilds (*Srenis*) and lay donations** during the Ikshvaku period.
+- **Kodavali Inscription (Pithapuram, Kakinada / East Godavari District):** Actually belongs to the **Satavahana period** (dated to the **2nd regnal year of Vasishthiputra Chandasri / Chandra Satakarni**), recording the excavation of a water well/cistern on *Kudura* hill by a minister (*Amatya*) named **Bhavagopa**—commonly used as a distractor option in Ikshvaku inscription MCQs.
 
 ---
 
@@ -129,7 +134,7 @@
 * **Human Figures:** Nagarjunakonda sculptures are known for lively, graceful and naturalistic representations of human figures, often shown in expressive poses and narrative scenes.
 * **Amaravati School of Art:** Ayaka pillars and Buddhist sculptural traditions at Nagarjunakonda are closely associated with the broader **Amaravati School of Art** tradition.
 * **Nagarjunakonda Mahachaitya (Great Stupa):**
-  * **Wheel-Shaped Plan:** Built on a unique **wheel-shaped plan with spokes** (brick walls radiating like spokes of a wheel) to give structural strength and stability to the massive dome.
+  * **Wheel-Shaped Plan:** Built on a unique **wheel-shaped plan with spokes** ( walls radiating like spokes of a wheel) to give structural strength and stability to the massive dome.
   * **Ayaka Pillars (*Ayaka-kambhas*):** Sets of **five free-standing stone pillars** mounted on rectangular platforms (*Ayaka* projections) at the four cardinal directions of the stupa (representing the five major events of Buddha's life: Birth, Great Renunciation, Enlightenment, First Sermon, and *Mahaparinirvana*).
 * **Monastic & Civic Architecture:**
   * **Vihara:** Residential quadrangular monastery with cells around an open courtyard for Buddhist monks.
@@ -197,3 +202,10 @@
 28. **Devakula** refers to a memorial or shrine-like structure; its association with North Indian / Kushana influence is a useful MCQ point.
 29. **The sculptures of Nagarjunakonda** are known for lively and graceful human figures and narrative scenes.
 30. **The Ikshvaku period** witnessed the coexistence of Brahmanical temple patronage and extensive Buddhist donations by royal women and lay donors.
+
+
+• Identity: Chamtisri (also spelled Shantisri) was the sister of founder Vasishthiputra Chamtamula I and the paternal aunt (and mother-in-law) of King Mathariputra Virapurushadatta.
+• Contribution: According to the Nagarjunakonda Ayaka Pillar inscriptions, she was the foremost royal patron of Buddhism during the Ikshvaku period, funding the construction, expansion, and renovation of the Great Stupa (Mahachaitya / Mahastupa) at Nagarjunakonda (belonging to the Aparamahavinaseliya sect) and erecting stone Ayaka pillars during Virapurushadatta's reign.
+
+
+VIHARA SERVED AS RESIDENCE FOR MONKS AT NAGARJUNAKIONDA COMPLEX DURING THE IKSHVAKU RULE
