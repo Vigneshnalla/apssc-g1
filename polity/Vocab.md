@@ -1,12 +1,41 @@
-Yes. That will actually be **better for revision**. I’ll group words with the **same or closely related meanings**, so you can learn them together instead of memorising them separately.
-
 # APPSC Polity — Final Vocabulary Dictionary
 
-### Grouped by Similar Meaning
+## Contents
 
----
+- [Grouped by similar meaning](#grouped-by-similar-meaning)
+  - [Propose or suggest](#1-propose-or-suggest)
+  - [Formally approve or accept](#2-formally-approve-or-accept)
+  - [Decision or decide](#3-decision-or-decide)
+  - [Discussion or thinking before decision](#4-discussion-or-thinking-before-decision)
+  - [Represent or include](#5-represent-or-include)
+  - [Rule, idea or basic concept](#6-rule-idea-or-basic-concept)
+  - [Power, control or authority](#7-power-control-or-authority)
+  - [Law and legal terms](#8-law-and-legal-terms)
+  - [Court and judiciary](#9-court-and-judiciary)
+  - [Government and governing](#10-government-and-governing)
+  - [Government bodies](#11-government-bodies)
+  - [Election and voting](#12-election-and-voting)
+  - [Members and representation](#13-members-and-representation)
+  - [Constitution and constitution-making](#14-constitution-and-constitution-making)
+  - [People, society and social conditions](#15-people-society-and-social-conditions)
+  - [Political ideologies and systems](#16-political-ideologies-and-systems)
+  - [Religion and State](#17-religion-and-state)
+  - [Citizenship and loyalty](#18-citizenship-and-loyalty)
+  - [Boundaries and areas](#19-boundaries-and-areas)
+  - [Public protest and opposition](#20-public-protest-and-opposition)
+  - [Position and leadership](#21-position-and-leadership)
+  - [Formal and official action](#22-formal-and-official-action)
+  - [Bill and law-making](#23-bill-and-law-making)
+  - [Agreement and procedure](#24-agreement-and-procedure)
+  - [President and constitutional process](#25-president-and-constitutional-process)
+  - [Important general words](#26-important-general-words)
+- [Core government terms](#core-government-terms)
+- [Additional terms and explanations](#additional-terms-and-explanations)
 
-## 1. PROPOSE / SUGGEST
+## Grouped by Similar Meaning
+
+
+### 1. Propose or suggest
 
 | Word            | Meaning                                                   |
 | --------------- | --------------------------------------------------------- |
@@ -15,9 +44,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Scheme**      | A proposal or planned arrangement.                        |
 | **Resolution**  | A formal decision or statement passed by an organisation. |
 
----
 
-## 2. FORMALLY APPROVE / ACCEPT
+### 2. Formally approve or accept
 
 | Word            | Meaning                                                      |
 | --------------- | ------------------------------------------------------------ |
@@ -26,9 +54,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Enacted**     | Officially made into law.                                    |
 | **Promulgated** | Officially announced or brought into effect by an authority. |
 
----
 
-## 3. DECISION / DECIDE
+### 3. Decision or decide
 
 | Word            | Meaning                                                   |
 | --------------- | --------------------------------------------------------- |
@@ -36,18 +63,16 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Resolution**  | A formal decision or statement passed by an organisation. |
 | **Accordingly** | As a result of that decision; therefore.                  |
 
----
 
-## 4. DISCUSSION / THINKING BEFORE DECISION
+### 4. Discussion or thinking before decision
 
 | Word              | Meaning                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
 | **Deliberations** | Careful and detailed discussions, especially before making a decision. |
 | **Interpreted**   | Explained or understood through the meaning of words or provisions.    |
 
----
 
-## 5. REPRESENT / INCLUDE
+### 5. Represent or include
 
 | Word               | Meaning                                                           |
 | ------------------ | ----------------------------------------------------------------- |
@@ -57,9 +82,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Enshrined**      | Formally included and protected in the Constitution.              |
 | **Provides for**   | Makes arrangements for / establishes.                             |
 
----
 
-## 6. RULE / IDEA / BASIC CONCEPT
+### 6. Rule, idea or basic concept
 
 | Word                 | Meaning                                     |
 | -------------------- | ------------------------------------------- |
@@ -70,9 +94,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Basic philosophy** | Fundamental ideas or beliefs.               |
 | **Essence of**       | The most important/basic idea of something. |
 
----
 
-## 7. POWER / CONTROL / AUTHORITY
+### 7. Power, control or authority
 
 | Word             | Meaning                                                                 |
 | ---------------- | ----------------------------------------------------------------------- |
@@ -82,9 +105,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Exercises**    | Uses / carries out / actually performs.                                 |
 | **Exercised**    | Used or carried out.                                                    |
 
----
 
-## 8. LAW / LEGAL TERMS
+### 8. Law and legal terms
 
 | Word            | Meaning                                                                             |
 | --------------- | ----------------------------------------------------------------------------------- |
@@ -100,9 +122,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Execution**   | Enforcement of a court's judgement or order.                                        |
 | **Derogation**  | Reduction or weakening of something.                                                |
 
----
 
-## 9. COURT / JUDICIARY
+### 9. Court and judiciary
 
 | Word                | Meaning                                                                            |
 | ------------------- | ---------------------------------------------------------------------------------- |
@@ -112,9 +133,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Execution**       | Enforcement of a court's judgement or order.                                       |
 | **Quasi-judicial**  | Partly judicial in nature, although not performed by a regular court.              |
 
----
 
-## 10. GOVERNMENT / GOVERNING
+### 10. Government and governing
 
 | Word                | Meaning                                                                                              |
 | ------------------- | ---------------------------------------------------------------------------------------------------- |
@@ -126,9 +146,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Welfare**         | Well-being, safety and good condition of people.                                                     |
 | **Welfare state**   | A state that works to improve the social and economic well-being of its people.                      |
 
----
 
-## 11. GOVERNMENT BODIES
+### 11. Government bodies
 
 | Word                          | Meaning                                                                                                     |
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -141,9 +160,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Attorney General of India** | The highest legal adviser to the Central Government.                                                        |
 | **Electoral College**         | The group of people who are allowed to elect someone.                                                       |
 
----
 
-## 12. ELECTION / VOTING
+### 12. Election and voting
 
 | Word                    | Meaning                                                                                                    |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -154,9 +172,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Nominated member**    | A member of the House who did not become a member through an election.                                     |
 | **Naturalised citizen** | A person who becomes a citizen through a legal process rather than automatically being a citizen by birth. |
 
----
 
-## 13. MEMBERS / REPRESENTATION
+### 13. Members and representation
 
 | Word                    | Meaning                                                                       |
 | ----------------------- | ----------------------------------------------------------------------------- |
@@ -165,9 +182,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Electoral College**   | The group of people legally allowed to elect someone.                         |
 | **Political community** | A group of people living together under a common political system/government. |
 
----
 
-## 14. CONSTITUTION / CONSTITUTION-MAKING
+### 14. Constitution and constitution-making
 
 | Word                            | Meaning                                                                                                     |
 | ------------------------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -179,9 +195,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Constitutional instructions** | Directions given by the Constitution to the government about what it should do while governing the country. |
 | **Instrument of Instructions**  | Instructions given to government authorities regarding how they should exercise their powers.               |
 
----
 
-## 15. PEOPLE / SOCIETY / SOCIAL CONDITIONS
+### 15. People, society and social conditions
 
 | Word                    | Meaning                                                                                                               |
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------- |
@@ -194,9 +209,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Identity**            | “Who we are.”                                                                                                         |
 | **Values**              | “What we believe is important.”                                                                                       |
 
----
 
-## 16. POLITICAL IDEOLOGIES / SYSTEMS
+### 16. Political ideologies and systems
 
 | Word                    | Meaning                                                                                                                                          |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -208,27 +222,24 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Dictatorial**         | Using power in an authoritarian way, without allowing proper opposition or control.                                                              |
 | **Tyrannically**        | Using power in a cruel, oppressive or unfair way without respecting people's rights.                                                             |
 
----
 
-## 17. RELIGION / STATE
+### 17. Religion and State
 
 | Word        | Meaning                                   |
 | ----------- | ----------------------------------------- |
 | **Sacred**  | Related to religion or religious matters. |
 | **Secular** | Related to non-religious/state matters.   |
 
----
 
-## 18. CITIZENSHIP / LOYALTY
+### 18. Citizenship and loyalty
 
 | Word                    | Meaning                                                                                                                 |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | **Naturalised citizen** | A person who becomes a citizen of a country through a legal process rather than automatically being a citizen by birth. |
 | **Allegiance**          | Loyalty or commitment.                                                                                                  |
 
----
 
-## 19. BOUNDARIES / AREAS
+### 19. Boundaries and areas
 
 | Word             | Meaning                                                                          |
 | ---------------- | -------------------------------------------------------------------------------- |
@@ -238,9 +249,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Undemarcated** | Not yet officially marked.                                                       |
 | **Dominion**     | A self-governing country that was still formally connected to the British Crown. |
 
----
 
-## 20. PUBLIC PROTEST / OPPOSITION
+### 20. Public protest and opposition
 
 | Word                  | Meaning                                                               |
 | --------------------- | --------------------------------------------------------------------- |
@@ -249,9 +259,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **On the other hand** | In contrast.                                                          |
 | **Withheld**          | Held back / not allowed to proceed.                                   |
 
----
 
-## 21. POSITION / LEADERSHIP
+### 21. Position and leadership
 
 | Word              | Meaning                                                                       |
 | ----------------- | ----------------------------------------------------------------------------- |
@@ -260,9 +269,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Pioneer**       | One of the early people.                                                      |
 | **Eminent**       | Famous and highly respected, especially because of knowledge or achievements. |
 
----
 
-## 22. FORMAL / OFFICIAL ACTION
+### 22. Formal and official action
 
 | Word             | Meaning                                            |
 | ---------------- | -------------------------------------------------- |
@@ -275,9 +283,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Resolved**     | Formally decided.                                  |
 | **Accordingly**  | As a result of that decision / therefore.          |
 
----
 
-## 23. BILL / LAW-MAKING
+### 23. Bill and law-making
 
 | Word                | Meaning                                                           |
 | ------------------- | ----------------------------------------------------------------- |
@@ -290,9 +297,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Levy**            | Legally impose the tax.                                           |
 | **Proceeds**        | Money/revenue obtained from the tax.                              |
 
----
 
-## 24. AGREEMENT / PROCEDURE
+### 24. Agreement and procedure
 
 | Word                | Meaning                                                         |
 | ------------------- | --------------------------------------------------------------- |
@@ -301,9 +307,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Fresh reference** | Sending the Bill again for consideration.                       |
 | **In pursuance of** | In accordance with or to carry out.                             |
 
----
 
-## 25. PRESIDENT / CONSTITUTIONAL PROCESS
+### 25. President and constitutional process
 
 | Word               | Meaning                                                                                                                    |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------- |
@@ -312,9 +317,8 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Interregnum**    | A period when there is no person occupying an important official position between two successive holders of that position. |
 | **Ceremonial**     | Duties performed as a symbol or representative of the country.                                                             |
 
----
 
-## 26. IMPORTANT GENERAL WORDS
+### 26. Important general words
 
 | Word              | Meaning                                                             |
 | ----------------- | ------------------------------------------------------------------- |
@@ -332,59 +336,28 @@ Yes. That will actually be **better for revision**. I’ll group words with the 
 | **Protection**    | Keeping your right safe.                                            |
 | **Enforcement**   | Making sure that a right is protected and actually given effect.    |
 
----
+## Core government terms
 
-# ⭐ 3 Core Government Terms to Remember
+| Term | Meaning |
+| --- | --- |
+| **Legislature** | Makes laws. |
+| **Executive** | Runs the government and implements laws. |
+| **Judiciary** | Decides disputes and interprets laws. |
+| **Parliament** | The President, Lok Sabha and Rajya Sabha together. |
+| **State Legislature** | The Legislative Assembly and, where applicable, the Legislative Council. |
+| **President** | Head of State; represents India at the constitutional level. |
+| **Prime Minister** | Head of Government; leads the Council of Ministers and day-to-day government. |
+| **Government** | The people and institutions that administer the country, make policy and implement programmes. |
+| **Coalition** | An alliance of political parties formed to create or support a government. |
+| **Discretion** | The freedom to decide based on judgment when rules allow a choice. |
+| **Caretaker Prime Minister** | A Prime Minister who continues temporarily until a new government is formed. |
+| **Preside over** | Officially lead and conduct a meeting or House proceeding. |
+| **Administer an oath** | Formally conduct the ceremony in which a person takes an oath. |
+| **Swear an oath** | Make a solemn or formal promise. |
+| **Incumbent** | The person currently holding an office. |
+| **Spokesperson** | A person who officially communicates an organisation's or government's views. |
+| **Pleasure** | Willingness or approval, in the relevant context. |
+| **Furnish** | Provide or give information. |
+| **United Front** | A coalition of political parties that formed the Central Government in 1996. |
 
-**Legislature → Makes laws**
-
-**Executive → Runs the government and implements laws**
-
-**Judiciary → Decides disputes and interprets laws**
-
-And:
-
-**Parliament → President + Lok Sabha + Rajya Sabha**
-
-**State Legislature → Legislative Assembly + Legislative Council (where applicable)**
-
-This grouping should work better as your **final revision dictionary** because similar words are kept together instead of being scattered alphabetically.
-
-
-Preside over means to officially lead and conduct the proceedings of a meeting or House.
-
-President → Head of State
-
-The President represents the Indian State/nation at the constitutional level.
-
-Prime Minister → Head of Government
-
-The Prime Minister leads the government and its day-to-day functioning through the Council of Ministers.
-
-The Government means the people who actually run the country's administration and make policy decisions.
-The Prime Minister leads the Council of Ministers, and together they handle the day-to-day running of the country.
-
-For example:
-
-Deciding government policies
-Running ministries
-Taking administrative decisions
-Implementing programmes
-Coalition means two or more political parties joining together to form or support a government because no single party has enough seats to form the government alone.
-
-Discretion means the freedom or choice to decide something based on your own judgment, when the rules do not give only one compulsory option.
-
-What does “ignoring the precedent of caretaker Prime Minister” mean?
-
-A caretaker Prime Minister is a Prime Minister who continues temporarily until a new government/Prime Minister is properly established.
-Here, administers means officially conducts or gives the oath.
-Swears here means makes a solemn/formal promise.
-
-“death of an incumbent Prime Minister” means:
-
-👉 The death of the Prime Minister who is currently holding the office.
-Spokesman → person who officially communicates the views of an organisation/government
-
-Pleasure here means willingness or approval.
-Furnish means to provide or give information.
-United Front was a coalition of several political parties that came together to form the Central Government in 1996.
+In context, "ignoring the precedent of a caretaker Prime Minister" means departing from the earlier practice of having a caretaker Prime Minister continue temporarily until a successor is established.
