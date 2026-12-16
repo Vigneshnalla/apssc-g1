@@ -3,7 +3,6 @@
 ## Contents
 
 - [Top 50 MCQs: Important Constitutional Amendment Acts](#top-50-mcqs-important-constitutional-amendment-acts)
-- [APPSC Group 2 – Indian Polity](#appsc-group-2-indian-polity)
 - [Election Commission of India – Top 40 MCQs](#election-commission-of-india-top-40-mcqs)
 - [Anti-Defection Law – Top 40 MCQs](#anti-defection-law-top-40-mcqs)
 - [Kesavananda Bharati Case (1973) – 40 MCQs](#kesavananda-bharati-case-1973-40-mcqs)
@@ -11,10 +10,11 @@
 - [30 Important MCQs](#30-important-mcqs)
 - [APPSC Group 2 – Indian Polity: Municipalities](#appsc-group-2-indian-polity-municipalities)
 - [60 Important MCQs](#60-important-mcqs)
-- [Centre–State Relations: 40 MCQs](#centrestate-relations-40-mcqs)
+- [Centre–State Relations: 40 MCQs](#centre-state-relations-40-mcqs)
 - [Supreme Court of India – 50 MCQs](#supreme-court-of-india-50-mcqs)
 - [APPSC Group 2 – Indian Polity: Nature of the Indian Constitution (MCQs)](#appsc-group-2-indian-polity-nature-of-the-indian-constitution-mcqs)
 - [APPSC Group 2 – Indian Polity: 73rd and 74th Constitutional Amendment Acts (MCQs)](#appsc-group-2-indian-polity-73rd-and-74th-constitutional-amendment-acts-mcqs)
+- [APPSC Group 2 – Indian Polity: 73rd and 74th Constitutional Amendment Acts (MCQs)](#appsc-group-2-indian-polity-73rd-and-74th-constitutional-amendment-acts-mcqs-1)
 - [APPSC Group 2 – Indian Polity: Directive Principles of State Policy (DPSP): 50 MCQs](#appsc-group-2-indian-polity-directive-principles-of-state-policy-dpsp-50-mcqs)
 - [Panchayati Raj Institutions – 60 MCQs](#panchayati-raj-institutions-60-mcqs)
 - [APPSC / AP High Court / TSPSC – Indian Polity](#appsc-ap-high-court-tspsc-indian-polity)
@@ -492,7 +492,6 @@ These are worth remembering for APPSC exams:
 
 **Study suggestion:** Give special priority to Amendments 1, 7, 24, 25, 26, 42, 44, 52, 61, 69, 73, 74, 86, 91, 97, 101, 102, 103, 104, 105 and 106. These cover several frequently tested constitutional provisions.
 
-## APPSC Group 2 – Indian Polity
 
 ## Election Commission of India – Top 40 MCQs
 
@@ -924,7 +923,6 @@ Understood. You want the **40 MCQs from the original Anti-Defection Law transcri
 
 Below are all 40 in your preferred format: **Question → Four options → Correct answer directly below.** I have corrected factual errors in the transcript and reconstructed options where the audio did not provide them.
 
-## APPSC Group 2 – Indian Polity
 
 ## Anti-Defection Law – Top 40 MCQs
 
@@ -1316,7 +1314,6 @@ Below are all 40 in your preferred format: **Question → Four options → Corre
 **Answer: B) The group consisting of members of a House belonging to that political party**
 
 **Important corrections made:** Questions 10, 26, 32, 38 and 39 have been carefully corrected or qualified because the transcript's explanations were inaccurate or incomplete. In particular, the Tenth Schedule does not apply to local body elections or Presidential and Vice-Presidential elections.
-## APPSC Group 2 – Indian Polity
 
 ## Kesavananda Bharati Case (1973) – 40 MCQs
 
@@ -2553,7 +2550,6 @@ I have kept the requested format: **four options and the correct answer immediat
   [image](https://www.google.com/s2/favicons?domain=https://www.cgg.gov.in\&sz=32)
 
   CGG+1
-## APPSC Group 2 – Indian Polity
 
 ## Centre–State Relations: 40 MCQs
 
@@ -2962,7 +2958,6 @@ The questions below follow your transcript, with factual and wording corrections
 
 
 These 40 MCQs cover the main concepts in the transcript. For complete preparation, also revise Articles **257, 261, 265, 267, 282, 285, 279A, 340 and 252**, along with the West Bengal Memorandum and the recommendations of the Sarkaria and Punchhi Commissions.
-## APPSC Group 2 – Indian Polity
 
 ## Supreme Court of India – 50 MCQs
 
@@ -4795,7 +4790,6 @@ legislative.gov.in+3
 
 These distinctions are especially useful for APPSC statement-based questions.
 
-## APPSC Group 2 – Indian Polity
 
 ## Panchayati Raj Institutions – 60 MCQs
 
@@ -6400,7 +6394,6 @@ For AP High Court and APPSC examinations, revise these especially:
 - Constitutional bodies and their appointments.
 
 These 100 questions are useful for revision, but don't treat them as a complete substitute for studying the relevant Polity chapters.
-## APPSC Group 2 – Indian Polity
 
 ## Fundamental Rights – 50 Important MCQs
 
