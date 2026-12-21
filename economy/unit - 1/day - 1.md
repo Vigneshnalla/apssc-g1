@@ -517,72 +517,24 @@ $$
 
 It measures the price level of domestically produced final goods and services relative to the base year.
 
-## **3.10 GDP, GNP, GNI and National Income**
+## **3.10 National Income Aggregates**
 
-### **GDP and GNP**
+National income accounting combines three adjustments: gross to net (subtract depreciation), domestic to national (add NFIA), and market price to factor cost (subtract net indirect taxes). Day 2 has a [quick formula recap](day%20-%202.md#a-national-income-quick-formula-recap); this file is the main reference for these concepts.
 
-GDP is based on the location of production.
+| Aggregate | Formula |
+| --- | --- |
+| GDP at market prices | GDPₘₚ |
+| GDP at factor cost (traditional) | GDPₘₚ − NIT |
+| NDP at market prices | GDPₘₚ − Depreciation |
+| NDP at factor cost (traditional) | NDPₘₚ − NIT |
+| GNP at market prices | GDPₘₚ + NFIA |
+| GNP at factor cost (traditional) | GNPₘₚ − NIT |
+| NNP at market prices | GNPₘₚ − Depreciation |
+| National Income (traditional) | NNP at factor cost = NNPₘₚ − NIT |
 
-GNP is based on the income of a country's residents, using the traditional textbook terminology.
+**Net indirect taxes (NIT) = indirect taxes − subsidies.** In modern national accounts, GDP at market prices and GVA at basic prices are used; factor-cost aggregates are retained here for traditional textbook questions.
 
-$$
-GNP=GDP+NFIA
-$$
-
-Where:
-
-$$
-NFIA=Factor\ Income\ Received\ from\ Abroad -Factor\ Income\ Paid\ Abroad
-$$
-
-Modern national accounting commonly uses the term **Gross National Income (GNI)**.
-
-$$
-GNI=GDP+Net\ Primary\ Income\ from\ Abroad
-$$
-
-### **Gross and Net**
-
-$$
-Net=Gross-Depreciation
-$$
-
-Depreciation is also called consumption of fixed capital.
-
-It represents the value of fixed capital used up through wear and tear and normal obsolescence during production.
-
-### **Net Domestic Product and National Income**
-
-$$
-NDP_{MP}=GDP_{MP}-Depreciation
-$$
-
-$$
-NDP_{FC}=NDP_{MP}-Net\ Indirect\ Taxes
-$$
-
-NDP is the net value of production within domestic territory. NNP is the corresponding net measure based on residents' income (GDP/GNP terminology in the traditional framework), after adding net factor income from abroad to domestic product. In the traditional textbook framework, **NNP at factor cost** is called National Income.
-
-### **Traditional Textbook National Income Formula**
-
-$$
-NNP\_{MP}=GNP\_{MP}-Depreciation
-$$
-
-$$
-NNP\_{FC}=NNP\_{MP}-Net\ Indirect\ Taxes
-$$
-
-Where:
-
-$$
-Net\ Indirect\ Taxes=Indirect\ Taxes-Subsidies
-$$
-
-Traditionally, NNP at factor cost is called National Income in many Indian economics textbooks.
-
-**Exam caution:** This is a traditional textbook framework. Modern Indian national accounts use updated concepts and valuation methods. Do not assume that every current official national income figure is published using the old factor-cost terminology.
-
+**Current base-year update:** MoSPI's national accounts series uses **2022–23** as the GDP base year, replacing 2011–12. See the [MoSPI national accounts information](https://www.mospi.gov.in/faq).
 # **4. Market Failure and the Role of Government**
 
 ## **4.1 What Is Market Failure?**
@@ -1980,86 +1932,3 @@ First understand:
 These distinctions are particularly useful for APPSC statement-based questions.
 
 **One important note:** These are consolidated lecture-based notes with factual corrections and standard concepts added. I have not labelled any question as an APPSC previous-year question without verifying its actual paper and year. You can use your *Indian Economy by Nitin Singhania, 7th Edition* alongside these notes for further textbook cross-checking.
-
-
-
-
---------------
-
-Here is the complete, step-by-step chain of all 8 National Income aggregates—in exact logical order from start to finish—so you never confuse one term with another.
-
-The 3 Golden Bridges (Memorize Just These 3 Rules)
-
-Every single term in National Income is just a combination of 3 switches:
-
-Switch	From \(\rightarrow \) To	Exact Action
-1. Gross \(\leftrightarrow \) Net
-	Gross \(\rightarrow \) Net	Subtract Depreciation (- Dep)
-2. Domestic \(\leftrightarrow \) National
-	Domestic \(\rightarrow \) National	Add NFIA (+ NFIA)
-3. Market Price \(\leftrightarrow \) Factor Cost
-	Market Price \(\rightarrow \) Factor Cost	Subtract Net Indirect Taxes (- NIT)
-
-(Where \(\text{NFIA} = \text{Income from abroad} - \text{Income to abroad}\), and \(\text{NIT} = \text{Indirect Taxes} - \text{Subsidies}\).)
-
-All 8 Terms One-by-One in Exact Order
-
-
-Step 1: \(\text{GDP}_{\text{MP}}\) (Gross Domestic Product at Market Price)
-
-• What it is: The starting point—total market value of all final goods & services produced inside India's borders (including wear & tear and taxes).
-• Formula: \(\text{GDP}_{\text{MP}} = C + I + G + (X - M)\)
-
-e remove Imports (\(M\)) because GDP only measures goods made inside India, and imported foreign goods are already secretly counted inside \(C\), \(I\), and \(G\).
-
-
-Step 2: \(\text{GDP}_{\text{FC}}\) (Gross Domestic Product at Factor Cost)
-
-• What it is: Same domestic output, but government taxes are removed (and subsidies added back) to show actual factory production cost.
-• Formula: \(\text{GDP}_{\text{FC}} = \text{GDP}_{\text{MP}} - \text{NIT}\)
-
-Step 3: \(\text{NDP}_{\text{MP}}\) (Net Domestic Product at Market Price)
-
-• What it is: Inside India's borders at market price, after removing wear & tear (Depreciation) of machines.
-• Formula: \(\text{NDP}_{\text{MP}} = \text{GDP}_{\text{MP}} - \text{Depreciation}\)
-
-Step 4: \(\text{NDP}_{\text{FC}}\) (Net Domestic Product at Factor Cost) — Domestic Income
-
-• What it is: Pure net income generated inside India's borders (after removing both Depreciation and Taxes).
-• Formula: \(\text{NDP}_{\text{FC}} = \text{NDP}_{\text{MP}} - \text{NIT}\)
-
-Step 5: \(\text{GNP}_{\text{MP}}\) (Gross National Product at Market Price)
-
-• What it is: Shifts focus from borders to Normal Residents of India (adds Indians earning abroad, subtracts foreigners earning in India), still at market price with depreciation included.
-• Formula: \(\text{GNP}_{\text{MP}} = \text{GDP}_{\text{MP}} + \text{NFIA}\)
-
-Step 6: \(\text{GNP}_{\text{FC}}\) (Gross National Product at Factor Cost)
-
-• What it is: Normal residents' gross output after removing indirect taxes.
-• Formula: \(\text{GNP}_{\text{FC}} = \text{GNP}_{\text{MP}} - \text{NIT}\)
-
-Step 7: \(\text{NNP}_{\text{MP}}\) (Net National Product at Market Price)
-
-• What it is: Normal residents' output after removing Depreciation, still valued at market price.
-• Formula: \(\text{NNP}_{\text{MP}} = \text{GNP}_{\text{MP}} - \text{Depreciation}\)
-
-Step 8: \(\text{NNP}_{\text{FC}}\) (Net National Product at Factor Cost) — National Income (NI)
-
-• What it is: The final destination—pure net income earned strictly by Normal Residents of India, after removing both Depreciation and Indirect Taxes.
-• Formula: \(\text{NNP}_{\text{FC}} = \text{NNP}_{\text{MP}} - \text{NIT}\)
-
-Visual Roadmap of All 8 Steps
-
-
-One-Sentence Recap of the Whole Chain
-
-Start at \(\text{GDP}_{\text{MP}}\), subtract Depreciation to get Net (\(\text{NDP}\)), add \(\text{NFIA}\) to get National (\(\text{NNP}\)), and subtract \(\text{NIT}\) to reach National Income (\(\text{NNP}_{\text{FC}}\)).
-Would you like to plug 4 numbers into this exact chain for a 1-minute practice check, or move on to Personal Income (PI) & Disposable Income (DPI)?
-
-NI (National Income) is always \(\text{NNP}_{\text{FC}}\) (Net National Product at Factor Cost)—it is NNP, NOT NDP.
-• First person to calculate India's National Income & Per-Capita Income: Dadabhai Naoroji in 1867–68 (in his book Poverty and Un-British Rule in India), estimating India's PCI at ₹20 per year.
-• First scientific estimation: Dr. V.K.R.V. Rao in 1931–32 (estimating PCI at ₹62).
-
-o measure how much inflation occurred across the entire economy, divide Nominal GDP by Real GDP:
-\(\text{GDP\ Deflator}=\left(\frac{\text{Nominal\ GDP}}{\text{Real\ GDP}}\right)\times 100\)
-In our Year 2 mango example:

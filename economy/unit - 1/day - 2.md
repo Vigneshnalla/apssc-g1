@@ -4,476 +4,30 @@ These notes cover **National Income**, **Economic Structure**, and **Economic Pl
 
 ## Contents
 
-- [A. National Income of India](#a-national-income-of-india)
+- [A. National Income: Quick Formula Recap](#a-national-income-quick-formula-recap)
 - [B. Occupational Pattern and Sectoral Distribution](#b-occupational-pattern-and-sectoral-distribution)
 - [C. Economic Planning and Policy](#c-economic-planning-and-policy)
 - [APPSC Traps and Fact Checks](#apppsc-traps-and-fact-checks-day-2-remaining-topics)
 - [Important Years, People and Associations](#quick-revision--important-years-people-and-associations)
 - [Sources and verification notes](#sources-and-verification-notes)
 
-# **A. National Income of India**
-
-## **1. Meaning of National Income**
-
-National income refers to the total income earned by the normal residents of a country from their productive economic activities during a given period, usually one financial year.
-
-It includes income earned through:
-
-- Wages and salaries.
-- Rent.
-- Interest.
-- Profit.
-- Mixed income of self-employed persons.
-
-**Important:** National income is a flow concept. It is measured over a period of time, generally one year.
-
-### **Basic concepts**
-
-| Term            | Meaning                                           |
-| --------------- | ------------------------------------------------- |
-| Production      | Creation of goods and services                    |
-| Income          | Earnings received from production                 |
-| Expenditure     | Spending on final goods and services              |
-| National Income | Income earned by normal residents from production |
-
-The same economic activity can be measured through production, income or expenditure. In principle, all three approaches give the same total.
-
-## **2. Basic concepts of National Income Accounting**
-
-### **A. Gross and Net**
-
-**Gross** means depreciation has not been deducted.
-
-**Net** means depreciation has been deducted.
-
-Depreciation is also called *Consumption of Fixed Capital (CFC)*.
-
-It represents the loss in value of fixed assets due to normal wear and tear, ageing and use.
-
-Example: A machine loses some of its value after being used for production. This loss is depreciation.
-
-$$
-\text{Net}=\text{Gross}-\text{Depreciation}
-$$
-
-| Gross concept         | Net concept              |
-| --------------------- | ------------------------ |
-| Includes depreciation | Depreciation is deducted |
-| GDP                   | NDP                      |
-| GNP                   | NNP                      |
-
-### **B. Domestic and National**
-
-**Domestic** refers to production within the geographical boundaries of a country.
-
-**National** refers to income earned by the normal residents of a country, whether they earn it inside or outside the country.
-
-The difference is Net Factor Income from Abroad (NFIA).
-
-$$
-\text{National}=\text{Domestic}+\text{NFIA}
-$$
-
-**NFIA = Factor income received from abroad − Factor income paid abroad.**
-
-Example:
-
-- An Indian resident earns factor income from another country: included in India's national income.
-- A foreign resident earns factor income from production in India: included in India's domestic product, but not India's national income.
-
-**Important:** Remittances sent by relatives working abroad are generally current transfers, not factor income. Therefore, they are not included in NFIA.
-
-### **C. Market Price and Factor Cost**
-
-**Market Price (MP):** Price paid by the final purchaser.
-
-**Factor Cost (FC):** Income received by the factors of production for their contribution to production.
-
-Under the traditional textbook formula:
-
-$$
-\text{Factor Cost}=\text{Market Price}-\text{Net Indirect Taxes}
-$$
-
-Where:
-
-$$
-\text{NIT}=\text{Indirect Taxes}-\text{Subsidies}
-$$
-
-Therefore:
-
-$$
-FC=MP-IT+Subsidies
-$$
-
-Example:
-
-- Market price = ₹1,000
-- Indirect taxes = ₹100
-- Subsidies = ₹20
-
-$$
-FC=1000-100+20=₹920
-$$
-
-| Term               | Meaning                                          |
-| ------------------ | ------------------------------------------------ |
-| Indirect taxes     | Taxes imposed on goods and services, such as GST |
-| Subsidies          | Financial support provided by the government     |
-| Net Indirect Taxes | Indirect taxes minus subsidies                   |
-
-**Current accounting clarification:** India's modern national accounts use concepts such as GVA at basic prices and GDP at market prices. Factor cost is an older textbook concept. Learn the traditional formula because it remains useful for understanding older national income questions.
-
-## **3. Important National Income Aggregates**
-
-### **A. Gross Domestic Product (GDP)**
-
-GDP is the total market value of all final goods and services produced within the domestic territory of a country during a given period.
-
-**Important features:**
-
-- Includes final goods and services.
-- Includes production within domestic territory.
-- Includes production by domestic and foreign-owned production units located in the country.
-- Excludes intermediate goods to avoid double counting.
-- It is measured over a specific period.
-
-Example:
-
-A foreign company produces cars in India. The value added through its production in India is included in India's GDP.
-
-### **B. Net Domestic Product (NDP)**
-
-NDP is GDP after deducting depreciation.
-
-$$
-\boxed{NDP=GDP-\text{Depreciation}}
-$$
-
-It represents domestic production after accounting for the consumption of fixed capital.
-
-### **C. Gross National Product (GNP)**
-
-GNP measures the value of final goods and services produced by the normal residents of a country, irrespective of where the production takes place.
-
-$$
-\boxed{GNP=GDP+NFIA}
-$$
-
-### **D. Net National Product (NNP)**
-
-NNP is GNP after deducting depreciation.
-
-$$
-\boxed{NNP=GNP-\text{Depreciation}}
-$$
-
-### **Summary table**
-
-| Aggregate | Formula             |
-| --------- | ------------------- |
-| GDP       | Domestic production |
-| NDP       | GDP − Depreciation  |
-| GNP       | GDP + NFIA          |
-| NNP       | GNP − Depreciation  |
-
-### **E. Traditional National Income**
-
-In the traditional Indian textbook convention:
-
-$$
-\boxed{\text{National Income}=NNP\_{FC}}
-$$
-
-That means Net National Product at Factor Cost.
-
-$$
-\boxed{NI=GDP\_{MP}-Depreciation+NFIA-NIT}
-$$
-
-Where:
-
-- NI = National Income.
-- GDP = Gross Domestic Product.
-- NFIA = Net Factor Income from Abroad.
-- NIT = Net Indirect Taxes.
-
-**APPSC point:** If a question asks for the traditional definition of National Income, remember **NNP at Factor Cost**.
-
-**Current accounting clarification:** Modern national accounts follow the System of National Accounts (SNA 2008). The older factor-cost aggregate should not be confused with the way current GDP and GVA statistics are presented.
-
-## **4. Important formulas – One place for revision**
-
-| Concept                       | Formula                                               |
-| ----------------------------- | ----------------------------------------------------- |
-| NDP                           | GDP − Depreciation                                    |
-| GNP                           | GDP + NFIA                                            |
-| NNP                           | GNP − Depreciation                                    |
-| NFIA                          | Factor income from abroad − Factor income paid abroad |
-| NIT                           | Indirect Taxes − Subsidies                            |
-| GDP at FC (traditional)       | GDP at MP − NIT                                       |
-| National Income (traditional) | NNP at FC                                             |
-| National Income (traditional) | GDP at MP − Depreciation + NFIA − NIT                 |
-
-**Remember the three adjustments:**
-
-- Gross to Net → Subtract depreciation.
-- Domestic to National → Add NFIA.
-- Market Price to Factor Cost → Subtract net indirect taxes.
-
-## **5. GDP and GVA**
-
-### **Gross Value Added (GVA)**
-
-GVA measures the value added by a producer, industry or sector.
-
-$$
-\boxed{GVA=Value\ of\ Output-Intermediate\ Consumption}
-$$
-
-Example:
-
-- A company produces furniture worth ₹10 lakh.
-- It uses wood and other intermediate inputs worth ₹6 lakh.
-
-$$
-GVA=10-6=₹4\text{ lakh}
-$$
-
-The company has added ₹4 lakh of value through its production activity.
-
-### **Relationship between GDP and GVA**
-
-In India's current national accounting framework:
-
-$$
-\boxed{GDP\_{MP}=GVA\_{BP}+\text{Taxes on Products}-\text{Subsidies on Products}}
-$$
-
-Where:
-
-- GDP at MP = GDP at Market Prices.
-- GVA at BP = GVA at Basic Prices.
-
-| GVA                                                   | GDP                                                         |
-| ----------------------------------------------------- | ----------------------------------------------------------- |
-| Measures value added by producers                     | Measures the total value of final production in the economy |
-| Can be calculated sector-wise                         | Gives the overall domestic production measure               |
-| Excludes net product taxes in the basic-price measure | Includes net product taxes                                  |
-
-**APPSC trap:** GDP is not simply the sum of GVA at basic prices. Net taxes on products must be added.
-
-## **6. Methods of Measuring National Income**
-
-There are three major methods.
-
-### **A. Production Method (Value Added Method)**
-
-It calculates national output by adding the value added at different stages of production.
-
-$$
-GVA=Output-Intermediate\ Consumption
-$$
-
-**Example:**
-
-| Stage                         | Value |
-| ----------------------------- | ----- |
-| Farmer sells cotton           | ₹100  |
-| Textile factory sells cloth   | ₹200  |
-| Garment factory sells clothes | ₹300  |
-
-Value added:
-
-- Farmer = ₹100.
-- Textile factory = ₹100.
-- Garment factory = ₹100.
-
-Total value added = ₹300.
-
-We do not add ₹100 + ₹200 + ₹300 as that would count the value of cotton and cloth more than once.
-
-### **B. Income Method**
-
-It calculates the income earned by factors of production.
-
-Main components:
-
-1. Compensation of employees – wages and salaries.
-2. Rent.
-3. Interest.
-4. Profit.
-5. Mixed income of self-employed persons.
-
-**Mixed income:** Income of self-employed persons where wages, rent, interest and profit cannot be separated easily.
-
-Example: A small shopkeeper's earnings may include the return for their own labour and the return on their business capital.
-
-### **C. Expenditure Method**
-
-It calculates total expenditure on final goods and services.
-
-$$
-\boxed{GDP=C+I+G+(X-M)}
-$$
-
-Where:
-
-| Symbol | Meaning                                  |
-| ------ | ---------------------------------------- |
-| C      | Private final consumption expenditure    |
-| I      | Investment / Gross capital formation     |
-| G      | Government final consumption expenditure |
-| X      | Exports                                  |
-| M      | Imports                                  |
-
-**Why are imports subtracted?**
-
-Imports are produced outside the domestic economy. They may already be included in consumption, investment or government expenditure. They are subtracted to exclude foreign production from domestic GDP.
-
-### **Comparison**
-
-| Method             | What it measures                        |
-| ------------------ | --------------------------------------- |
-| Production method  | Value added through production          |
-| Income method      | Income earned by factors                |
-| Expenditure method | Expenditure on final goods and services |
-
-**APPSC point:** The three methods should give the same GDP in theory, because production generates income and expenditure.
-
-## **7. Difficulties in Measuring National Income**
-
-1\. **Non-monetised activities:** Some rural activities involve exchange or self-consumption without money transactions.
-
-2\. **Informal sector:** Many small businesses do not maintain proper accounts.
-
-3\. **Unpaid household services:** Services such as cooking and cleaning by family members are generally not included in GDP.
-
-4\. **Multiple occupations:** One person may work in several activities, making income estimation difficult.
-
-5\. **Lack of reliable data:** Accurate records may not be available for all economic activities.
-
-6\. **Double counting:** The value of intermediate goods may be counted more than once if proper methods are not used.
-
-7\. **Depreciation estimation:** Estimating the loss in value of machines, buildings and other fixed assets is difficult.
-
-8\. **Price changes:** Inflation can increase the monetary value of output without increasing actual production.
-
-**Important:** Unpaid household services are generally excluded from GDP, but paid domestic services are included.
-
-## **8. Per Capita Income**
-
-Per capita income refers to average income per person.
-
-$$
-\boxed{PCI=\frac{\text{National Income}}{\text{Population}}}
-$$
-
-Example:
-
-- National income = ₹10 lakh crore.
-- Population = 10 crore.
-
-Per capita income = ₹1 lakh.
-
-**Uses:**
-
-- Helps compare average income between countries or states.
-- Gives a broad indication of economic well-being.
-- Helps study changes in average income over time.
-
-**Limitations:**
-
-- Does not show income inequality.
-- Does not directly measure health or education.
-- Does not show how income is distributed.
-- Does not fully capture quality of life.
-
-**APPSC trap:** High per capita income does not necessarily mean that every person in the country is rich.
-
-## **9. Nominal GDP vs Real GDP**
-
-### **Nominal GDP**
-
-Nominal GDP measures output using the prices prevailing in the current year.
-
-It is also called GDP at current prices.
-
-### **Real GDP**
-
-Real GDP measures output using the prices of a fixed reference year.
-
-It is also called GDP at constant prices.
-
-| Nominal GDP                   | Real GDP                                  |
-| ----------------------------- | ----------------------------------------- |
-| Current prices                | Constant prices                           |
-| Affected by price changes     | Removes the effect of price changes       |
-| Can increase due to inflation | Better for measuring actual output growth |
-| Uses current-year prices      | Uses base-year prices                     |
-
-**Example:**
-
-Suppose an economy produces 100 units in both years.
-
-- Year 1 price = ₹10.
-- Year 2 price = ₹12.
-
-Nominal GDP increases from ₹1,000 to ₹1,200.
-
-But production has not increased. The increase is only due to price rise.
-
-Real GDP, using Year 1 prices, remains ₹1,000.
-
-## **10. GDP Deflator**
-
-GDP deflator measures the overall price change in domestically produced final goods and services.
-
-$$
-\boxed{GDP\ Deflator=\frac{Nominal\ GDP}{Real\ GDP}\times100}
-$$
-
-Example:
-
-- Nominal GDP = ₹1,200.
-- Real GDP = ₹1,000.
-
-$$
-GDP\ Deflator=\frac{1200}{1000}\times100=120
-$$
-
-This means the GDP price level is 20% higher than in the base year, assuming the base-year index is 100.
-
-### **GDP Deflator vs Consumer Price Index (CPI)**
-
-| GDP Deflator                                                       | CPI                                                           |
-| ------------------------------------------------------------------ | ------------------------------------------------------------- |
-| Covers domestically produced final goods and services              | Covers a representative basket of consumer goods and services |
-| Includes investment and government output, among other components  | Focuses on household consumption                              |
-| Excludes imports from domestic production                          | Imported consumer goods can be included                       |
-| Weights change with the composition of current domestic production | Uses a defined consumer basket and its weights                |
-
-**APPSC traps:**
-
-- Real GDP is calculated at constant prices.
-- Nominal GDP is calculated at current prices.
-- GDP deflator is not the same as CPI.
-- GDP deflator can change when the composition of domestic production changes.
-
-## **11. Current GDP Base Year – Important Update**
-
-Current position: 2026
-
-- MoSPI released a new National Accounts series on **27 February 2026**.
-- The new GDP base year is **2022–23**.
-- It replaced the previous base year **2011–12**.
-- MoSPI subsequently updated the series on 31 August 2026.
-- The new series follows the international System of National Accounts 2008 framework.
-
-**APPSC trap:** Do not continue writing 2011–12 as India's current GDP base year. It is the previous base year.
-
-## **B. Occupational Pattern and Sectoral Distribution**
+# **A. National Income: Quick Formula Recap**
+
+Day 1 is the main reference for national-income concepts and measurement. This recap gathers the key formulas in one place.
+
+| Aggregate / adjustment | Formula |
+| --- | --- |
+| GDP at market prices | C + I + G + (X - M) |
+| GDP at factor cost (traditional) | GDP at MP - NIT |
+| NDP at market prices | GDP at MP - Depreciation |
+| NDP at factor cost (traditional) | NDP at MP - NIT |
+| GNP at market prices | GDP at MP + NFIA |
+| GNP at factor cost (traditional) | GNP at MP - NIT |
+| NNP at market prices | GNP at MP - Depreciation |
+| National Income (traditional) | NNP at factor cost = NNP at MP - NIT |
+| NFIA | Factor income received from abroad - factor income paid abroad |
+| NIT | Indirect taxes - subsidies |
+# **B. Occupational Pattern and Sectoral Distribution**
 
 ### **1. Occupational Pattern**
 
@@ -708,6 +262,20 @@ It includes:
 | Distribution     | Does not necessarily show who benefits         | Gives importance to distribution and inclusion               |
 
 **Important correction:** Growth is not necessarily a short-term process, and development is not automatically a long-term process. Both can be studied over different time periods. The main distinction is their scope, not simply their duration.
+
+#### **Development Indices: Quick Comparison**
+
+| Index | Publisher / origin | What it measures | Key exam facts |
+| --- | --- | --- | --- |
+| **HDI** | UNDP | Health, education and standard of living | Three dimensions measured by four indicators; combines normalized dimension indices using a geometric mean. HDR 2026: India score **0.700**, rank **127**. |
+| **IHDI** | UNDP | Human development adjusted for inequality | IHDI is less than or equal to HDI. HDR 2026: India **0.490**, a **30%** loss from inequality. |
+| **GII** | UNDP | Gender inequalities in reproductive health, empowerment and the labour market | Three dimensions and five indicators; ranges from 0 (low inequality) to 1 (high inequality). HDR 2026: India **0.380**, rank **106**. |
+| **MPI** | UNDP and OPHI (global); NITI Aayog (India's National MPI) | Overlapping deprivations in health, education and living standards | Global MPI uses 10 indicators; India's National MPI uses 12. |
+| **PQLI** | Morris D. Morris | Basic physical quality of life | Uses infant mortality, life expectancy at age one and basic literacy; it does not use income. |
+| **GNH** | Bhutan | Well-being beyond economic output | Organised around four pillars: sustainable and equitable socio-economic development; conservation of the environment; preservation and promotion of culture; and good governance. |
+| **Green GDP** | Environmental accounting concept | GDP adjusted for environmental damage and resource depletion | Simplified idea: GDP minus environmental degradation costs. |
+
+**Current-data note:** UNDP's HDR 2026 reports India's HDI, IHDI and GII values above. Index scores and ranks change between editions; identify the report year when using them in an answer. [UNDP HDR 2026 statistical tables](https://hdr.undp.org/system/files/documents/national-report-document/hdr26standaloneoverviewen.pdf) · [NITI Aayog National MPI](https://www.niti.gov.in/node/868).
 
 #### **Relationship between growth and development**
 
@@ -1611,6 +1179,15 @@ The purpose is to enable local governments to perform their responsibilities eff
 3. Recommend grants-in-aid to States.
 4. Recommend measures to improve the resources of Panchayats and Municipalities.
 
+### **Sixteenth Finance Commission (2026–31)**
+
+- **Chairperson:** Dr. Arvind Panagariya.
+- **Vertical devolution:** States retain **41%** of the divisible pool of central taxes.
+- **Horizontal devolution:** The formula includes a new **10% weight for contribution to GDP**.
+- **Andhra Pradesh:** Its share is **4.217%**, commonly rounded to **4.22%**.
+
+These recommendations apply to the 2026–31 award period. [Sixteenth Finance Commission report](https://fincomindia.nic.in/).
+
 ### **Vertical and Horizontal Devolution**
 
 | Type                  | Meaning                                                                               |
@@ -1697,6 +1274,12 @@ The broad institutional structure includes:
 - Chief Executive Officer (CEO).
 
 **Note:** The detailed composition can change through government notifications. Focus on the institutional structure rather than memorising a changing list of names.
+
+### **Planning Framework and Current Leadership**
+
+NITI Aayog announced a planning framework consisting of a **15-Year Vision**, a **7-Year Strategy** and a **3-Year Action Agenda**. Treat these as planning documents from its initial framework, rather than a recurring Five-Year Plan system.
+
+As of December 2026, NITI Aayog's Vice Chairperson is **Dr. Ashok Kumar Lahiri** and its CEO is **Shri Anurag Jain**. These appointments can change. [NITI Aayog leadership directory](https://www.niti.gov.in/about-us/whos-who).
 
 ## **4. Planning Commission vs NITI Aayog**
 
