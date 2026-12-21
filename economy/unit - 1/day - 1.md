@@ -138,14 +138,18 @@ When price decreases, quantity demanded generally increases.
 
 This shows an inverse relationship between price and quantity demanded.
 
-\\[ P \uparrow \Rightarrow Q_d \downarrow \\]
+$$
+P \uparrow \Rightarrow Q_d \downarrow
+$$
 
-\\[ P \downarrow \Rightarrow Q_d \uparrow \\]
+$$
+P \downarrow \Rightarrow Q_d \uparrow
+$$
 
 Here:
 
-- \\(P\\) = Price
-- \\(Q_d\\) = Quantity demanded
+- $P$ = Price
+- $Q_d$ = Quantity demanded
 
 ### **Demand Curve**
 
@@ -187,9 +191,13 @@ Other things remaining constant, when the price increases, quantity supplied gen
 
 When price decreases, quantity supplied generally decreases.
 
-\\[ P \uparrow \Rightarrow Q_s \uparrow \\]
+$$
+P \uparrow \Rightarrow Q_s \uparrow
+$$
 
-\\[ P \downarrow \Rightarrow Q_s \downarrow \\]
+$$
+P \downarrow \Rightarrow Q_s \downarrow
+$$
 
 ### **Supply Curve**
 
@@ -209,9 +217,13 @@ However, higher prices do not guarantee higher profits. Production costs also ma
 
 ### **Revenue and Profit**
 
-\\[ Revenue = Price \times Quantity\ Sold \\]
+$$
+Revenue = Price \times Quantity\ Sold
+$$
 
-\\[ Profit = Total\ Revenue - Total\ Cost \\]
+$$
+Profit = Total\ Revenue - Total\ Cost
+$$
 
 ### **Supply vs Quantity Supplied**
 
@@ -226,7 +238,9 @@ A market is a system where buyers and sellers interact to exchange goods and ser
 
 Market equilibrium occurs when:
 
-\\[ Q_d = Q_s \\]
+$$
+Q_d = Q_s
+$$
 
 At equilibrium:
 
@@ -249,7 +263,9 @@ Elasticity measures how much quantity demanded responds to a change in price or 
 
 ### **Price Elasticity of Demand**
 
-\\[ E_d = \frac{\\%\ Change\ in\ Quantity\ Demanded} {\\%\ Change\ in\ Price} \\]
+$$
+E_d = \frac{\%\ Change\ in\ Quantity\ Demanded} {\%\ Change\ in\ Price}
+$$
 
 Example:
 
@@ -258,15 +274,21 @@ Example:
 
 Percentage change in price:
 
-\\[ \frac{50-40}{40}\times100=25\\% \\]
+$$
+\frac{50-40}{40}\times100=25\%
+$$
 
 Percentage change in quantity demanded:
 
-\\[ \frac{5-10}{10}\times100=-50\\% \\]
+$$
+\frac{5-10}{10}\times100=-50\%
+$$
 
 Therefore:
 
-\\[ E_d=\frac{-50}{25}=-2 \\]
+$$
+E_d=\frac{-50}{25}=-2
+$$
 
 The absolute value is 2.
 
@@ -305,40 +327,9 @@ Understand the important words separately.
 
 **Intermediate goods:** Goods and services used as inputs in producing other goods and services during the accounting period.
 
-Example:
-
-A cotton farmer sells cotton for ₹50.
-
-A yarn producer buys it and produces yarn worth ₹80.
-
-A fabric producer buys the yarn and produces fabric worth ₹100.
-
-A shirt producer buys the fabric and produces shirts worth ₹200.
-
-| Stage     | Value of output | Intermediate input | Value added |
-| --------- | --------------- | ------------------ | ----------- |
-| Cotton    | ₹50             | ₹0                 | ₹50         |
-| Yarn      | ₹80             | ₹50                | ₹30         |
-| Fabric    | ₹100            | ₹80                | ₹20         |
-| Shirt     | ₹200            | ₹100               | ₹100        |
-| **Total** |                 |                    | **₹200**    |
-
-Total value added = ₹200.
-
-This is equal to the final shirt's value.
-
 ## **3.3 Double Counting**
 
 Double counting means counting the value of the same production more than once.
-
-Example:
-
-If we count cotton, yarn, fabric and the final shirt separately, we count the value of intermediate goods repeatedly.
-
-To avoid double counting:
-
-- Count only final goods and services, or
-- Add the value added at each production stage.
 
 ## **3.4 Domestic Territory**
 
@@ -384,11 +375,15 @@ In principle, all three methods measure the same economic output.
 
 ### **A. Production / Value-Added Method**
 
-\\[ GVA = Value\ of\ Output - Intermediate\ Consumption \\]
+$$
+GVA = Value\ of\ Output - Intermediate\ Consumption
+$$
 
 GDP at market prices can be obtained by adding product taxes less product subsidies to the relevant aggregate of GVA at basic prices.
 
-\\[ GDP\_{MP}=GVA\_{BP}+Product\ Taxes-Product\ Subsidies \\]
+$$
+GDP\_{MP}=GVA\_{BP}+Product\ Taxes-Product\ Subsidies
+$$
 
 ### **B. Income Method**
 
@@ -414,7 +409,9 @@ Factor payments in the basic introductory model:
 
 ### **C. Expenditure Method**
 
-\\[ \boxed{GDP=C+I+G+(X-M)} \\]
+$$
+\boxed{GDP=C+I+G+(X-M)}
+$$
 
 | Symbol | Meaning                                  |
 | ------ | ---------------------------------------- |
@@ -438,7 +435,7 @@ Imported goods may already be included in consumption, investment or government 
 
 Imports are not themselves negative production.
 
-**Important:** \\(G\\) in this formula means government final consumption expenditure, not every item of government expenditure.
+**Important:** $G$ in this formula means government final consumption expenditure, not every item of government expenditure.
 
 ## **3.8 Circular Flow of Income**
 
@@ -493,13 +490,19 @@ Main sectors:
 
 ### **Formula**
 
-\\[ Nominal\ GDP=\sum(Current\ Price\times Current\ Quantity) \\]
+$$
+Nominal\ GDP=\sum(Current\ Price\times Current\ Quantity)
+$$
 
-\\[ Real\ GDP=\sum(Base\ Year\ Price\times Current\ Quantity) \\]
+$$
+Real\ GDP=\sum(Base\ Year\ Price\times Current\ Quantity)
+$$
 
 ### **GDP Deflator**
 
-\\[ GDP\ Deflator= \frac{Nominal\ GDP}{Real\ GDP}\times100 \\]
+$$
+GDP\ Deflator= \frac{Nominal\ GDP}{Real\ GDP}\times100
+$$
 
 It measures the price level of domestically produced final goods and services relative to the base year.
 
@@ -511,19 +514,27 @@ GDP is based on the location of production.
 
 GNP is based on the income of a country's residents, using the traditional textbook terminology.
 
-\\[ GNP=GDP+NFIA \\]
+$$
+GNP=GDP+NFIA
+$$
 
 Where:
 
-\\[ NFIA=Factor\ Income\ Received\ from\ Abroad -Factor\ Income\ Paid\ Abroad \\]
+$$
+NFIA=Factor\ Income\ Received\ from\ Abroad -Factor\ Income\ Paid\ Abroad
+$$
 
 Modern national accounting commonly uses the term **Gross National Income (GNI)**.
 
-\\[ GNI=GDP+Net\ Primary\ Income\ from\ Abroad \\]
+$$
+GNI=GDP+Net\ Primary\ Income\ from\ Abroad
+$$
 
 ### **Gross and Net**
 
-\\[ Net=Gross-Depreciation \\]
+$$
+Net=Gross-Depreciation
+$$
 
 Depreciation is also called consumption of fixed capital.
 
@@ -531,21 +542,31 @@ It represents the value of fixed capital used up through wear and tear and norma
 
 ### **Net Domestic Product and National Income**
 
-\[ NDP_{MP}=GDP_{MP}-Depreciation \]
+$$
+NDP_{MP}=GDP_{MP}-Depreciation
+$$
 
-\[ NDP_{FC}=NDP_{MP}-Net\ Indirect\ Taxes \]
+$$
+NDP_{FC}=NDP_{MP}-Net\ Indirect\ Taxes
+$$
 
 NDP is the net value of production within domestic territory. NNP is the corresponding net measure based on residents' income (GDP/GNP terminology in the traditional framework), after adding net factor income from abroad to domestic product. In the traditional textbook framework, **NNP at factor cost** is called National Income.
 
 ### **Traditional Textbook National Income Formula**
 
-\\[ NNP\_{MP}=GNP\_{MP}-Depreciation \\]
+$$
+NNP\_{MP}=GNP\_{MP}-Depreciation
+$$
 
-\\[ NNP\_{FC}=NNP\_{MP}-Net\ Indirect\ Taxes \\]
+$$
+NNP\_{FC}=NNP\_{MP}-Net\ Indirect\ Taxes
+$$
 
 Where:
 
-\\[ Net\ Indirect\ Taxes=Indirect\ Taxes-Subsidies \\]
+$$
+Net\ Indirect\ Taxes=Indirect\ Taxes-Subsidies
+$$
 
 Traditionally, NNP at factor cost is called National Income in many Indian economics textbooks.
 
@@ -898,8 +919,6 @@ Examples:
 
 Reference: Government of India's Budget documents and definitions.&#x20;
 
-
-
 ## **5.8 Budget Deficits**
 
 A deficit occurs when the relevant expenditure is greater than the relevant receipts.
@@ -915,7 +934,9 @@ Three important deficits are:
 
 Revenue deficit occurs when revenue expenditure exceeds revenue receipts.
 
-\\[ \boxed{Revenue\ Deficit=Revenue\ Expenditure-Revenue\ Receipts} \\]
+$$
+\boxed{Revenue\ Deficit=Revenue\ Expenditure-Revenue\ Receipts}
+$$
 
 Example:
 
@@ -930,11 +951,15 @@ It indicates that revenue receipts are insufficient to meet revenue expenditure.
 
 Fiscal deficit is the excess of total government expenditure over total non-debt receipts.
 
-\\[ \boxed{Fiscal\ Deficit=Total\ Expenditure-Non\text{-}Debt\ Receipts} \\]
+$$
+\boxed{Fiscal\ Deficit=Total\ Expenditure-Non\text{-}Debt\ Receipts}
+$$
 
 Where:
 
-\\[ Non\text{-}Debt\ Receipts =Revenue\ Receipts+Non\text{-}Debt\ Capital\ Receipts \\]
+$$
+Non\text{-}Debt\ Receipts =Revenue\ Receipts+Non\text{-}Debt\ Capital\ Receipts
+$$
 
 Example:
 
@@ -952,7 +977,9 @@ Fiscal deficit = ₹20 crore.
 
 Primary deficit is fiscal deficit minus interest payments.
 
-\\[ \boxed{Primary\ Deficit=Fiscal\ Deficit-Interest\ Payments} \\]
+$$
+\boxed{Primary\ Deficit=Fiscal\ Deficit-Interest\ Payments}
+$$
 
 Example:
 
@@ -967,7 +994,9 @@ It shows the fiscal deficit excluding the current interest burden on past borrow
 
 Effective revenue deficit is the revenue deficit after deducting grants for the creation of capital assets.
 
-\\[ \\boxed{Effective\\ Revenue\\ Deficit=Revenue\\ Deficit-Grants\\ for\\ Creation\\ of\\ Capital\\ Assets} \\]
+$$
+\boxed{Effective\ Revenue\ Deficit=Revenue\ Deficit-Grants\ for\ Creation\ of\ Capital\ Assets}
+$$
 
 ### **Comparison of Four Deficits**
 
@@ -1056,8 +1085,6 @@ Reference: RBI monetary aggregates.&#x20;
 
 Reserve Bank of India+1
 
-
-
 ## **6.5 Credit Creation by Commercial Banks**
 
 Commercial banks create credit through lending.
@@ -1092,15 +1119,21 @@ The process continues.
 
 ### **Simple Money Multiplier**
 
-\\[ \boxed{Money\ Multiplier=\frac{1}{Reserve\ Ratio}} \\]
+$$
+\boxed{Money\ Multiplier=\frac{1}{Reserve\ Ratio}}
+$$
 
 If reserve ratio is 10%:
 
-\\[ =\frac{1}{0.10}=10 \\]
+$$
+=\frac{1}{0.10}=10
+$$
 
 Maximum total deposits in this simplified model:
 
-\\[ 10,000\times10=₹1,00,000 \\]
+$$
+10,000\times10=₹1,00,000
+$$
 
 This is a theoretical maximum under the stated assumptions, not a guarantee of actual credit creation.
 
@@ -1117,7 +1150,7 @@ In actual banking, credit creation depends on several factors:
 - Demand for loans.
 - Banks' capital and risk constraints.
 
-Therefore, do not treat \\(1/(CRR+SLR)\\) as an exact real-world money multiplier.
+Therefore, do not treat $1/(CRR+SLR)$ as an exact real-world money multiplier.
 
 ## **6.6 Demand for Money**
 
@@ -1353,7 +1386,9 @@ Examples:
 
 The balance of exports and imports of goods is called the **trade balance** or **balance of trade**.
 
-\\[ Trade\ Balance=Exports\ of\ Goods-Imports\ of\ Goods \\]
+$$
+Trade\ Balance=Exports\ of\ Goods-Imports\ of\ Goods
+$$
 
 If exports exceed imports, there is a trade surplus.
 
@@ -1497,8 +1532,6 @@ Reference: IMF Balance of Payments Manual, Sixth Edition.&#x20;
 
 Sixth Edition (BPM6)+2
 
-
-
 ## **7.7 Errors and Omissions**
 
 BoP uses a double-entry accounting system.
@@ -1579,7 +1612,9 @@ Example:
 
 If:
 
-\\[ \\$1=₹90 \\]
+$$
+\$1=₹90
+$$
 
 It means ₹90 are required to purchase one US dollar.
 
@@ -1645,11 +1680,15 @@ Assume the exchange rate changes as follows:
 
 Earlier:
 
-\\[ \\$1=₹50 \\]
+$$
+\$1=₹50
+$$
 
 Later:
 
-\\[ \\$1=₹100 \\]
+$$
+\$1=₹100
+$$
 
 Now more rupees are required to buy one dollar.
 
@@ -1663,7 +1702,9 @@ Depreciation means a fall in the value of a currency under a floating exchange r
 
 Example:
 
-\\[ ₹50/\\$ \rightarrow ₹100/\\$ \\]
+$$
+₹50/\$ \rightarrow ₹100/\$
+$$
 
 The rupee depreciates.
 
@@ -1673,7 +1714,9 @@ Appreciation means an increase in the value of a currency under a floating excha
 
 Example:
 
-\\[ ₹100/\\$ \rightarrow ₹50/\\$ \\]
+$$
+₹100/\$ \rightarrow ₹50/\$
+$$
 
 The rupee appreciates.
 
@@ -1827,14 +1870,14 @@ These are especially important for statement-based questions.
 | Revenue                         | Price × Quantity sold                             |
 | Profit                          | Total revenue − Total cost                        |
 | Price elasticity of demand      | % change in quantity demanded ÷ % change in price |
-| Market equilibrium              | \\(Q_d=Q_s\\)                                     |
+| Market equilibrium              | $Q_d=Q_s$                                     |
 | GVA                             | Value of output − Intermediate consumption        |
-| GDP expenditure method          | \\(C+I+G+(X-M)\\)                                 |
+| GDP expenditure method          | $C+I+G+(X-M)$                                 |
 | GDP deflator                    | (Nominal GDP ÷ Real GDP) × 100                    |
 | GNP (traditional formula)       | GDP + NFIA                                        |
 | Net value                       | Gross value − Depreciation                        |
 | Net indirect taxes              | Indirect taxes − Subsidies                        |
-| Money multiplier (simple model) | \\(1/Reserve\ Ratio\\)                            |
+| Money multiplier (simple model) | $1/Reserve\ Ratio$                            |
 | Revenue deficit                 | Revenue expenditure − Revenue receipts            |
 | Effective revenue deficit       | Revenue deficit − Grants for creation of capital assets |
 | Fiscal deficit                  | Total expenditure − Non-debt receipts             |
