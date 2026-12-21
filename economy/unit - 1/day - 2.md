@@ -76,14 +76,44 @@ This is a broad historical trend, **not a compulsory sequence**. Countries can d
 | Seasonal unemployment                  | Work is available only during particular seasons; workers may have no work during the off-season                |
 | Underemployment                        | A person is employed but does not get sufficient work or is not fully using their capacity                      |
 | Disguised unemployment                 | More people are engaged in an activity than are actually required; removing some workers does not reduce output |
+| Frictional unemployment                | Temporary unemployment while a person changes jobs or searches for a suitable job                                |
+| Structural unemployment                | Unemployment caused by a mismatch between workers' skills or location and available jobs, often as the economy changes |
+| Cyclical unemployment                  | Unemployment caused by a fall in demand during an economic slowdown or recession                                 |
 
 **Example of disguised unemployment:** A farm requires only three workers, but five family members work on it. If two workers leave and farm output remains unchanged, the extra workers were disguisedly unemployed.
 
 **Exam distinction:** Unemployment is not the same as underemployment. A person working fewer hours than desired may be underemployed, even though they are counted as employed.
 
+**Example of seasonal unemployment:** Agricultural workers may find work during sowing and harvesting but have little or no work during the off-season.
+
 #### **National data source: PLFS**
 
 The **Periodic Labour Force Survey (PLFS)** is conducted by the National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI). Launched in 2017, it is a principal source of official data on labour-force participation, employment and unemployment. It reports activity status using **Usual Status** (a 365-day reference period) and **Current Weekly Status** (a seven-day reference period). [MoSPI, PLFS](https://mospi.gov.in/).
+
+PLFS was launched in **April 2017** by the then NSSO; it is now conducted within the NSO framework. Its headline labour-market indicators include **LFPR, WPR and the Unemployment Rate**. Under Usual Status, a subsidiary economic activity is counted when it was undertaken for at least **30 days** during the 365-day reference period.
+
+#### **Worker categories and data sources**
+
+| Term / source | Meaning or use |
+| --- | --- |
+| **Cultivator** | A person engaged in cultivating land owned or held by them, jointly, or by an institution. |
+| **Agricultural labourer** | A person who works on another person's land for wages in cash or kind, or for a share of the produce. |
+| **Self-employed worker** | Works in their own enterprise or profession; PLFS includes own-account workers, employers and unpaid helpers in household enterprises. |
+| **Regular wage/salaried worker** | Works for an employer and receives regular wages or a salary. |
+| **Casual worker** | Works on a casual or temporary basis and is paid accordingly. |
+| **Census of India** | Provides population and worker information in census years; it is not an annual labour-market survey. |
+| **National Sample Survey (NSS)** | The national sample-survey system; PLFS is one of the surveys conducted by NSO. |
+
+#### **Historical employment figures**
+
+| Reference | Figure | Interpretation |
+| --- | ---: | --- |
+| NSS employment survey, 2011–12 | Agriculture and allied activities employed **48.9%** of workers. | Historical workforce share; not a current estimate. |
+| PLFS, 2017–18 | Unemployment rate was **6.1%** under Usual Status (principal plus subsidiary status), for persons of all ages. | Historical survey estimate; not the current unemployment rate. |
+
+Sources: [Government of India, NSS workforce shares](https://sansad.in/getFile/annex/240/Au1124.pdf?source=pqars) and [MoSPI/PIB, PLFS 2017–18](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1572971&lang=2&reg=48).
+
+**Formal/informal distinction:** Formal employment is generally covered by formal rules and social protections; informal employment generally has less formal regulation and social-security coverage. Public/private describe ownership. These are related in some settings but are not interchangeable categories.
 
 ### **2. Sectoral Distribution of National Income**
 
@@ -145,6 +175,12 @@ Source: MoSPI, [Press Note on New Series of GDP Estimates with Base Year 2022–
 **Remember:** These are GVA shares, not employment shares. Do not mix them with GDP shares from another year or another national-accounting series.
 
 **Data-vintage note:** GDP and GVA estimates can be revised, and a new base-year series can change historical levels and growth rates. For statement-based questions, use the estimate vintage and reference year named in the question; for current figures, use the latest MoSPI release.
+
+#### **Employment share and GVA share: the structural-change gap**
+
+Agriculture continues to employ a much larger share of workers than its share of GVA. In PLFS 2025, agriculture accounted for **43.0% of workers** in usual status; under the MoSPI GVA series above, the primary sector accounted for **21.4% of GVA in FY 2024–25**. The reference periods and classifications differ, so use this comparison to understand the broad productivity gap, not as a same-year accounting identity. [PLFS 2025, MoSPI](https://www.mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf).
+
+**Do not infer:** A falling share of agriculture in GDP or GVA does not mean agricultural output is falling; the share can decline while agricultural output continues to grow more slowly than other sectors.
 
 #### **Reasons for the changes**
 
@@ -238,6 +274,20 @@ $$
 
 Economic growth is 5%.
 
+### **Historical Growth: Hindu Rate of Growth**
+
+The phrase **Hindu Rate of Growth** was coined by economist **Prof. Raj Krishna** for India's historically sluggish average growth of about **3.5% a year from the 1950s through the 1980s**. It is a historical label, not a current growth rate. [Indian Economic Service](https://ies.gov.in/arthapedia/concept/hindu-rate-growth).
+
+#### **Recent real GDP growth under the 2022–23 base-year series**
+
+| Financial year | Growth rate | Estimate status |
+| --- | ---: | --- |
+| 2023–24 | 7.3% | Updated Final Estimate |
+| 2024–25 | 7.2% | First Revised Estimate |
+| 2025–26 | 7.8% | Provisional Estimate |
+
+MoSPI updated these growth rates in **National Accounts Statistics 2026**, released on 31 August 2026. GDP estimates are revised as more data become available; retain the year and estimate status with each figure. [MoSPI/PIB, updated GDP estimates](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304948&lang=2&reg=48).
+
 #### **Economic Development – Meaning**
 
 Economic development is a broader process of improving people's standard of living and overall well-being.
@@ -279,6 +329,9 @@ It includes:
 | **PQLI** | Morris D. Morris | Basic physical quality of life | Uses infant mortality, life expectancy at age one and basic literacy; it does not use income. |
 | **GNH** | Bhutan | Well-being beyond economic output | Organised around four pillars: sustainable and equitable socio-economic development; conservation of the environment; preservation and promotion of culture; and good governance. |
 | **Green GDP** | Environmental accounting concept | GDP adjusted for environmental damage and resource depletion | Simplified idea: GDP minus environmental degradation costs. |
+| **Net Economic Welfare (NEW / MEW)** | Proposed measure of economic welfare associated with William Nordhaus and James Tobin | Adjusts conventional national accounts for non-market activity and leisure and for costs such as pollution and urban congestion | It is a conceptual measure, not an official replacement for GDP. |
+
+Nordhaus and Tobin described this as a **Measure of Economic Welfare (MEW)** in their 1972 work. [Original paper, Yale Cowles Foundation](https://cowles.yale.edu/sites/default/files/2022-08/d0319.pdf).
 
 **Current-data note:** UNDP's HDR 2026 reports India's HDI, IHDI and GII values above. Index scores and ranks change between editions; identify the report year when using them in an answer. [UNDP HDR 2026 statistical tables](https://hdr.undp.org/system/files/documents/national-report-document/hdr26standaloneoverviewen.pdf) · [NITI Aayog National MPI](https://www.niti.gov.in/node/868).
 
@@ -445,7 +498,17 @@ If growth creates employment, reduces poverty and improves access to education, 
 
 **Correction to lecture:** Vertical inequality is not simply inequality between caste categories, nor is horizontal inequality limited to income differences within one caste category. The distinction is about inequality between individuals versus inequality between groups.
 
+#### **Lorenz Curve and Gini Coefficient**
+
+- The **Lorenz curve** shows the cumulative share of income or consumption received by the cumulative share of the population. Greater distance from the line of perfect equality indicates greater inequality.
+- The **Gini coefficient** is a numerical measure of inequality, commonly shown from **0 to 1** (or 0 to 100). Zero represents perfect equality; a higher value indicates greater inequality.
+- Household consumption expenditure surveys are an important source for studying **consumption inequality** in India. [MoSPI, Household Consumption Expenditure Survey](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088390&lang=2&reg=48).
+
+**Quick distinction:** Lorenz curve = graphical measure; Gini coefficient = numerical measure.
+
 #### **How can India achieve inclusive growth?**
+
+**Sustainable development** means meeting present needs without compromising the ability of future generations to meet their own needs. It links economic progress with social inclusion and environmental sustainability.
 
 | Measure                            | How it promotes inclusive growth                                                       |
 | ---------------------------------- | -------------------------------------------------------------------------------------- |
@@ -459,6 +522,8 @@ If growth creates employment, reduces poverty and improves access to education, 
 | Rural infrastructure               | Improves access to markets, education, healthcare and employment                       |
 | Support to MSMEs                   | Encourages local enterprise and employment generation                                  |
 | Regional development               | Extends investment and opportunities to less-developed regions                         |
+
+**PURA** stands for **Providing Urban Amenities in Rural Areas**. Associated with former President **Dr. A.P.J. Abdul Kalam**, it proposed integrated rural development through physical, electronic, knowledge and economic connectivity. [President of India, PURA](https://www.presidentofindia.gov.in/dr-apj-abdul-kalam/speeches/address-inauguration-grassroots-summit).
 
 **How SHGs promote inclusive growth**
 
@@ -598,6 +663,7 @@ Planning ideas developed in India even before independence.
 
 - Prepared by eight prominent industrialists.
 - Important names include J.R.D. Tata and G.D. Birla.
+- The eight signatories were J.R.D. Tata, G.D. Birla, Purshottamdas Thakurdas, Ardeshir Dalal, Lala Shri Ram, Kasturbhai Lalbhai, A.D. Shroff and John Mathai.
 - Proposed a significant role for the government in economic development.
 - Supported industrialisation and investment.
 
@@ -631,8 +697,7 @@ Visvesvaraya → National Planning Committee → Bombay and Gandhian Plans → P
 - FICCI stands for **Federation of Indian Chambers of Commerce and Industry**.
 - It was established in **1927**.
 - It represented Indian business and industrial interests.
-- It supported the idea of planned economic development and industrial growth.
-- It advocated greater Indian participation in economic policy and industrial development.
+- In **1934**, it advocated a comprehensive national plan and called for a high-powered **National Planning Commission**.
 
 **APPSC trap:** FICCI was established in 1927, not 1934. Do not confuse its planning advocacy with Visvesvaraya's *Planned Economy for India* (1934).
 
@@ -801,6 +866,7 @@ The First Five-Year Plan began in **1951**.
 **Twelfth Five-Year Plan (2012–17)**
 
 - Theme: Faster, more sustainable and more inclusive growth.
+- Final average annual real GDP growth target: **8%**.
 - It was India's final Five-Year Plan.
 
 **Important:** India did not begin another Five-Year Plan after 2017.
@@ -811,7 +877,7 @@ The First Five-Year Plan began in **1951**.
 | --- | --- |
 | **First Plan (1951–56)** | Harrod-Domar model; agriculture, irrigation, power and transport. Target growth was about **2.1%**; actual growth was about **3.6%**. The Community Development Programme began in 1952. |
 | **Second Plan (1956–61)** | Mahalanobis Plan; heavy industry and rapid industrialisation; associated with the Industrial Policy Resolution, 1956. Steel plant collaborations: Bhilai—USSR; Rourkela—West Germany; Durgapur—United Kingdom. |
-| **Third Plan (1961–66)** | Target growth about **5.6%**; actual growth about **2.8%** in commonly cited historical series. Wars and droughts disrupted the plan. The Bokaro Steel Plant agreement with the USSR was signed in 1964. |
+| **Third Plan (1961–66)** | Some exam references associate its planning model with **Sukhamoy Chakravarty and John Sandee**. Its broad strategy aimed at self-reliance, agricultural growth and expansion of basic industry. Target growth about **5.6%**; actual growth about **2.8%** in commonly cited historical series. Wars and droughts disrupted the plan. The Bokaro Steel Plant agreement with the USSR was signed in 1964. |
 | **Plan Holiday (1966–69)** | Three Annual Plans were implemented; agriculture received special attention, and the Green Revolution began spreading. |
 | **Fourth Plan (1969–74)** | Growth with stability and progressive self-reliance. Fourteen major commercial banks were nationalised in 1969; the MRTP Act was also enacted in 1969. |
 | **Fifth Plan (1974–79; ended 1978)** | Associated with D.P. Dhar; poverty removal and self-reliance. The Minimum Needs Programme began in 1974–75; the Twenty-Point Programme was launched in 1975. The plan was ended early in 1978. |
@@ -926,6 +992,15 @@ Examples:
 
 **APPSC trap:** Do not interchange the models. First Plan = Harrod-Domar; Second Plan = Mahalanobis.
 
+### **Common Criticisms of the Mahalanobis Strategy**
+
+- It gave strong priority to heavy and capital-goods industries.
+- Critics argued that agriculture and consumer-goods industries received insufficient emphasis.
+- Its capital-intensive approach was criticised for generating too few jobs in the short run.
+- Small-scale and village industries received less attention than large industry.
+
+These are criticisms of the strategy's priorities, not a claim that the plans made no investment in agriculture.
+
 ## **9. Planning Strategy in India**
 
 India adopted a mixed-economy model after independence.
@@ -961,6 +1036,17 @@ Example: Encouraging domestic industries to manufacture machinery that was previ
 - **Investment-heavy approach:** Heavy-industry investment did not always generate enough jobs or quickly improve living standards.
 
 These are broad criticisms discussed in relation to India's planning experience; their importance varied across plans and sectors.
+
+### **Gadgil Formula for Central Plan Assistance**
+
+The Gadgil Formula allocated **Central Plan assistance to States**. It was separate from Finance Commission recommendations on constitutional tax devolution.
+
+| Formula | Main criteria and weights |
+| --- | --- |
+| **Original Gadgil Formula (1969)** | Population 60%; per-capita income 10%; tax effort 10%; ongoing irrigation and power projects 10%; special problems 10%. |
+| **Gadgil-Mukherjee Formula (adopted in 1991)** | Population (1971) 60%; per-capita income 25% (20% deviation, 5% distance); performance 7.5%; special problems 7.5%. |
+
+The later formula was adopted by the National Development Council in December 1991 and used from the Eighth Plan. The performance component covered tax effort, fiscal management and progress on national objectives. [Indian Economic Service, Gadgil-Mukherjee Formula](https://ies.gov.in/index.php/arthapedia/concept/gadgil-mukherjee-formula).
 
 # **D. New Economic Reforms, 1991**
 
@@ -1124,6 +1210,8 @@ The two Narasimham Committees are distinct. Committee I recommended reducing sta
 3. **1993:** A unified, market-determined exchange-rate system replaced LERMS from 1 March.
 4. **1994:** India accepted current-account convertibility under IMF Article VIII obligations.
 
+**LERMS detail:** Under its initial dual-rate arrangement, 40% of foreign-exchange earnings were surrendered at the official rate and the remaining 60% were converted at the market rate. [RBI, exchange-rate reform chronology](https://rbi.org.in/History/Brief_Chro1991to2000.html).
+
 **APPSC trap:** Current-account convertibility does not mean full capital-account convertibility.
 
 ## **4. Stabilisation vs Structural Reforms**
@@ -1269,7 +1357,7 @@ These recommendations apply to the 2026–31 award period. [Sixteenth Finance Co
 
 The new contribution-to-GDP criterion replaces the 15th Finance Commission's tax and fiscal-effort criterion. Andhra Pradesh's inter se share is **4.217%** (about **4.22%**).
 
-The Commission recommended **₹7,91,493 crore** for rural and urban local bodies and **₹1,55,916 crore** for disaster management over 2026–31, totalling **₹9,47,409 crore**. It discontinued revenue-deficit, sector-specific and state-specific grants. [16th Finance Commission report, summary and recommendations](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf).
+The Commission recommended **₹4,35,236 crore** for rural local bodies, **₹3,56,257 crore** for urban local bodies and **₹1,55,916 crore** for disaster management over 2026–31, totalling **₹9,47,409 crore**. It discontinued revenue-deficit, sector-specific and state-specific grants. [16th Finance Commission report](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf).
 
 | Finance Commission | Chairperson |
 | --- | --- |
@@ -1278,6 +1366,8 @@ The Commission recommended **₹7,91,493 crore** for rural and urban local bodie
 | Fourteenth | Y.V. Reddy |
 | Fifteenth | N.K. Singh |
 | Sixteenth | Arvind Panagariya |
+
+**Vertical devolution comparison:** The Fourteenth Finance Commission recommended **42%** of the divisible pool for States. The Fifteenth and Sixteenth Finance Commissions recommended **41%** each.
 ### **Vertical and Horizontal Devolution**
 
 | Type                  | Meaning                                                                               |
@@ -1311,6 +1401,15 @@ The Commission recommended **₹7,91,493 crore** for rural and urban local bodie
 | Provides for grants-in-aid to States. | Permits the Union or a State to make grants for any public purpose. |
 | Finance Commission has a recommendation role for grants under Article 275. | Grants are not limited to the Article 275 framework. |
 
+### **Finance Commission and Union Finance Ministry**
+
+| Finance Commission | Union Finance Ministry |
+| --- | --- |
+| Constitutional body under Article 280. | Ministry of the Union Government. |
+| Recommends tax devolution and specified grants-in-aid to States. | Administers Union finances and releases funds through budgetary and scheme mechanisms under applicable rules. |
+
+**Exam distinction:** A Finance Commission recommendation is not the same thing as the Union Government's administration or release of funds.
+
 ## **4. State Finance Commission**
 
 The State Finance Commission helps strengthen the financial position of local governments.
@@ -1336,7 +1435,19 @@ The State Finance Commission helps strengthen the financial position of local go
 | 73rd Constitutional Amendment | 1992 | 24 April 1993 | Panchayati Raj Institutions |
 | 74th Constitutional Amendment | 1992 | 1 June 1993 | Urban Local Bodies |
 
+| Schedule | Local government | Subjects |
+| --- | --- | ---: |
+| Eleventh Schedule | Panchayats | 29 |
+| Twelfth Schedule | Municipalities | 18 |
+
 **APPSC trap:** Panchayats and Municipalities are local-government institutions. Their financial powers depend significantly on State laws and the devolution of funds and functions by State Governments.
+
+### **Andhra Pradesh State Finance Commissions**
+
+- Andhra Pradesh's **First State Finance Commission** was constituted on **22 June 1994**, chaired by **Sri T. Laxmana Swamy**.
+- The State's **Fifth State Finance Commission** was constituted in 2023. Its chairperson was **Prof. S. Rathna Kumari**; it reported on local-body finances for the 2025–30 award period.
+
+**Correction for revision:** Do not associate the Fifth AP State Finance Commission with Dr. S. V. Subba Reddy. [Government of Andhra Pradesh, Fifth State Finance Commission report](https://apfinance.gov.in/images/V_SFC_report_2025_2030.pdf).
 
 # **F. NITI Aayog**
 
@@ -1388,7 +1499,15 @@ The broad institutional structure includes:
 
 ### **Planning Framework and Current Leadership**
 
-NITI Aayog announced a planning framework consisting of a **15-Year Vision**, a **7-Year Strategy** and a **3-Year Action Agenda**. Treat these as planning documents from its initial framework, rather than a recurring Five-Year Plan system.
+NITI Aayog announced an initial planning framework consisting of a **15-Year Vision**, a **7-Year Strategy** and a **3-Year Action Agenda**:
+
+| Document | Initial period |
+| --- | --- |
+| 3-Year Action Agenda | 2017–18 to 2019–20 |
+| 7-Year Strategy | 2017–18 to 2023–24 |
+| 15-Year Vision | 2017–18 to 2031–32 |
+
+These were proposed as a replacement framework for planning beyond the Twelfth Five-Year Plan, not a recurring Five-Year Plan system. [NITI Aayog / PIB](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=163340).
 
 As of December 2026, NITI Aayog's Vice Chairperson is **Dr. Ashok Kumar Lahiri** and its CEO is **Shri Anurag Jain**. These appointments can change. [NITI Aayog leadership directory](https://www.niti.gov.in/about-us/whos-who).
 
@@ -1413,6 +1532,15 @@ NITI Aayog’s original design identified two hubs: the **Team India Hub**, conn
 
 **Do not misattribute:** RBI publishes the Financial Inclusion Index. The World Bank discontinued its historical *Doing Business* ranking; India’s Business Reforms Action Plan is associated with DPIIT. [NITI Aayog’s Export Preparedness Index 2024](https://www.niti.gov.in/whats-new/export-preparedness-index-2024).
 
+### **Important NITI Aayog Programmes**
+
+| Programme | Purpose / exam association |
+| --- | --- |
+| Aspirational Districts Programme | Launched in 2018; uses focused monitoring and convergence to improve development outcomes in selected districts. |
+| Aspirational Blocks Programme | Launched in 2023; extends the approach to selected blocks. |
+| Atal Innovation Mission | NITI Aayog initiative supporting innovation and entrepreneurship. |
+| SDG localisation | Supports States and Union Territories in integrating the Sustainable Development Goals into local planning. |
+
 ## **4. Planning Commission vs NITI Aayog**
 
 | Planning Commission                          | NITI Aayog                                                          |
@@ -1425,6 +1553,8 @@ NITI Aayog’s original design identified two hubs: the **Team India Hub**, conn
 | Greater top-down planning approach           | Encourages Centre–State partnership                                 |
 
 **APPSC trap:** NITI Aayog did not simply rename the Planning Commission. Its role and approach are different.
+
+**Grant distinction:** Statutory grants-in-aid to States under Article 275 are recommended by the Finance Commission. Centrally Sponsored Scheme funds are released through the relevant Union ministries. NITI Aayog may advise on policy and programme design, but it does not replace the Finance Commission's constitutional grant role.
 
 # **APPSC Traps & Fact Checks – Day 2 Remaining Topics**
 
@@ -1454,7 +1584,10 @@ NITI Aayog’s original design identified two hubs: the **Team India Hub**, conn
 | Disinvestment always means complete privatisation.                          | False. Government may retain majority ownership.                         |
 | Article 280 deals with the Finance Commission.                              | Correct.                                                                 |
 | Article 243-I deals with the State Finance Commission for Panchayats.       | Correct.                                                                 |
+| Agriculture's share of employment is close to its share of GVA.              | False. Agriculture's employment share is substantially higher; compare figures only with their year and source attached. |
+| The Gadgil Formula determines constitutional tax devolution among States.    | False. It allocated Central Plan assistance; Finance Commission tax devolution is a separate process. |
 | NITI Aayog was established through a constitutional amendment.              | False. It was established through a Cabinet Resolution.                  |
+| NITI Aayog recommends Article 275 statutory grants to States.               | False. The Finance Commission recommends these grants.                   |
 | NITI Aayog prepares Five-Year Plans.                                        | False. The Five-Year Plan system ended after the Twelfth Plan.           |
 
 # **Quick Revision – Important Years, People and Associations**

@@ -106,6 +106,15 @@ Economics studies how prices are determined for both goods and the factors used 
 
 Factor pricing is also called the **theory of distribution**, because it explains how income is distributed among the factors of production.
 
+### **Financial Capital and Physical Capital**
+
+| Type | Meaning | Examples |
+| --- | --- | --- |
+| **Financial capital** | Funds available to acquire productive inputs or assets | Money, loans and other finance available to an entrepreneur |
+| **Physical capital** | Produced assets used to produce goods and services | Machinery, tools, buildings and equipment |
+
+**GDP distinction:** Buying newly produced machinery is investment in physical capital and is counted in GDP. Buying an existing share is a financial transaction, not current production.
+
 # **2. Basic Microeconomics**
 
 ## **2.1 Scarcity**
@@ -117,6 +126,7 @@ Because resources are scarce, people must make choices.
 ## **2.2 Opportunity Cost**
 
 **Opportunity cost** is the value of the next-best alternative given up when a choice is made.
+
 Example:
 
 You have ₹500. You can either:
@@ -341,6 +351,11 @@ Understand the important words separately.
 
 Double counting means counting the value of the same production more than once.
 
+It can be avoided in either of these ways:
+
+1. **Final-output method:** Count only final goods and services, not intermediate inputs separately.
+2. **Value-added method:** Add the value added at each stage of production.
+
 ## **3.4 Domestic Territory**
 
 GDP follows the **domestic or territorial concept**.
@@ -394,6 +409,24 @@ GDP at market prices can be obtained by adding product taxes less product subsid
 $$
 GDP\_{MP}=GVA\_{BP}+Product\ Taxes-Product\ Subsidies
 $$
+
+### **Factor Cost, Basic Prices and Market Prices**
+
+In the traditional textbook framework, the link between factor cost and basic prices is:
+
+$$
+GVA_{BP}=GVA_{FC}+Other\ Taxes\ on\ Production-Other\ Subsidies\ on\ Production
+$$
+
+Then:
+
+$$
+GDP_{MP}=GVA_{BP}+Taxes\ on\ Products-Subsidies\ on\ Products
+$$
+
+**Distinction:** Other taxes on production are generally not charged per unit of output (for example, some business licence or property-related production charges). Taxes on products are linked to the product or its sale, such as GST or excise duty. Basic prices include product subsidies and exclude product taxes; moving from basic prices to market prices adds product taxes and subtracts product subsidies. These categories depend on national-accounting definitions; not every fee or tax fits the examples automatically.
+
+Source: [MoSPI, relationship between factor cost, basic prices and market prices](https://mospi.gov.in/sites/default/files/publication_reports/mospi_annual_report_2014-15.pdf#page=18).
 
 ### **B. Income Method**
 
@@ -531,6 +564,14 @@ GDP\ Deflator= \frac{Nominal\ GDP}{Real\ GDP}\times100
 $$
 
 It measures the price level of domestically produced final goods and services relative to the base year.
+
+### **GNP Deflator**
+
+$$
+GNP\ Deflator=\frac{Nominal\ GNP}{Real\ GNP}\times100
+$$
+
+It measures the price level of goods and services included in GNP. The GDP and GNP deflators use different output aggregates.
 
 ## **3.10 National Income Aggregates**
 
@@ -1951,8 +1992,11 @@ These are especially important for statement-based questions.
 | Price elasticity of demand      | % change in quantity demanded ÷ % change in price |
 | Market equilibrium              | $Q_d=Q_s$                                     |
 | GVA                             | Value of output − Intermediate consumption        |
+| GVA at basic prices             | GVA at factor cost + production taxes − production subsidies |
+| GDP at market prices            | GVA at basic prices + product taxes − product subsidies |
 | GDP expenditure method          | $C+I+G+(X-M)$                                 |
 | GDP deflator                    | (Nominal GDP ÷ Real GDP) × 100                    |
+| GNP deflator                    | (Nominal GNP ÷ Real GNP) × 100                    |
 | GNP (traditional formula)       | GDP + NFIA                                        |
 | Net value                       | Gross value − Depreciation                        |
 | Net indirect taxes              | Indirect taxes − Subsidies                        |
