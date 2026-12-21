@@ -73,12 +73,17 @@ This is a broad historical trend, **not a compulsory sequence**. Countries can d
 | Labour Force Participation Rate (LFPR) | Labour force as a percentage of the relevant population                                                         |
 | Worker Population Ratio (WPR)          | Employed persons as a percentage of the relevant population                                                     |
 | Unemployment Rate                      | Unemployed persons as a percentage of the labour force                                                          |
+| Seasonal unemployment                  | Work is available only during particular seasons; workers may have no work during the off-season                |
 | Underemployment                        | A person is employed but does not get sufficient work or is not fully using their capacity                      |
 | Disguised unemployment                 | More people are engaged in an activity than are actually required; removing some workers does not reduce output |
 
 **Example of disguised unemployment:** A farm requires only three workers, but five family members work on it. If two workers leave and farm output remains unchanged, the extra workers were disguisedly unemployed.
 
 **Exam distinction:** Unemployment is not the same as underemployment. A person working fewer hours than desired may be underemployed, even though they are counted as employed.
+
+#### **National data source: PLFS**
+
+The **Periodic Labour Force Survey (PLFS)** is conducted by the National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI). Launched in 2017, it is a principal source of official data on labour-force participation, employment and unemployment. It reports activity status using **Usual Status** (a 365-day reference period) and **Current Weekly Status** (a seven-day reference period). [MoSPI, PLFS](https://mospi.gov.in/).
 
 ### **2. Sectoral Distribution of National Income**
 
@@ -97,11 +102,11 @@ These two shares are not the same.
 
 | Broad sector | Main activities                                                                                                      |
 | ------------ | -------------------------------------------------------------------------------------------------------------------- |
-| Primary      | Agriculture, livestock, forestry, fishing and mining                                                                 |
+| Primary      | Agriculture, livestock, forestry, fishing, and mining and quarrying                                                  |
 | Secondary    | Manufacturing, electricity, gas, water supply and construction                                                       |
 | Tertiary     | Trade, transport, communication, banking, insurance, education, healthcare, public administration and other services |
 
-*Classification note:* Mining is often included in the primary sector in the traditional three-sector classification. In national accounts, it may be grouped under industry. Follow the classification specified in a question or data table.
+**Classification note:** In MoSPI's broad-sector classification for the current national accounts series, mining and quarrying are included in the **primary sector**. Follow the classification stated in a question or data table if it uses another framework.
 
 #### **Sectoral composition at the time of Independence**
 
@@ -127,19 +132,19 @@ India has experienced a major change in the composition of its economy.
 
 #### **Reference: GVA shares in FY 2024-25**
 
-The following are approximate shares calculated from the RBI's 2024–25 provisional GVA data at current basic prices, using the broad three-sector grouping:
+These are MoSPI's broad-sector shares of GVA at current prices under the national accounts series with base year **2022–23**. FY 2024–25 figures are **First Revised Estimates**:
 
-| Sector                                      | Approximate share, 2024–25 |
-| ------------------------------------------- | -------------------------- |
-| Primary – agriculture and allied activities | 17.9%                      |
-| Secondary – industry including construction | 27.1%                      |
-| Tertiary – services excluding construction  | 54.9%                      |
+| Sector | Share of GVA, 2024–25 |
+| --- | ---: |
+| Primary | 21.4% |
+| Secondary | 25.8% |
+| Tertiary | 52.9% |
 
-Source: RBI, Handbook of Statistics on the Indian Economy, Table 3. Figures are approximate calculations from the published components; 2024–25 data are provisional.
-
-Reserve Bank of India
+Source: MoSPI, [Press Note on New Series of GDP Estimates with Base Year 2022–23](https://mospi.gov.in/uploads/release_calendar/1772190058170_Press_Note_on_New_Series_of_GDP_Estimates_with_Base_Year_2022-23_27022026.pdf), sector-wise GVA table.
 
 **Remember:** These are GVA shares, not employment shares. Do not mix them with GDP shares from another year or another national-accounting series.
+
+**Data-vintage note:** GDP and GVA estimates can be revised, and a new base-year series can change historical levels and growth rates. For statement-based questions, use the estimate vintage and reference year named in the question; for current figures, use the latest MoSPI release.
 
 #### **Reasons for the changes**
 
@@ -800,6 +805,23 @@ The First Five-Year Plan began in **1951**.
 
 **Important:** India did not begin another Five-Year Plan after 2017.
 
+### **Additional Five-Year Plan Facts**
+
+| Plan / period | Additional facts |
+| --- | --- |
+| **First Plan (1951–56)** | Harrod-Domar model; agriculture, irrigation, power and transport. Target growth was about **2.1%**; actual growth was about **3.6%**. The Community Development Programme began in 1952. |
+| **Second Plan (1956–61)** | Mahalanobis Plan; heavy industry and rapid industrialisation; associated with the Industrial Policy Resolution, 1956. Steel plant collaborations: Bhilai—USSR; Rourkela—West Germany; Durgapur—United Kingdom. |
+| **Third Plan (1961–66)** | Target growth about **5.6%**; actual growth about **2.8%** in commonly cited historical series. Wars and droughts disrupted the plan. The Bokaro Steel Plant agreement with the USSR was signed in 1964. |
+| **Plan Holiday (1966–69)** | Three Annual Plans were implemented; agriculture received special attention, and the Green Revolution began spreading. |
+| **Fourth Plan (1969–74)** | Growth with stability and progressive self-reliance. Fourteen major commercial banks were nationalised in 1969; the MRTP Act was also enacted in 1969. |
+| **Fifth Plan (1974–79; ended 1978)** | Associated with D.P. Dhar; poverty removal and self-reliance. The Minimum Needs Programme began in 1974–75; the Twenty-Point Programme was launched in 1975. The plan was ended early in 1978. |
+| **Sixth Plan (1980–85)** | Poverty reduction, employment and technology. Six more commercial banks were nationalised in 1980. NABARD was established on 12 July 1982, following CRAFICARD recommendations chaired by B. Sivaraman. |
+| **Eighth Plan (1992–97)** | Human development and employment; shift toward indicative planning and a greater role for market forces after the 1991 reforms. |
+| **Ninth Plan (1997–2002)** | Growth with social justice and equality. Targeted Public Distribution System (TPDS) began in 1997. |
+| **Eleventh Plan (2007–12)** | “Faster and More Inclusive Growth”; target growth rate **9%**. It used 27 monitorable national targets grouped under income and poverty, education, health, women and children, infrastructure, and environment. |
+
+**Rural Regional Banks:** The first Regional Rural Bank, Prathama Bank, began operations on **2 October 1975**. The Working Group on Rural Banks was chaired by M. Narasimham. RRBs were intended to improve rural banking access, especially for weaker sections.
+
 ## **7. Plan Holiday and Annual Plans**
 
 ### **Plan Holiday (1966–1969)**
@@ -929,6 +951,16 @@ Example: Encouraging domestic industries to manufacture machinery that was previ
 **Advantage:** Reduces import dependence and supports domestic industries.
 
 **Limitation:** Excessive protection can reduce competition and efficiency.
+
+### **Commonly Discussed Limitations of Planning**
+
+- **Implementation gaps:** Targets and policies were not always carried out on schedule because of administrative constraints and delays.
+- **Weak link between targets and resources:** Some plans set ambitious goals without fully matching them to available finance and implementation capacity.
+- **Regional imbalances:** Development gains were uneven across States and regions.
+- **Limited participation:** Planning was often criticised for relying heavily on central direction, with insufficient local input.
+- **Investment-heavy approach:** Heavy-industry investment did not always generate enough jobs or quickly improve living standards.
+
+These are broad criticisms discussed in relation to India's planning experience; their importance varied across plans and sectors.
 
 # **D. New Economic Reforms, 1991**
 
@@ -1062,6 +1094,38 @@ It aimed to make Indian industry more competitive and reduce unnecessary governm
 | Public-sector reserved industries  | Reduced from 17 to 8                            |
 | Automatic foreign equity approval  | Up to 51% in specified high-priority industries |
 
+## **4. Committees, Legislation and Exchange-Rate Reforms**
+
+### **Important reform committees**
+
+| Committee | Year | Main association |
+| --- | --- | --- |
+| Narasimham Committee I | 1991 | Banking and financial-sector reform |
+| Raja J. Chelliah Committee | 1991 | Tax reform |
+| R.N. Malhotra Committee | 1993 | Insurance-sector reform |
+| C. Rangarajan Committee | 1993 | Disinvestment recommendations |
+| Omkar Goswami Committee | 1993 | Industrial sickness and corporate restructuring |
+| Abid Hussain Committee | 1997 | Small-scale industries |
+| Narasimham Committee II | 1998 | Further banking-sector reform |
+
+The two Narasimham Committees are distinct. Committee I recommended reducing statutory pre-emption of bank funds and introducing prudential norms, capital adequacy, income recognition and asset classification. Committee II focused on stronger banks, capital adequacy, lower NPAs, supervision and consolidation where appropriate.
+
+### **Important legislative changes**
+
+| Earlier law | Later law | Main distinction |
+| --- | --- | --- |
+| FERA, 1973 | FEMA, 1999 (effective 1 June 2000) | Shift from strict foreign-exchange regulation toward management and facilitation. |
+| MRTP Act, 1969 | Competition Act, 2002 | Shift toward addressing anti-competitive agreements, abuse of dominance and combinations. The Competition Commission of India is the statutory regulator. |
+
+### **Exchange-rate reform sequence**
+
+1. **1991:** The rupee was devalued in two stages in July during the external payments crisis.
+2. **1992:** Liberalised Exchange Rate Management System (LERMS), a dual exchange-rate arrangement, was introduced.
+3. **1993:** A unified, market-determined exchange-rate system replaced LERMS from 1 March.
+4. **1994:** India accepted current-account convertibility under IMF Article VIII obligations.
+
+**APPSC trap:** Current-account convertibility does not mean full capital-account convertibility.
+
 ## **4. Stabilisation vs Structural Reforms**
 
 Economic reforms included two broad approaches.
@@ -1182,12 +1246,38 @@ The purpose is to enable local governments to perform their responsibilities eff
 ### **Sixteenth Finance Commission (2026–31)**
 
 - **Chairperson:** Dr. Arvind Panagariya.
+- **Report submitted:** 17 November 2025; tabled in Parliament on 1 February 2026.
 - **Vertical devolution:** States retain **41%** of the divisible pool of central taxes.
 - **Horizontal devolution:** The formula includes a new **10% weight for contribution to GDP**.
 - **Andhra Pradesh:** Its share is **4.217%**, commonly rounded to **4.22%**.
 
 These recommendations apply to the 2026–31 award period. [Sixteenth Finance Commission report](https://fincomindia.nic.in/).
 
+**Horizontal devolution formula (16th Finance Commission):**
+
+| Criterion | Weight |
+| --- | ---: |
+| Income distance | 42.5% |
+| Population (2011 Census) | 17.5% |
+| Demographic performance | 10% |
+| Area | 10% |
+| Forest | 10% |
+| Contribution to GDP | 10% |
+| **Total** | **100%** |
+
+**How the criteria work:** Income distance gives a higher share to States with lower per-capita GSDP relative to the average of the three highest-income large States. Population uses the 2011 Census. Demographic performance rewards States for lower population growth over the specified period. Area accounts for geographical size. Forest and ecology reflects forest area. Contribution to GDP uses each State's GSDP contribution under the Commission's formula.
+
+The new contribution-to-GDP criterion replaces the 15th Finance Commission's tax and fiscal-effort criterion. Andhra Pradesh's inter se share is **4.217%** (about **4.22%**).
+
+The Commission recommended **₹7,91,493 crore** for rural and urban local bodies and **₹1,55,916 crore** for disaster management over 2026–31, totalling **₹9,47,409 crore**. It discontinued revenue-deficit, sector-specific and state-specific grants. [16th Finance Commission report, summary and recommendations](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf).
+
+| Finance Commission | Chairperson |
+| --- | --- |
+| First | K.C. Neogy |
+| Thirteenth | Vijay Kelkar |
+| Fourteenth | Y.V. Reddy |
+| Fifteenth | N.K. Singh |
+| Sixteenth | Arvind Panagariya |
 ### **Vertical and Horizontal Devolution**
 
 | Type                  | Meaning                                                                               |
@@ -1199,6 +1289,27 @@ These recommendations apply to the 2026–31 award period. [Sixteenth Finance Co
 
 - Centre–States tax sharing = Vertical devolution.
 - Distribution among Andhra Pradesh, Telangana, Karnataka and other States = Horizontal devolution.
+
+### **Constitutional Provisions for Union-State Fiscal Relations**
+
+| Article | Subject |
+| --- | --- |
+| 268 | Certain Union-levied duties are collected and appropriated by States. |
+| 269 | Certain Union-levied and collected taxes are assigned to States. |
+| 269A | GST on inter-State trade or commerce. |
+| 270 | Distribution of specified Union taxes between the Union and States. |
+| 271 | Union surcharge on certain duties and taxes. |
+| 275 | Grants-in-aid from the Union to certain States. |
+| 279A | GST Council. |
+| 280 | Finance Commission. |
+| 282 | Grants for any public purpose. |
+
+**Divisible pool:** The shareable net proceeds of central taxes distributed between the Union and States. Cesses and surcharges are excluded; deductions such as cost of collection are made in arriving at net proceeds.
+
+| Article 275 | Article 282 |
+| --- | --- |
+| Provides for grants-in-aid to States. | Permits the Union or a State to make grants for any public purpose. |
+| Finance Commission has a recommendation role for grants under Article 275. | Grants are not limited to the Article 275 framework. |
 
 ## **4. State Finance Commission**
 
@@ -1220,10 +1331,10 @@ The State Finance Commission helps strengthen the financial position of local go
 
 ### **73rd and 74th Constitutional Amendments**
 
-| Amendment                     | Year | Related institution         |
-| ----------------------------- | ---- | --------------------------- |
-| 73rd Constitutional Amendment | 1992 | Panchayati Raj Institutions |
-| 74th Constitutional Amendment | 1992 | Urban Local Bodies          |
+| Amendment | Act passed | Came into force | Related institution |
+| --- | ---: | --- | --- |
+| 73rd Constitutional Amendment | 1992 | 24 April 1993 | Panchayati Raj Institutions |
+| 74th Constitutional Amendment | 1992 | 1 June 1993 | Urban Local Bodies |
 
 **APPSC trap:** Panchayats and Municipalities are local-government institutions. Their financial powers depend significantly on State laws and the devolution of funds and functions by State Governments.
 
@@ -1280,6 +1391,27 @@ The broad institutional structure includes:
 NITI Aayog announced a planning framework consisting of a **15-Year Vision**, a **7-Year Strategy** and a **3-Year Action Agenda**. Treat these as planning documents from its initial framework, rather than a recurring Five-Year Plan system.
 
 As of December 2026, NITI Aayog's Vice Chairperson is **Dr. Ashok Kumar Lahiri** and its CEO is **Shri Anurag Jain**. These appointments can change. [NITI Aayog leadership directory](https://www.niti.gov.in/about-us/whos-who).
+
+NITI Aayog promotes **bottom-up planning**: local priorities are intended to inform plans that are integrated at higher levels. It provides policy advice and coordination; it does not allocate plan funds in the way the Planning Commission did.
+
+### **Original organisational hubs**
+
+NITI Aayog’s original design identified two hubs: the **Team India Hub**, connecting States with the Union Government, and the **Knowledge and Innovation Hub**, building the institution’s think-tank capability. Treat these as features of its original design, not necessarily as unchanged current organisational units.
+
+### **Indices and reports associated with NITI Aayog**
+
+| Index / report | Purpose |
+| --- | --- |
+| SDG India Index | Tracks States’ and Union Territories’ progress toward the Sustainable Development Goals. |
+| National Multidimensional Poverty Index | Measures overlapping deprivations across health, education and living standards. |
+| India Innovation Index | Assesses innovation performance. |
+| Export Preparedness Index | Assesses States’ and Union Territories’ export readiness. The 2024 edition was published in January 2026. |
+| State Energy and Climate Index | Assesses energy and climate-related performance. |
+| Composite Water Management Index | Assesses water-resource management. |
+| Health Index | Assesses health-sector performance. |
+| School Education Quality Index | Assesses school education quality and outcomes. |
+
+**Do not misattribute:** RBI publishes the Financial Inclusion Index. The World Bank discontinued its historical *Doing Business* ranking; India’s Business Reforms Action Plan is associated with DPIIT. [NITI Aayog’s Export Preparedness Index 2024](https://www.niti.gov.in/whats-new/export-preparedness-index-2024).
 
 ## **4. Planning Commission vs NITI Aayog**
 

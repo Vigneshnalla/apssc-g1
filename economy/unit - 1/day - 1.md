@@ -116,8 +116,7 @@ Because resources are scarce, people must make choices.
 
 ## **2.2 Opportunity Cost**
 
-cost of next best alternative foregone is known as op cost; 
-formul - fo - co [ fo = return on best gorone option and co = return on choosen option ]
+**Opportunity cost** is the value of the next-best alternative given up when a choice is made.
 Example:
 
 You have ₹500. You can either:
@@ -131,7 +130,7 @@ If you choose the book, the movie is your opportunity cost, assuming it was your
 
 ## **2.3 Demand**
 
-Demand the quantity of a goods or services that consumers are willing and able to buy 
+Demand is the quantity of a good or service that consumers are willing and able to buy at a given price during a given period.
 
 Demand requires three things:
 
@@ -418,6 +417,15 @@ Factor payments in the basic introductory model:
 
 **Important:** The simple addition of rent, wages, interest and profit is an introductory model. Actual national accounting also accounts for mixed income, taxes, subsidies and depreciation as required.
 
+### **Factor Income and Transfer Income**
+
+| Type of income | Meaning | Examples | Treatment in national income |
+| --- | --- | --- | --- |
+| **Factor income** | Income earned by providing a factor of production for current production | Wages, rent, interest and profit | Included, subject to national-accounting adjustments |
+| **Transfer income** | Income received without providing a current good, service or factor input in return | Pensions, scholarships, unemployment benefits and gifts | Excluded from national income because it is not payment for current production |
+
+**Remember:** A transfer may affect the recipient's spending, but the transfer itself is not newly produced output.
+
 ### **C. Expenditure Method**
 
 $$
@@ -439,6 +447,13 @@ $$
 - Acquisitions less disposals of valuables, such as precious metals and works of art held as stores of value.
 
 In national accounting, investment means **gross capital formation**.
+
+### **Autonomous and Induced Investment**
+
+| Type | Meaning | Example |
+| --- | --- | --- |
+| **Autonomous investment** | Investment that does not directly depend on current income or output | Public infrastructure investment or a firm's investment in a new technology |
+| **Induced investment** | Investment that changes in response to income, demand or output | A business expands capacity after demand for its products rises |
 
 **Why are imports subtracted?**
 
@@ -523,18 +538,119 @@ National income accounting combines three adjustments: gross to net (subtract de
 
 | Aggregate | Formula |
 | --- | --- |
-| GDP at market prices | GDPₘₚ |
-| GDP at factor cost (traditional) | GDPₘₚ − NIT |
-| NDP at market prices | GDPₘₚ − Depreciation |
-| NDP at factor cost (traditional) | NDPₘₚ − NIT |
-| GNP at market prices | GDPₘₚ + NFIA |
-| GNP at factor cost (traditional) | GNPₘₚ − NIT |
-| NNP at market prices | GNPₘₚ − Depreciation |
-| National Income (traditional) | NNP at factor cost = NNPₘₚ − NIT |
+| GDP at market prices | GDP at MP |
+| GDP at factor cost (traditional) | GDP at MP - NIT |
+| NDP at market prices | GDP at MP - Depreciation |
+| NDP at factor cost (traditional) | NDP at MP - NIT |
+| GNP at market prices | GDP at MP + NFIA |
+| GNP at factor cost (traditional) | GNP at MP - NIT |
+| NNP at market prices | GNP at MP - Depreciation |
+| National Income (traditional) | NNP at factor cost = NNP at MP - NIT |
 
-**Net indirect taxes (NIT) = indirect taxes − subsidies.** In modern national accounts, GDP at market prices and GVA at basic prices are used; factor-cost aggregates are retained here for traditional textbook questions.
+**Net indirect taxes (NIT) = indirect taxes - subsidies.** In modern national accounts, GDP at market prices and GVA at basic prices are used; factor-cost aggregates are retained here for traditional textbook questions.
 
-**Current base-year update:** MoSPI's national accounts series uses **2022–23** as the GDP base year, replacing 2011–12. See the [MoSPI national accounts information](https://www.mospi.gov.in/faq).
+**Current base-year update:** MoSPI's national accounts series uses **2022-23** as the GDP base year, replacing 2011-12. See [MoSPI's GDP information](https://www.mospi.gov.in/faq).
+
+### **Historical Development of National Income Estimation in India**
+
+#### **Pre-Independence estimates**
+
+Early estimates used limited data and different methods, so their figures are not directly comparable.
+
+| Economist | Year / period | Contribution |
+| --- | --- | --- |
+| Dadabhai Naoroji | 1867-68 | Earliest estimate of India's national income; estimated per-capita income at about Rs 20. |
+| William Digby | 1897-98 | Made an early estimate of national income and per-capita income. |
+| Findlay Shirras | 1911 | Produced another estimate; the per-capita figure is reported as about Rs 80 in some sources. |
+| V.K.R.V. Rao | 1931-32 | Made the first widely recognised scientific estimate using a more systematic method. |
+| R.C. Desai | 1930s | Prepared another estimate using the data then available. |
+
+**Exam caution:** Treat the early figures as historical estimates, not as directly comparable official series. Sources sometimes differ on the period and figure attributed to individual economists. Dadabhai Naoroji discussed poverty and income in *Poverty and Un-British Rule in India*.
+
+#### **National Income Committee**
+
+The Government of India appointed the National Income Committee on **4 August 1949** to prepare estimates and recommend improvements to economic statistics.
+
+| Particular | Detail |
+| --- | --- |
+| Chairperson | P.C. Mahalanobis |
+| Members | D.R. Gadgil and V.K.R.V. Rao |
+| Advisers | Simon Kuznets, J.R.N. Stone and J.B.D. Derksen |
+| First report | 15 April 1951 |
+| Final report | February 1954 |
+
+Its work included preparing national-income estimates, identifying statistical gaps, recommending improved data collection and encouraging research. **Kuznets, Stone and Derksen were advisers, not the committee's chairperson or members.** [National Income Committee Final Report (MoSPI)](https://mospi.gov.in/sites/default/files/reports_and_publication/cso_national_accounts/final_report_nic_feb_1954/Chapter-1.pdf).
+
+#### **Development of India's statistical institutions**
+
+| Institution | Year | Role / note |
+| --- | --- | --- |
+| National Sample Survey (NSS) | 1950 | Began large-scale sample surveys. |
+| Central Statistical Organisation (CSO) | 1951 | Coordinated and developed statistical activities. |
+| National Sample Survey Organisation (NSSO) | 1970 | Organised national sample survey operations. |
+| National Statistical Office (NSO) | 2019 | Formed by merging CSO and NSSO; operates under MoSPI. |
+
+Do not confuse the launch of the **NSS in 1950** with the formation of the **NSSO in 1970**. [MoSPI history of the statistical system](https://www.mospi.gov.in/sites/default/files/publication_reports/Sarvekshan_Supplement_Final_10_11_2025.pdf).
+
+### **Personal Income and Personal Disposable Income**
+
+These are additional income concepts beyond GDP, GNP, NDP and NNP.
+
+**Personal Income (PI)** is income actually received by individuals and households during a period. Under a common traditional textbook formula:
+
+$$
+PI = NI - Undistributed\ Corporate\ Profits - Corporate\ Taxes - Social\ Security\ Contributions + Transfer\ Payments
+$$
+
+Undistributed profits, corporate taxes and social security contributions are deducted because they are not received as personal income. Transfer payments are added to PI, but they are not payments for current production and are excluded from GDP.
+
+**Personal Disposable Income (PDI)** is personal income left after personal direct taxes:
+
+$$
+PDI = PI - Personal\ Direct\ Taxes
+$$
+
+Households can use PDI for consumption and saving.
+
+**Per Capita Income (PCI)** is average income per person:
+
+$$
+PCI = National\ Income / Population
+$$
+
+Official estimates depend on the income aggregate and population reference used. India's per-capita NNI estimates commonly use mid-year population.
+
+| Personal Income | Per Capita Income |
+| --- | --- |
+| Income actually received by individuals and households. | Average national income per person. |
+| Includes transfer payments. | Depends on the national-income aggregate used. |
+
+### **Purchasing Power Parity (PPP)**
+
+Purchasing Power Parity compares currencies by the amount of goods and services they can buy in different countries.
+
+| Nominal GDP converted to US dollars | GDP at PPP |
+| --- | --- |
+| Uses market exchange rates. | Uses purchasing-power comparisons to adjust for price-level differences. |
+| More affected by exchange-rate movements. | Useful for comparing real purchasing power and output volume. |
+| Useful for comparing market-size values at market exchange rates. | Often higher for countries where comparable goods and services cost less. |
+
+Many goods and services cost less in India than in high-income economies, so a rupee-equivalent amount can buy more there. **PPP and nominal GDP rankings differ and change over time; state the year and source when giving a rank.**
+
+### **Activities Included in or Excluded from GDP**
+
+| Activity | Treatment in GDP |
+| --- | --- |
+| Goods produced for sale | Included as production. |
+| Agricultural goods produced for own consumption | Included with appropriate valuation. |
+| Imputed rent of owner-occupied housing | Included as an estimate of housing services. |
+| Domestic services performed by paid workers | Included as paid production. |
+| Unpaid household cooking and cleaning for one's own household | Generally excluded from the production boundary. |
+| Pensions, scholarships and other transfer payments | Excluded as transfers, not current production. |
+| Purchase of existing shares or bonds | Excluded as a transfer of ownership, not new production. |
+| Capital gains on financial assets | Excluded from production. |
+
+**Illegal production:** Do not memorise that every illegal activity is automatically excluded. Under international national-accounting principles, illegal production may fall within the production boundary when it involves producing and exchanging goods or services. Measurement is difficult, and particular activities may not be separately estimated in India's accounts.
 # **4. Market Failure and the Role of Government**
 
 ## **4.1 What Is Market Failure?**
