@@ -149,10 +149,6 @@ Here:
 
 ### **Demand Curve**
 
-[The Shortage of Masks - Team India Blogs | Invest India](https://images.openai.com/static-rsc-4/uQgnmm_2hsdB7WpZ27TZpkGPJvDEViuw7Hfww15qDgBQy5M0b_7xgrIzoyR-eU-aQqz3uowukASAzC0Pv11srmwIAeziW5rMvnpHQuj5hdpoUX0qiDAq43nZvBoFMSmaVQhRZNOnm4XytuD9rkl9vLyYSHF0vQjrtWqG3tDgyjg?purpose=inline)
-
-[investindia.gov.in](https://www.investindia.gov.in/team-india-blogs/shortage-masks?utm_source=chatgpt.com)
-
 - Price is shown on the vertical axis.
 - Quantity demanded is shown on the horizontal axis.
 - The demand curve generally slopes downwards from left to right.
@@ -237,10 +233,6 @@ At equilibrium:
 - Quantity demanded equals quantity supplied.
 - There is no shortage or surplus at the equilibrium price.
 
-[Flashcards - 		 		Equilibrium Price Flashcards | Study.com](https://images.openai.com/static-rsc-4/zTe6PjM7N9MQaWeCyKTRmlex2jhBBKTMWYkznnSraWYDPpRdN0OO7zGjrfyemRP7R54bJ_zln95nSJjRa9NSkeXOqkOEeNzziV-kYSud3sfJoEgkMDDKW60w0g7999VFhazbnteb4Dn5L6lvgtoFhrK6ueOhVrAfko0GpxjrRok?purpose=inline)
-
-[study.com](https://study.com/academy/flashcards/equilibrium-price-flashcards.html?utm_source=chatgpt.com)
-
 ### **Market Surplus and Shortage**
 
 | Situation   | Meaning                                     | Usual price pressure       |
@@ -287,8 +279,6 @@ The absolute value is 2.
 | Unitary elastic      | 1              | Percentage changes are equal                               |
 | Relatively elastic   | Greater than 1 | Quantity changes more than price                           |
 | Perfectly elastic    | Infinite       | Very small price change causes an extremely large response |
-
-[type of elasticity of demand measures the effect of change in an economic variable on the quantity demanded of a product](https://images.openai.com/static-rsc-4/KRQTFTQz4694qvxgmpPOzd0EtdqYoQVGeVlyThPTTINbG7seJHJ3tUXuCkCVMOyQChbv6EeX5Qzj0icYiHkS6nqO6Q771eWl5XKIt64mjuXSNBtOl1ZpD0MgVzBlT7fd-jLP6pNe-pbpRPCagVLoFSacMCD5EDhKD3qWxAz0cHlq13NEeQahtOz5EyXT185T?purpose=inline)
 
 **Exam point:** Price elasticity of demand is usually negative because price and quantity demanded move in opposite directions. Many questions use its absolute value.
 
@@ -908,10 +898,6 @@ Examples:
 
 Reference: Government of India's Budget documents and definitions.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://dea.gov.in\&sz=32)
-
-DEA+1
-
 
 
 ## **5.8 Budget Deficits**
@@ -923,6 +909,7 @@ Three important deficits are:
 1. Revenue deficit.
 2. Fiscal deficit.
 3. Primary deficit.
+4. Effective revenue deficit.
 
 ### **A. Revenue Deficit**
 
@@ -976,19 +963,27 @@ Primary deficit = ₹15 crore.
 
 It shows the fiscal deficit excluding the current interest burden on past borrowings.
 
-### **Comparison of Three Deficits**
+### **D. Effective Revenue Deficit**
 
-| Deficit         | Formula                                | What it indicates                          |
-| --------------- | -------------------------------------- | ------------------------------------------ |
-| Revenue deficit | Revenue expenditure − Revenue receipts | Gap in the revenue account                 |
-| Fiscal deficit  | Total expenditure − Non-debt receipts  | Overall borrowing requirement              |
-| Primary deficit | Fiscal deficit − Interest payments     | Fiscal deficit excluding interest payments |
+Effective revenue deficit is the revenue deficit after deducting grants for the creation of capital assets.
+
+\\[ \\boxed{Effective\\ Revenue\\ Deficit=Revenue\\ Deficit-Grants\\ for\\ Creation\\ of\\ Capital\\ Assets} \\]
+
+### **Comparison of Four Deficits**
+
+| Deficit                  | Formula                                                        | What it indicates                           |
+| ------------------------ | -------------------------------------------------------------- | ------------------------------------------- |
+| Revenue deficit          | Revenue expenditure − Revenue receipts                         | Gap in the revenue account                  |
+| Fiscal deficit           | Total expenditure − Non-debt receipts                          | Overall borrowing requirement               |
+| Primary deficit          | Fiscal deficit − Interest payments                             | Fiscal deficit excluding interest payments |
+| Effective revenue deficit | Revenue deficit − Grants for creation of capital assets        | Revenue deficit excluding asset-creating grants |
 
 **APPSC memory point:**
 
 - Revenue deficit → Revenue account.
 - Fiscal deficit → Total expenditure and non-debt receipts.
 - Primary deficit → Fiscal deficit minus interest.
+- Effective revenue deficit → Revenue deficit minus grants for creation of capital assets.
 
 # **6. Money, Credit Creation and Monetary Policy**
 
@@ -1841,6 +1836,7 @@ These are especially important for statement-based questions.
 | Net indirect taxes              | Indirect taxes − Subsidies                        |
 | Money multiplier (simple model) | \\(1/Reserve\ Ratio\\)                            |
 | Revenue deficit                 | Revenue expenditure − Revenue receipts            |
+| Effective revenue deficit       | Revenue deficit − Grants for creation of capital assets |
 | Fiscal deficit                  | Total expenditure − Non-debt receipts             |
 | Primary deficit                 | Fiscal deficit − Interest payments                |
 | Trade balance                   | Exports of goods − Imports of goods               |
@@ -1885,7 +1881,7 @@ Article 112 and Annual Financial Statement
 
 Revenue and capital receipts and expenditure
 
-Revenue deficit, fiscal deficit and primary deficit
+Revenue deficit, effective revenue deficit, fiscal deficit and primary deficit
 
 Barter system and functions of money
 

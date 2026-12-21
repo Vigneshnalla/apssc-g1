@@ -88,3 +88,101 @@ Q3. Which approach is NOT used to calculate National Income? (APPSC Group 2 Main
 • D) Cost and accounting method
 • Answer: D) Cost and accounting method
 • Explanation: Output, income, and spending are the three valid ways to measure GDP; private business accounting is not a national income method.
+Here are the remaining 12 verified APPSC Group 2 & Group 1 PYQs (Q4 to Q15), completing your Day 1 Economy practice bank across National Income, Budget, Monetary Policy, and Balance of Payments.
+
+Module 2: National Income & GDP (Continued)
+
+Q4. Which of the following explains the difference between GDP at factor cost and GDP at market prices? (APPSC Group 2 Mains, 2025)
+• A) Depreciation
+• B) Net Factor Income from Abroad (NFIA)
+• C) Indirect taxes and subsidies
+• D) Transfer payments
+• Answer: C) Indirect taxes and subsidies
+• Explanation: \(\text{GDP}_{\text{MP}} = \text{GDP}_{\text{FC}} + \text{Indirect Taxes} - \text{Subsidies}\). Depreciation bridges Gross and Net, while NFIA bridges Domestic and National.
+Q5. How is the GDP deflator defined as a broad measure of inflation? (APPSC Group 2 Mains, 2025)
+• A) Ratio of Real GDP to Nominal GDP
+• B) Ratio of Nominal GDP to Real GDP
+• C) Difference between GNP and GDP
+• D) Ratio of Wholesale Price Index to Consumer Price Index
+• Answer: B) Ratio of Nominal GDP to Real GDP
+• Explanation: \(\text{GDP Deflator} = (\text{Nominal GDP} \div \text{Real GDP}) \times 100\). It captures price changes across all domestically produced goods and services rather than a fixed consumer basket.
+Q6. Why are transfer payments (like old-age pensions and scholarships) excluded when estimating National Income? (APPSC Group 2 Mains, 2025)
+• A) They are paid only in cash
+• B) They are one-way payments not made in exchange for current factor services
+• C) They are included only in state budgets
+• D) They are already taxed at source
+• Answer: B) They are one-way payments not made in exchange for current factor services
+• Explanation: National income only counts factor payments earned for contributing land, labor, capital, or entrepreneurship to current production.
+Q7. Investment that rises or falls directly in response to changes in national income is known as: (APPSC Group 2 Mains, 2025)
+• A) Autonomous investment
+• B) Induced investment
+• C) Public investment
+• D) Portfolio investment
+• Answer: B) Induced investment
+• Explanation: Induced investment is income-elastic (when national income and consumer demand rise, firms invest more to expand capacity), whereas autonomous investment (like basic public infrastructure) stays independent of income levels.
+
+Module 3: Government Budget & Fiscal Policy
+
+Q8. Which constitutional article empowers the Union Government to grant loans to States? (APPSC Group 2 Mains, 2025)
+• A) Article 112
+• B) Article 280
+• C) Article 292
+• D) Article 293
+• Answer: D) Article 293
+• Explanation: Article 293(2) allows the Central Government to make loans to any State, while Article 292 governs borrowing by the Government of India.
+Q9. Which of the following items falls under Revenue Expenditure (historically Non-Plan Expenditure) of the Central Government? (APPSC Group 2 Mains, 2025)
+• A) Construction of National Highways
+• B) Interest payments on past loans
+• C) Purchase of capital machinery for PSUs
+• D) Repayment of loan principal
+• Answer: B) Interest payments on past loans
+• Explanation: Interest payments neither create a physical asset nor reduce the principal liability, making them a major component of revenue expenditure.
+Q10. A budgeting approach where every department must justify all expenses from scratch for each new period—rather than simply adjusting last year's budget—is called: (APPSC Group 2 Mains, 2025)
+• A) Outcome budgeting
+• B) Performance budgeting
+• C) Zero-base budgeting
+• D) Gender budgeting
+• Answer: C) Zero-base budgeting
+• Explanation: Zero-base budgeting starts from a "zero base" every cycle, requiring every function to be analyzed for its needs and costs before funds are allocated.
+
+Module 4: Money, Banking & Monetary Policy
+
+Q11. Which combination defines RBI's Reserve Money (\(M_{0}\))? (APPSC Group 2 Mains, 2025)
+• A) Public currency + Time deposits + Post office savings
+• B) Public currency + Bank reserves with RBI + Other RBI deposits
+• C) Demand deposits + Time deposits + Treasury bills
+• D) Currency in circulation + Foreign exchange reserves
+• Answer: B) Public currency + Bank reserves with RBI + Other RBI deposits
+• Explanation: \(M_{0}\) (high-powered money) represents the monetary base issued directly by the central bank.
+Q12. How does the Standing Deposit Facility (SDF) assist RBI liquidity management? (APPSC Group 2 Mains, 2025)
+• A) It provides long-term loans to state governments
+• B) It absorbs surplus liquidity from commercial banks without requiring collateral
+• C) It fixes the daily dollar-rupee exchange rate
+• D) It replaces CRR for regional rural banks
+• Answer: B) It absorbs surplus liquidity from commercial banks without requiring collateral
+• Explanation: Introduced in 2022 as the floor of the LAF corridor, SDF lets the RBI drain excess cash from banks without handing over government securities as collateral.
+
+Module 5: Balance of Payments & Exchange Rates
+
+Q13. Which four assets comprise India's Foreign Exchange Reserves? (APPSC Group 2 Mains, 2025)
+• A) Foreign Currency Assets, Gold, SDRs, and Reserve Tranche Position
+• B) Foreign Currency Assets, Silver, Treasury Bills, and Sovereign Bonds
+• C) Gold, Crude Oil Reserves, SDRs, and FPI inflows
+• D) Foreign Currency Assets, Eurobonds, Bitcoin, and IMF Quotas
+• Answer: A) Foreign Currency Assets, Gold, SDRs, and Reserve Tranche Position
+• Explanation: Managed by the RBI, India's forex reserves consist of FCA (largest share), physical gold, IMF Special Drawing Rights, and India's Reserve Tranche with the IMF.
+Q14. In what form do IMF Special Drawing Rights (SDRs) exist? (APPSC Group 2 Mains, 2025)
+• A) Physical paper currency printed by the IMF
+• B) Gold bars stored in Washington
+• C) Book-keeping entries only
+• D) Sovereign bonds issued by G7 nations
+• Answer: C) Book-keeping entries only
+• Explanation: SDRs are international reserve assets created by the IMF as accounting entries allocated to member countries, backed by a basket of five major currencies.
+Q15. How does currency devaluation help improve a country's trade balance? (APPSC Group 2 Mains, 2025)
+• A) It makes exports cheaper for foreign buyers and imports costlier domestically
+• B) It lowers customs duties on all imported luxury goods
+• C) It forces foreign central banks to buy domestic bonds
+• D) It eliminates the need for foreign exchange reserves
+• Answer: A) It makes exports cheaper for foreign buyers and imports costlier domestically
+• Explanation: When a currency is officially devalued under a fixed system, foreign buyers need less foreign currency to buy domestic goods (boosting exports), while domestic buyers need more local currency for foreign goods (curbing imports).
+You now have the full Day 1 Economy notes + 15 APPSC PYQs wrapped up! Would you like to start sharing your Day 2 notes (Planning, Poverty, Unemployment, or Inclusive Growth) to build day - 2.md next?
