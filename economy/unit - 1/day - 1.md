@@ -17,6 +17,8 @@ These notes consolidate the Day 1 lecture material you sent, remove repetition a
 7. Open Economy and Balance of Payments
 8. Exchange Rates
 9. APPSC Traps and Quick Revision
+10. Important Formula Sheet
+11. Final Revision Checklist
 
 # **1. Introduction to Economics**
 
@@ -45,11 +47,12 @@ The main economic activities are:
 2. Distribution
 3. Consumption
 
-| Activity     | Meaning                                                          | Example                 |
-| ------------ | ---------------------------------------------------------------- | ----------------------- |
-| Production   | Creating goods and services                                      | Producing rice          |
-| Distribution | Sharing income and output among people and factors of production | Paying wages to workers |
-| Consumption  | Using goods and services to satisfy wants                        | Eating rice             |
+| Activity             | Meaning                                                       | Example                              |
+| -------------------- | ------------------------------------------------------------- | ------------------------------------ |
+| Production           | Creating goods and services                                   | Producing rice                       |
+| Distribution of output | Making produced goods and services available to consumers   | Goods reaching consumers through markets |
+| Distribution of income | Sharing income among the factors of production               | Wages paid to workers                |
+| Consumption          | Using goods and services to satisfy wants                     | Eating rice                          |
 
 ## **1.3 Economic and Non-economic Activities**
 
@@ -426,7 +429,7 @@ Factor payments in the basic introductory model:
 | Symbol | Meaning                                  |
 | ------ | ---------------------------------------- |
 | C      | Private final consumption expenditure    |
-| I      | Investment expenditure                   |
+| I      | Gross capital formation                  |
 | G      | Government final consumption expenditure |
 | X      | Exports                                  |
 | M      | Imports                                  |
@@ -435,6 +438,9 @@ Factor payments in the basic introductory model:
 
 - Fixed capital formation.
 - Changes in inventories.
+- Acquisitions less disposals of valuables, such as precious metals and works of art held as stores of value.
+
+In national accounting, investment means **gross capital formation**.
 
 **Why are imports subtracted?**
 
@@ -532,6 +538,14 @@ Modern national accounting commonly uses the term **Gross National Income (GNI)*
 Depreciation is also called consumption of fixed capital.
 
 It represents the value of fixed capital used up through wear and tear and normal obsolescence during production.
+
+### **Net Domestic Product and National Income**
+
+\[ NDP_{MP}=GDP_{MP}-Depreciation \]
+
+\[ NDP_{FC}=NDP_{MP}-Net\ Indirect\ Taxes \]
+
+NDP is the net value of production within domestic territory. NNP is the corresponding net measure based on residents' income (GDP/GNP terminology in the traditional framework), after adding net factor income from abroad to domestic product. In the traditional textbook framework, **NNP at factor cost** is called National Income.
 
 ### **Traditional Textbook National Income Formula**
 
@@ -1180,6 +1194,10 @@ Monetary policy refers to the policy through which the RBI influences money supp
 
 Its major objective is price stability while keeping in mind the objective of growth.
 
+### **Monetary Policy Committee and Inflation Target**
+
+The six-member Monetary Policy Committee (MPC) determines the policy repo rate needed to achieve the inflation target. For 1 April 2026 to 31 March 2031, India's notified target is 4% CPI inflation, with a tolerance band of 2% to 6%.
+
 ### **Important Quantitative Tools**
 
 #### **A. Cash Reserve Ratio (CRR)**
@@ -1688,9 +1706,7 @@ These terms are different from depreciation and appreciation.
 
 ## **8.5 Managed Floating Exchange Rate**
 
-India follows a managed floating exchange rate system.
-
-It is also called a managed float.
+India has a market-determined exchange rate, with RBI intervention to manage excessive volatility. This is commonly described as a managed float.
 
 Under normal circumstances:
 
