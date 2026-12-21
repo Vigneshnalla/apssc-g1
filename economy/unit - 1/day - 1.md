@@ -95,6 +95,17 @@ A service is an economic activity that provides utility to someone.
 - Secondary sector converts raw materials into products.
 - Tertiary sector provides services to people and businesses.
 
+## **1.7 Product Pricing and Factor Pricing**
+
+Economics studies how prices are determined for both goods and the factors used to produce them.
+
+| Concept | What it studies | Examples |
+| --- | --- | --- |
+| **Product pricing** | Determination of prices for goods and services under different market structures | Prices under perfect competition and imperfect competition |
+| **Factor pricing** | Determination of payments to the factors of production | Rent for land, wages for labour, interest for capital and profit for entrepreneurship |
+
+Factor pricing is also called the **theory of distribution**, because it explains how income is distributed among the factors of production.
+
 # **2. Basic Microeconomics**
 
 ## **2.1 Scarcity**
@@ -105,8 +116,8 @@ Because resources are scarce, people must make choices.
 
 ## **2.2 Opportunity Cost**
 
-Opportunity cost is the **value of the next best alternative sacrificed** when a choice is made.
-
+cost of next best alternative foregone is known as op cost; 
+formul - fo - co [ fo = return on best gorone option and co = return on choosen option ]
 Example:
 
 You have ₹500. You can either:
@@ -120,7 +131,7 @@ If you choose the book, the movie is your opportunity cost, assuming it was your
 
 ## **2.3 Demand**
 
-Demand means the quantity of a good or service that consumers are willing and able to buy at a given price during a given period.
+Demand the quantity of a goods or services that consumers are willing and able to buy 
 
 Demand requires three things:
 
@@ -136,7 +147,7 @@ Other things remaining constant, when the price of a good increases, its quantit
 
 When price decreases, quantity demanded generally increases.
 
-This shows an inverse relationship between price and quantity demanded.
+**This shows an inverse relationship between price and quantity demanded.**
 
 $$
 P \uparrow \Rightarrow Q_d \downarrow
@@ -1969,3 +1980,86 @@ First understand:
 These distinctions are particularly useful for APPSC statement-based questions.
 
 **One important note:** These are consolidated lecture-based notes with factual corrections and standard concepts added. I have not labelled any question as an APPSC previous-year question without verifying its actual paper and year. You can use your *Indian Economy by Nitin Singhania, 7th Edition* alongside these notes for further textbook cross-checking.
+
+
+
+
+--------------
+
+Here is the complete, step-by-step chain of all 8 National Income aggregates—in exact logical order from start to finish—so you never confuse one term with another.
+
+The 3 Golden Bridges (Memorize Just These 3 Rules)
+
+Every single term in National Income is just a combination of 3 switches:
+
+Switch	From \(\rightarrow \) To	Exact Action
+1. Gross \(\leftrightarrow \) Net
+	Gross \(\rightarrow \) Net	Subtract Depreciation (- Dep)
+2. Domestic \(\leftrightarrow \) National
+	Domestic \(\rightarrow \) National	Add NFIA (+ NFIA)
+3. Market Price \(\leftrightarrow \) Factor Cost
+	Market Price \(\rightarrow \) Factor Cost	Subtract Net Indirect Taxes (- NIT)
+
+(Where \(\text{NFIA} = \text{Income from abroad} - \text{Income to abroad}\), and \(\text{NIT} = \text{Indirect Taxes} - \text{Subsidies}\).)
+
+All 8 Terms One-by-One in Exact Order
+
+
+Step 1: \(\text{GDP}_{\text{MP}}\) (Gross Domestic Product at Market Price)
+
+• What it is: The starting point—total market value of all final goods & services produced inside India's borders (including wear & tear and taxes).
+• Formula: \(\text{GDP}_{\text{MP}} = C + I + G + (X - M)\)
+
+e remove Imports (\(M\)) because GDP only measures goods made inside India, and imported foreign goods are already secretly counted inside \(C\), \(I\), and \(G\).
+
+
+Step 2: \(\text{GDP}_{\text{FC}}\) (Gross Domestic Product at Factor Cost)
+
+• What it is: Same domestic output, but government taxes are removed (and subsidies added back) to show actual factory production cost.
+• Formula: \(\text{GDP}_{\text{FC}} = \text{GDP}_{\text{MP}} - \text{NIT}\)
+
+Step 3: \(\text{NDP}_{\text{MP}}\) (Net Domestic Product at Market Price)
+
+• What it is: Inside India's borders at market price, after removing wear & tear (Depreciation) of machines.
+• Formula: \(\text{NDP}_{\text{MP}} = \text{GDP}_{\text{MP}} - \text{Depreciation}\)
+
+Step 4: \(\text{NDP}_{\text{FC}}\) (Net Domestic Product at Factor Cost) — Domestic Income
+
+• What it is: Pure net income generated inside India's borders (after removing both Depreciation and Taxes).
+• Formula: \(\text{NDP}_{\text{FC}} = \text{NDP}_{\text{MP}} - \text{NIT}\)
+
+Step 5: \(\text{GNP}_{\text{MP}}\) (Gross National Product at Market Price)
+
+• What it is: Shifts focus from borders to Normal Residents of India (adds Indians earning abroad, subtracts foreigners earning in India), still at market price with depreciation included.
+• Formula: \(\text{GNP}_{\text{MP}} = \text{GDP}_{\text{MP}} + \text{NFIA}\)
+
+Step 6: \(\text{GNP}_{\text{FC}}\) (Gross National Product at Factor Cost)
+
+• What it is: Normal residents' gross output after removing indirect taxes.
+• Formula: \(\text{GNP}_{\text{FC}} = \text{GNP}_{\text{MP}} - \text{NIT}\)
+
+Step 7: \(\text{NNP}_{\text{MP}}\) (Net National Product at Market Price)
+
+• What it is: Normal residents' output after removing Depreciation, still valued at market price.
+• Formula: \(\text{NNP}_{\text{MP}} = \text{GNP}_{\text{MP}} - \text{Depreciation}\)
+
+Step 8: \(\text{NNP}_{\text{FC}}\) (Net National Product at Factor Cost) — National Income (NI)
+
+• What it is: The final destination—pure net income earned strictly by Normal Residents of India, after removing both Depreciation and Indirect Taxes.
+• Formula: \(\text{NNP}_{\text{FC}} = \text{NNP}_{\text{MP}} - \text{NIT}\)
+
+Visual Roadmap of All 8 Steps
+
+
+One-Sentence Recap of the Whole Chain
+
+Start at \(\text{GDP}_{\text{MP}}\), subtract Depreciation to get Net (\(\text{NDP}\)), add \(\text{NFIA}\) to get National (\(\text{NNP}\)), and subtract \(\text{NIT}\) to reach National Income (\(\text{NNP}_{\text{FC}}\)).
+Would you like to plug 4 numbers into this exact chain for a 1-minute practice check, or move on to Personal Income (PI) & Disposable Income (DPI)?
+
+NI (National Income) is always \(\text{NNP}_{\text{FC}}\) (Net National Product at Factor Cost)—it is NNP, NOT NDP.
+• First person to calculate India's National Income & Per-Capita Income: Dadabhai Naoroji in 1867–68 (in his book Poverty and Un-British Rule in India), estimating India's PCI at ₹20 per year.
+• First scientific estimation: Dr. V.K.R.V. Rao in 1931–32 (estimating PCI at ₹62).
+
+o measure how much inflation occurred across the entire economy, divide Nominal GDP by Real GDP:
+\(\text{GDP\ Deflator}=\left(\frac{\text{Nominal\ GDP}}{\text{Real\ GDP}}\right)\times 100\)
+In our Year 2 mango example:
