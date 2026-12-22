@@ -12,6 +12,15 @@
 - [CRR and SLR](#crr-and-slr)
 - [Monetary policy and objectives](#monetary-policy-and-objectives)
 - [Quantitative and qualitative tools](#quantitative-and-qualitative-tools)
+- [Mains perspectives](#mains-perspectives-banking-and-monetary-policy)
+- [Study checklist](#study-checklist)
+  - [NBFCs and regulation](#nbfcs-and-rbis-scale-based-regulation)
+  - [RRBs: challenges and reforms](#regional-rural-banks-challenges-and-reforms)
+  - [Monetary policy transmission](#monetary-policy-transmission-and-the-inflation-growth-balance)
+  - [Public sector bank reforms](#public-sector-bank-reforms-assessment-and-debate)
+  - [Demonetisation and CBDC](#demonetisation-and-central-bank-digital-currency)
+  - [Financial stability and FSDC](#financial-stability-and-the-fsdc)
+  - [Financial inclusion and cooperative banks](#financial-inclusion-and-cooperative-banks-challenges-and-reforms)
 
 ## Functions and Evolution of Money
 
@@ -177,33 +186,6 @@ These guide the direction or use of credit rather than its total volume.
 - **SDF:** floor.
 - **Repo rate:** policy rate in the middle.
 - **MSF:** ceiling.
-
-
-The Imperial Bank of India was the largest and most powerful commercial bank in British India—formed in 1921 by merging the three Presidency Banks—which acted as a quasi-central bank before the RBI was created in 1935, and was later nationalized in 1955 to become the State Bank of India (SBI).
-Here are the exact, high-yield timeline facts you need for APPSC Group 2:
-
-Evolution Timeline (1806 → 1921 → 1935 → 1955)
-
-1. The Three Presidency Banks (The Roots):
-	• Bank of Calcutta (1806) — renamed Bank of Bengal in 1809.
-	• Bank of Bombay (1840).
-	• Bank of Madras (1843).
-2. Birth of Imperial Bank of India (January 27, 1921):
-	• On the recommendation of J.M. Keynes, the British Indian government merged all three Presidency Banks into a single entity: the Imperial Bank of India.
-3. Role Before RBI (1921 – 1935):
-	• Until the RBI was established in 1935, the Imperial Bank of India acted as a semi-central (quasi-central) bank—handling government treasury work, managing public debt, and acting as a banker to other banks, alongside its regular commercial banking business.
-	• (Note: Even after 1935, wherever the RBI did not have its own branch, the Imperial Bank acted as the sole agent of the RBI).
-4. Nationalization into SBI (July 1, 1955):
-	• Based on the recommendation of the All-India Rural Credit Survey Committee (Gorwala Committee, 1951–54), Parliament passed the State Bank of India Act, 1955.
-	• On July 1, 1955, the Government of India / RBI took over the Imperial Bank of India and renamed it the State Bank of India (SBI).
-
-Quick Exam Summary (APPSC Group 2)
-
-• Formed: 1921 (merger of Bank of Bengal, Bank of Bombay, and Bank of Madras).
-• Key Economist Linked: John Maynard Keynes (proposed the merger).
-• Committee for Nationalization: A.D. Gorwala Committee (All-India Rural Credit Survey Committee).
-• Renamed as SBI: July 1, 1955 (under SBI Act, 1955).
-Would you like to check how the 8 Associate Banks of SBI (like State Bank of Hyderabad) were formed in 1959 and merged in 2017—a favorite APPSC Group 2 history-of-banking topic?
 
 
 # History and Evolution of RBI
@@ -708,85 +690,7 @@ India has 12 Public Sector Banks:
 - Important reform areas: competition, capital adequacy,
   prudential norms, asset quality and efficiency.
 
-  # Scheduled Commercial Banks and Regional Rural Banks
-
-## 1. Commercial Banks
-
-Main functions:
-- Accept deposits.
-- Provide loans and advances.
-- Provide payment and banking services.
-
-## 2. Scheduled Banks
-
-A Scheduled Bank is included in the Second Schedule
-of the RBI Act, 1934.
-
-Scheduled Banks include:
-1. Scheduled Commercial Banks.
-2. Scheduled Co-operative Banks.
-
-Benefits:
-- Eligible for certain RBI facilities, subject to conditions.
-- Membership of clearing houses.
-
-Important:
-Every Scheduled Commercial Bank is a Scheduled Bank,
-but every Scheduled Bank is not a Scheduled Commercial Bank.
-
-## 3. Types of Scheduled Commercial Banks
-
-1. Public Sector Banks
-2. Private Sector Banks
-3. Foreign Banks
-4. Regional Rural Banks
-5. Scheduled Small Finance Banks
-6. Scheduled Payments Banks
-
-## 4. Regional Rural Banks (RRBs)
-
-- First established: 2 October 1975.
-- First RRBs: 5.
-- Act: Regional Rural Banks Act, 1976.
-- Recommendation: Narasimham Working Group, 1975.
-- Regulator: RBI.
-- Supervisor: NABARD.
-
-### Ownership pattern
-
-Central Government: 50%
-State Government: 15%
-Sponsor Bank: 35%
-
-Ratio = 50:15:35.
-
-### Objectives
-
-- Provide institutional credit to rural areas.
-- Support small and marginal farmers.
-- Support agricultural labourers.
-- Finance rural artisans and small entrepreneurs.
-- Promote rural development.
-
-### Area of operation
-
-RRBs operate within geographical areas
-notified by the Central Government.
-
-### Consolidation
-
-- Earlier: 43 RRBs.
-- After One State – One RRB consolidation: 28 RRBs.
-- Official DFS figure: 28 as of 30 June 2025.
-
-## 5. RRB Regulation and Supervision
-
-- RBI: Regulator.
-- NABARD: Supervisor.
-
-RRBs are commercial banks, not cooperative banks.
-
-# Differentiated Banks: Payments Banks and Small Finance Banks
+  # Differentiated Banks: Payments Banks and Small Finance Banks
 
 ## 1. Background
 - RBI issued final licensing guidelines for both types on 27 November 2014.
@@ -828,34 +732,6 @@ RRBs are commercial banks, not cooperative banks.
 
 # Cooperative Banks and All India Financial Institutions
 
-## 1. Cooperative Banks
-- Based on cooperation and mutual help.
-- Member-owned institutions.
-- Aim to meet members' financial needs.
-
-### Rural Short-Term Cooperative Credit Structure
-1. PACS – Village level.
-2. DCCB – District level.
-3. State Cooperative Bank – State level.
-
-### PACS
-- Primary Agricultural Credit Society.
-- Operates at village level.
-- Generally not treated as a bank under the Banking Regulation Act, 1949.
-- Not regulated by RBI as a bank.
-
-### Urban Cooperative Banks (UCBs)
-- Also called Primary Cooperative Banks.
-- Serve urban and semi-urban areas.
-- Registered under State or Multi-State Cooperative Societies legislation.
-
-### Regulation
-- Banking Regulation Act became applicable to cooperative banks in 1966.
-- RBI regulates banking functions.
-- State/Central Governments handle administrative aspects.
-- NABARD inspects State Cooperative Banks and DCCBs.
-- Banking Regulation (Amendment) Act, 2020 strengthened RBI's powers.
-
 ## 2. All India Financial Institutions
 
 ### NABARD
@@ -888,34 +764,6 @@ RRBs are commercial banks, not cooperative banks.
 - NaBFID → Infrastructure.
 
 # NPAs, Basel III and Banking Reforms
-
-## 1. Non-Performing Assets (NPAs)
-- NPA is a loan or advance that has ceased to generate income for the bank.
-- For most term loans, interest or principal overdue for more than 90 days makes the account an NPA.
-- Special agricultural rules:
-  - Short-duration crops: two crop seasons overdue.
-  - Long-duration crops: one crop season overdue.
-
-### Special Mention Accounts (SMA)
-- SMA-0: Up to 30 days overdue.
-- SMA-1: More than 30 days and up to 60 days.
-- SMA-2: More than 60 days and up to 90 days.
-- NPA: More than 90 days overdue, under the normal term-loan rule.
-
-### NPA Classification
-1. Sub-standard: NPA for up to 12 months.
-2. Doubtful: Remains sub-standard for more than 12 months.
-3. Loss Asset: Loss identified but not fully written off.
-
-### Gross NPA and Net NPA
-- Gross NPA: Total NPAs before prescribed adjustments.
-- Net NPA: NPAs after provisions and other prescribed deductions.
-- Net NPA is generally lower than Gross NPA.
-
-### Provisioning
-- Banks set aside funds to cover possible loan losses.
-- Provisioning depends on asset classification, security and other RBI rules.
-- Higher risk generally requires higher provisioning.
 
 ## 2. Basel III
 - International banking standards developed by the Basel Committee on Banking Supervision.
@@ -957,29 +805,9 @@ RRBs are commercial banks, not cooperative banks.
 - Narasimham Committee II: 1998.
 - Focus: banking reforms, competition, capital adequacy and reduction of NPAs.
 
-### SARFAESI Act, 2002
-- Full form: Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act.
-- Enables eligible secured creditors to enforce security interests without first obtaining a civil court decree.
-- Section 13(2): Generally provides a 60-day demand notice.
-- Associated with secured loans.
-
-### Insolvency and Bankruptcy Code (IBC), 2016
-- Provides a framework for time-bound insolvency resolution.
-- Objectives: maximise asset value, promote entrepreneurship and improve credit availability.
-- IBBI: Insolvency and Bankruptcy Board of India.
-- NCLT: Adjudicating authority for corporate insolvency.
-- CoC: Committee of Creditors.
-
-### Bad Bank
-- NARCL: National Asset Reconstruction Company Limited.
-- IDRCL: India Debt Resolution Company Limited.
-- NARCL acquires eligible stressed assets.
-- IDRCL supports management and resolution.
-
 ### Other Reforms
 - Indradhanush Mission (2015): PSB governance and performance reforms.
 - Recapitalisation: Strengthens bank capital.
-- PCA: RBI's Prompt Corrective Action framework.
 - ARCs: Acquire and resolve stressed financial assets.
 - MUDRA: Supports credit to micro and small businesses.
 - Jan Dhan Yojana: Expands access to banking.
@@ -2182,15 +2010,150 @@ This constitutes failure under the notified framework.
 - **CRR increase:** Reduces banks' lendable funds.
 - **OMO sale:** Absorbs liquidity.
 - **Supply-side remedy:** Increase production and improve distribution.
-- Functions of money
-- [ ] Measures of money supply
-- [ ] RBI functions and organisation
-- [ ] Monetary policy
-- [ ] Quantitative and qualitative credit control
-- [ ] Indian banking structure
-- [ ] Banking development and reforms
-- [ ] Commercial and cooperative banks
-- [ ] NPAs
-- [ ] Financial inclusion
-- [ ] Inflation: types, causes, effects and remedies
+
+
+# Mains Perspectives: Banking and Monetary Policy
+
+## NBFCs and RBI's Scale-Based Regulation
+
+### Role and differences from banks
+
+Non-Banking Financial Companies (NBFCs) provide credit and other financial services, including vehicle finance, microfinance and lending to small businesses. They complement banks, especially where borrowers have limited access to formal credit.
+
+Unlike banks, NBFCs cannot accept demand deposits or issue cheques drawn on themselves, and their depositors do not receive DICGC deposit insurance. Eligible deposit-taking NBFCs may accept public deposits subject to RBI rules.
+
+### Risks and regulation
+
+- **Asset-liability mismatch:** an NBFC may rely on short-term borrowing while financing long-term projects. If lenders stop rolling over funding, the NBFC can face a liquidity crisis even when its assets have long-term value.
+- **Interconnectedness:** banks and markets may fund NBFCs. Stress at a large NBFC can therefore spread to lenders and other financial institutions.
+- **Scale-Based Regulation (SBR):** RBI places NBFCs in Base, Middle, Upper and Top Layers based on size, activity and risk. The Top Layer is intended to remain empty unless the RBI identifies exceptional systemic risk. Layer criteria are activity-specific and can be amended; use the current RBI directions for exact thresholds.
+
+### Way forward
+
+Strengthen liquidity and asset-liability management, improve governance and risk disclosure, monitor group-wide exposures, and maintain effective resolution plans for systemically important entities. Regulation should address systemic risk while preserving NBFCs' role in serving borrowers that banks may not reach easily.
+
+## Regional Rural Banks: Challenges and Reforms
+
+RRBs combine local rural focus with ownership shared by the Central Government, State Government and a sponsor bank. They serve farmers, rural workers, small businesses and other underserved groups.
+
+### Challenges
+
+- A concentrated rural and priority-sector portfolio can expose RRBs to crop risk, local economic shocks and repayment stress.
+- Small-ticket lending and dispersed branches can raise operating costs.
+- Their capacity to invest in technology, cybersecurity and skilled staff may vary.
+- Coordination among governments, sponsor banks, RBI and NABARD can complicate accountability and implementation.
+
+### Reforms and way forward
+
+- Amalgamation can create institutions with greater scale, but consolidation should preserve access in remote areas and local knowledge.
+- Improve recovery through suitable restructuring, financial counselling and better credit appraisal; avoid treating repeated waivers as a substitute for durable farm-risk management.
+- Invest in core banking, interoperable digital payments, assisted banking and cybersecurity, while retaining accessible offline channels.
+- Use recapitalisation and permitted market instruments where appropriate. The combined Central Government and sponsor-bank shareholding must remain at least 51% under the RRB framework.
+- Improve coordination and clarify the respective roles of the sponsor bank, governments, RBI and NABARD.
+
+## Monetary Policy Transmission and the Inflation-Growth Balance
+
+Monetary policy transmission is the process through which a change in the RBI's policy stance affects market rates, bank deposit and lending rates, credit, spending, output and inflation. The effect takes time and can differ across borrowers and sectors.
+
+### Why transmission may be uneven or slow
+
+- Existing fixed-rate loans and deposits reprice only as they mature or reset.
+- Banks' funding costs, liquidity, capital position, competition and asset quality affect how they change lending rates.
+- Informal lenders and borrowers outside the banking system respond less directly to policy-rate changes.
+- Administered rates and government borrowing can affect market pricing and the cost of funds.
+- External shocks, such as food or energy supply disruptions, can move inflation independently of domestic demand.
+
+External benchmark-linked lending rates have strengthened pass-through for some floating-rate loans, but they do not remove every friction. Better competition, sound bank balance sheets, clear rate resets and efficient financial markets can improve transmission.
+
+### Headline and core inflation
+
+- **Headline CPI** includes food and fuel and is the inflation measure used in India's formal inflation-targeting framework. It reflects household costs and can shape expectations, but is volatile when supply shocks occur.
+- **Core inflation** excludes selected volatile items, commonly food and fuel, and can help assess underlying price pressure. It is an analytical measure, not India's formal target.
+- A supply shock may call for supply and fiscal responses alongside monetary policy. Persistent broad-based inflation can still require monetary action because it may affect expectations and wage- and price-setting.
+
+The policy challenge is to anchor inflation expectations while limiting avoidable damage to output and employment. The response depends on the persistence, breadth and source of inflation.
+
+## Public Sector Bank Reforms: Assessment and Debate
+
+Banking reforms since 1991 sought to improve competition, prudential supervision, capital adequacy, transparency and bank efficiency. Measures included lower reliance on financial repression, prudential income-recognition and asset-classification rules, and stronger capital standards.
+
+### Bank consolidation
+
+- **Potential benefits:** larger balance sheets, wider capacity to finance large projects, shared technology and risk systems, and reduced duplication.
+- **Risks and costs:** integration of staff, systems and work cultures; temporary disruption; concentration of the banking market; and possible loss of local service if branch networks are rationalised.
+
+### Public ownership and privatisation debate
+
+- **Arguments for greater private ownership:** stronger commercial accountability, faster decision-making, technology investment and reduced recurring recapitalisation costs for taxpayers.
+- **Arguments for retaining a substantial public-sector role:** financial inclusion, rural presence, priority-sector lending, government payment delivery and counter-cyclical lending during periods of stress.
+
+Reform choices should be assessed bank by bank, with safeguards for competition, depositor protection, financial inclusion and stable credit supply. The P. J. Nayak Committee focused on governance reforms for public-sector banks; it should not be cited as recommending privatisation as its central proposal.
+
+## Demonetisation and Central Bank Digital Currency
+
+### Demonetisation in 2016
+
+On 8 November 2016, the legal-tender status of the then-current ₹500 and ₹1,000 notes was withdrawn. The stated aims included addressing counterfeit currency and illicit activity, and encouraging formal and digital transactions.
+
+- **Potential gains:** a temporary shift toward recorded payments, improved transaction trails and greater use of digital payment channels.
+- **Costs and limitations:** disruption to cash-dependent households and firms, especially informal businesses and daily-wage workers; adjustment costs while replacement currency entered circulation.
+- **Assessment:** the return of most specified notes showed that demonetisation did not eliminate illicit wealth simply by removing cash. It is important to distinguish the stated aims from outcomes and to avoid attributing later changes in tax compliance or digital payments to demonetisation alone.
+
+### Digital Rupee (e₹)
+
+The e₹ is digital central-bank money issued by the RBI and is a liability of the RBI. It is legal tender. UPI is a payment system that transfers money held in bank accounts; e₹ is the money itself in digital form.
+
+- **Wholesale CBDC (e₹-W):** for institutional and financial-market use cases.
+- **Retail CBDC (e₹-R):** for public payments, including person-to-person and person-to-merchant transactions.
+- **Potential benefits:** settlement in central-bank money, new payment use cases and programmability for specified applications.
+- **Risks to manage:** privacy and cybersecurity, operational resilience, and the possibility that large shifts from bank deposits to CBDC could affect banks' funding. Design choices and holding limits can help manage these risks.
+
+## Financial Stability and the FSDC
+
+The Financial Stability and Development Council (FSDC) is a non-statutory coordination forum established in 2010 and chaired by the Union Finance Minister. It brings together financial-sector regulators and relevant government departments.
+
+Its work includes coordination across regulators, financial stability and macro-prudential issues, financial inclusion and financial literacy. The RBI Governor is a participant in the council's work but is not its chairperson. Coordination matters because risks can cross the boundaries between banking, insurance, securities and pensions.
+
+## Financial Inclusion and Cooperative Banks: Challenges and Reforms
+
+### Persistent inclusion gaps
+
+- **Access versus use:** owning an account does not ensure regular use, affordable credit, insurance or pension coverage.
+- **Digital exclusion:** connectivity gaps, limited digital confidence and cyber-fraud risks can exclude rural users, women, older people and people with disabilities.
+- **Last-mile viability:** business correspondents may face low transaction volumes, connectivity problems and weak remuneration in remote locations.
+
+### Cooperative-bank challenges
+
+Cooperative banks can use local knowledge and member relationships, but some face governance weaknesses, political interference, limited capital-raising options, skill gaps and technology or cybersecurity costs. Conditions vary across institutions, so supervision and support should reflect each bank's risk and capacity.
+
+### Way forward
+
+- Strengthen board accountability, audit, risk management and fit-and-proper governance.
+- Improve technology, cybersecurity, staff skills and shared services.
+- Continue computerisation and service expansion through Primary Agricultural Credit Societies (PACS), with clear separation between cooperative administration and banking regulation.
+- Use the National Urban Co-operative Finance and Development Corporation (NUCFDC) as a shared-support institution for urban cooperative banks, including technology and capacity support.
+- Expand financial literacy, assisted digital services and reliable business-correspondent models so account access leads to safe, regular use.
+
+## Sources for the Mains Additions
+
+- [RBI Scale-Based Regulation directions for NBFCs](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12965) and [2026 amendment](https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13539&Mode=0)
+- [Department of Financial Services: RRB performance review](https://financialservices.gov.in/sites/default/files/2026-01/Review-Performance-of-RRBs-during-FY-2023-24.pdf)
+- [RBI on monetary policy transmission](https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22929)
+- [RBI Digital Rupee FAQs](https://www.rbi.org.in/Scripts/FAQView.aspx?Id=169)
+- [RBI on the FSDC and financial stability](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23794)
+- [RBI on NUCFDC and urban cooperative banks](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23686)
+
+## Study Checklist
+
+- [x] Functions of money
+- [x] Measures of money supply
+- [x] RBI functions and organisation
+- [x] Monetary policy
+- [x] Quantitative and qualitative credit control
+- [x] Indian banking structure
+- [x] Banking development and reforms
+- [x] Commercial and cooperative banks
+- [x] NPAs
+- [x] Financial inclusion
+- [x] Inflation: types, causes, effects and remedies
 - [ ] Prepare notes and practise MCQs
