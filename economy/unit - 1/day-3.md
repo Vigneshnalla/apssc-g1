@@ -1759,4 +1759,3 @@ NUCFDC is a shared-support institution intended to strengthen urban cooperative 
 
 **My assessment:** This is now a consolidated foundation for the Money, RBI, Banking and Inflation portion of APPSC Group 2 Economy. Use the tables and exam traps for Prelims, and the issue–reform–way-forward sections for Mains.
 
-One important final step remains: practise statement-based MCQs and revise the facts that are easy to confuse, especially RBI instruments, NPA recovery laws, CPI/WPI and banking institutions.
