@@ -16,11 +16,23 @@
 - [Final quick revision](#12-final-quick-revision-must-remember)
 ## 1. Introduction and Chronology
 
-- The Vedic Age derives its name from the four Vedas.
-- The Vedas are among the oldest surviving literary sources of ancient Indian history.
-- Vedic literature was composed in Vedic Sanskrit and transmitted orally for generations.
-- The Vedic people are commonly referred to as Indo-Aryans.
-- Their settlements initially developed in north-western India and gradually expanded towards the Gangetic plains.
+- The Vedic Age developed after the decline of the Indus Valley Civilization.
+- It is called the **Vedic Age** because the Vedas and other Vedic literature were composed and compiled during this period.
+- People associated with Vedic culture are commonly called **Indo-Aryans**.
+- They spoke **Vedic Sanskrit**, an early Indo-Aryan language belonging to the Indo-European language family.
+
+### Geographical Expansion
+
+- **Early Vedic Period** → North-western India (Sapta-Sindhu region).
+- **Later Vedic Period** → Gangetic plains (eastward expansion).
+
+### Theories About the Original Homeland of the Aryans
+
+- **Max Müller** → Central Asian Theory.
+- **Bal Gangadhar Tilak** → Arctic Region Theory (*The Arctic Home in the Vedas*).
+
+**Note:** These are historical theories about the Aryans' original homeland, not conclusively established facts.
+
 
 ### Division of Vedic Age
 
@@ -30,6 +42,11 @@
 | Later Vedic             | 1000–600 BCE         | Later Vedas, Brahmanas and Upanishads |
 
 *Note: These dates are approximate scholarly conventions.*
+
+### Geographical Expansion
+
+- **Early Vedic Period** → North-western India (Sapta-Sindhu region).
+- **Later Vedic Period** → Gangetic plains (eastward expansion).
 
 ## 2. Vedic Literature
 
