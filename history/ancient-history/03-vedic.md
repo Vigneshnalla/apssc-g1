@@ -14,6 +14,8 @@
 - [Epics and Puranas](#10-important-epics-and-puranas)
 - [APPSC fact checks and traps](#11-important-appsc-fact-checks-and-traps)
 - [Final quick revision](#12-final-quick-revision-must-remember)
+- [Detailed comparison](#13-detailed-comparison-early-vedic-and-later-vedic-periods)
+- [Additional exam reference tables](#14-additional-exam-reference-tables)
 
 ## 1. Introduction and Chronology
 
@@ -25,8 +27,8 @@
 
 ### Theories About the Original Homeland of the Aryans
 
-- **Max Müller** → Central Asian Theory  - first eurpoean to desingate aryas as a race.
-- **Bal Gangadhar Tilak** → Arctic Region Theory (*The Arctic Home in the Vedas*).
+- **Max Mueller** ? Central Asian Theory. Max Mueller was an early European scholar of Vedic literature.
+- **Bal Gangadhar Tilak** ? Arctic Region Theory (*The Arctic Home in the Vedas*).
 
 **Note:** These are historical theories about the Aryans' original homeland, not conclusively established facts.
 
@@ -35,8 +37,8 @@
 
 | Period                  | Approximate timeline | Main source                           | Geographical expansion |
 | ----------------------- | -------------------- | ------------------------------------- | ----------------------- |
-| Early Vedic (Rig Vedic) | 1500–1000 BCE        | Rigveda                               | North-western India (Sapta-Sindhu region) |
-| Later Vedic             | 1000–600 BCE         | Later Vedas, Brahmanas and Upanishads | Gangetic plains (eastward expansion) |
+| Early Vedic (Rig Vedic) | 1500-1000 BCE | Rigveda | North-western India (Sapta-Sindhu region) |
+| Later Vedic | 1000-600 BCE | Later Vedas, Brahmanas and Upanishads | Gangetic plains (eastward expansion) |
 
 *Note: These dates are approximate scholarly conventions.*
 
@@ -53,25 +55,25 @@ Vedic literature is broadly divided into four categories.
 
 ### 2.1 Four Vedas
 
-#### 1. Rigveda – Veda of Hymns
+#### 1. Rigveda ? Veda of Hymns
 
- - Oldest of the four Vedas; surviving recension is **Shakala Shakha** [ school].
- - Opens with the famous hymn dedicated to fire: **"Agnimile Purohitam"** (RV 1.1.1 — *"I praise Agni, the household priest"*).
- - word gotra appeared first time ehre
- - Contains **10 Mandalas** (books), **1,028 Suktas** (hymns), and **10,552 Mantras**.
- - **Mandalas 2–7** are the oldest *Family Books* (composed by specific Rishi families).
- - **Mandala 1 and 10** are the latest additions.
- - **Mandala 3** (composed by Vishvamitra) contains the **Gayatri Mantra** (RV 3.62.10), dedicated to solar deity Savitri.
- - **Mandala 7** (composed by Vashistha) describes the **Battle of Ten Kings (Dasarajna)** on river **Parushni (Ravi)** — fought between **King Sudas** (of the Bharata clan) and a **confederacy of 10 tribes** (5 Aryan and 5 non-Aryan tribes, guided by Vishvamitra), resulting in Sudas's victory.
- - **Mandala 9** is devoted entirely to **Soma** (114 hymns).
- - **Mandala 10** contains major hymns: **Purusha Sukta (10.90)** (first mention of the 4 Varnas - four found varna system), **Nadistuti Sukta (10.75)** (in praise of ~21 rivers), and **Nasadiya Sukta (10.129)** (hymn of creation).
- - **Key Rivers:** Sindhu (most mentioned), Saraswati (most sacred), Ganga (mentioned once), and Yamuna (three times).
- - **Main Deities:** Indra (250 hymns), Agni (200 hymns), Varuna, and Soma.
- - **Associated Texts:** *Aitareya* and *Kaushitaki* (Brahmanas, Aranyakas, Upanishads);
- - **Associated Priest:** Hotri (recites hymns).
- - **Upaveda** is **Ayurveda**.
+- Oldest of the four Vedas; surviving recension is **Shakala Shakha** (recension or branch).
+- Opens with the famous hymn dedicated to fire: **"Agnimile Purohitam"** (RV 1.1.1 — *"I praise Agni, the household priest"*).
+- The term **gotra** first appears in the Rigveda.
+- Contains **10 Mandalas** (books), **1,028 Suktas** (hymns), and **10,552 Mantras**.
+- **Mandalas 2–7** are the oldest *Family Books* (composed by specific Rishi families).
+- **Mandala 1 and 10** are the latest additions.
+- **Mandala 3** (composed by Vishvamitra) contains the **Gayatri Mantra** (RV 3.62.10), dedicated to solar deity Savitri.
+- **Mandala 7** (composed by Vashistha) describes the **Battle of Ten Kings (Dasarajna)** on river **Parushni (Ravi)** — fought between **King Sudas** (of the Bharata clan) and a **confederacy of 10 tribes** (5 Aryan and 5 non-Aryan tribes, guided by Vishvamitra), resulting in Sudas's victory.
+- **Mandala 9** is devoted entirely to **Soma** (114 hymns).
+- **Mandala 10** contains major hymns: **Purusha Sukta (10.90)** (first mention of the 4 Varnas - four found varna system), **Nadistuti Sukta (10.75)** (in praise of ~21 rivers), and **Nasadiya Sukta (10.129)** (hymn of creation).
+- **Key Rivers:** Sindhu (most mentioned), Saraswati (most sacred), Ganga (mentioned once), and Yamuna (three times).
+- **Main Deities:** Indra (250 hymns), Agni (200 hymns), Varuna, and Soma.
+- **Associated Texts:** *Aitareya* and *Kaushitaki* (Brahmanas, Aranyakas, Upanishads);
+- **Associated Priest:** Hotri (recites hymns).
+- **Upaveda** is **Ayurveda**.
 
-#### 2. Samaveda – Veda of Music
+#### 2. Samaveda ? Veda of Music
 
 - Known as the **Veda of melodies and chants** (*Saman* = melody); (earliest mention of the 7 musical notes / *Saptaswara*).
 - Contains **1,549 verses** (or 1,875 including repetitions); almost all are borrowed from the **Rigveda** (especially Mandalas 8 and 9), with only **75 original verses**.
@@ -82,10 +84,9 @@ Vedic literature is broadly divided into four categories.
 - **Upaveda** is **Gandharvaveda** (music and dance).
 
 
-#### 3. Yajurveda – Veda of Sacrificial Formulas
+#### 3. Yajurveda ? Veda of Sacrificial Formulas
 
-- Known as the **Veda of sacrificial prayers and prose formulas** (
-   public sacrifices (**Yajnas**) such as **Rajasuya, Vajapeya,** and **Ashvamedha**.
+- Known as the **Veda of sacrificial prayers and prose formulas**. It gives directions for sacrifices (**Yajnas**) such as **Rajasuya, Vajapeya,** and **Ashvamedha**.
 - **Two Main Branches:**
 
 | Branch | Other Name | Main Feature | Key Recensions (Shakhas) |
@@ -102,13 +103,13 @@ Vedic literature is broadly divided into four categories.
 
 
 
-#### 4. Atharvaveda – Veda of Charms and Spells
+#### 4. Atharvaveda ? Veda of Charms and Spells
 
-- Traditionally considered the fourth Veda.added last and therefore **excluded from the *Veda Trayi*** (trio of Rig, Sama, and Yajur Vedas).
+- Traditionally considered the fourth Veda. It was added last and is therefore **excluded from the *Veda Trayi*** (the trio of Rig, Sama, and Yajur Vedas).
 - Deals with everyday life, health, healing, protection and domestic rituals.
 - Composed by two main Rishi traditions: **Atharvan** (auspicious/healing charms) and **Angirasa** (protective/defensive spells).
-**Surviving Recensions (Shakhas):** **Shaunaka** (most widely studied) and **Paippalada**.
- Contains **20 Kandas** (books), **730 Suktas** (hymns), and around **6,000 Mantras** (in both verse and prose).
+- **Surviving recensions (Shakhas):** **Shaunaka** (most widely studied) and **Paippalada**.
+- Contains **20 Kandas** (books), **730 Suktas** (hymns), and around **6,000 Mantras** (in both verse and prose).
 
 - Has **no Aranyakas** attached to it.
 - **Associated Priest:** **Brahman** (chief supervisor who oversees the entire sacrifice and corrects errors).
@@ -193,7 +194,7 @@ Important facts:
 - Political organisation was mainly tribal.
 - The highest political unit was **Jana (tribe)**.
 - The king was called **Rajan**.
-- Rajan was primarily a tribal chief, not an absolute monarch.[was an elected or clan-approved protector of his tribe (Jana)]
+- Rajan was primarily a tribal chief, not an absolute monarch. He protected the tribe (Jana), and his position may have depended on approval by the clan or assembly.
 - His authority was limited by tribal institutions and assemblies.
 - Kingship was not completely hereditary in the developed later sense.
 - The king protected the tribe and cattle and led the people during wars.
@@ -227,7 +228,7 @@ Important facts:
 | Sabha    | Council of elders or selected members    |
 | Samiti   | General tribal assembly                  |
 | Vidatha  | Social, religious and military functions |
-| Gana     | Group or tribal association    kinsmen           |
+| Gana     | Group or tribal association                   |
 
 Important points:
 
@@ -435,16 +436,13 @@ Popular forms of entertainment included:
 | Purohita    | Chief priest and royal adviser        |
 | Senani      | Military commander                    |
 
-Term	Literal Meaning	Historical Context
-Rajan
-	Chief / Ruler	Standard title for the elected tribal leader.
-Janasya Gopa
-	Protector of the tribe (Jana)	Emphasizes rule over people, not fixed land.
-Gopati
-	Lord of cattle	Reflects cattle as the primary wealth of the tribe.
+| Term | Literal meaning | Historical context |
+| --- | --- | --- |
+| Rajan | Chief or ruler | Standard title for the tribal leader. |
+| Janasya Gopa | Protector of the tribe (Jana) | Emphasizes rule over people rather than fixed land. |
+| Gopati | Lord of cattle | Reflects the importance of cattle as tribal wealth. |
 
-add this as as under rajan
-### Ratnins – Important royal officials
+#### Ratnins: Important Royal Officials
 
 - Purohita – Chief priest.
 - Senani – Military commander.
@@ -825,7 +823,9 @@ These are additional literary facts relevant to ancient Indian history.
 49. Indra – Most frequently praised Rigvedic deity.
 50. Prajapati – Important Later Vedic deity.
 
-## Detailed Comparison: Early Vedic and Later Vedic Periods
+## 13. Detailed Comparison: Early Vedic and Later Vedic Periods
+
+
 
 | Feature | Early Vedic Period (Rig Vedic) | Later Vedic Period |
 |---|---|---|
@@ -856,7 +856,9 @@ These are additional literary facts relevant to ancient Indian history.
 
 
 
-### he 6 Vedangas – Quick Exam Table (APPSC Group 2)
+## 14. Additional Exam Reference Tables
+
+### 14.1 The Six Vedangas: Quick Exam Table (APPSC Group 2)
 
 | Vedanga | Meaning / Subject | Personified "Limb" of Veda Purusha | Key Text / Author |
 |---|---|---|---|
@@ -867,7 +869,7 @@ These are additional literary facts relevant to ancient Indian history.
 | 5. Chhandas | Metrics (poetic meter & rhythm) | Feet | Pingala's Chhandashastra |
 | 6. Jyotisha | Astronomy & Astrology (auspicious timings for rituals) | Eyes | Lagadha's Vedanga Jyotisha |
 
-### . All 6 Orthodox Schools (Shad-Darshanas) & Founders (APPSC Match Table)
+### 14.2 Six Orthodox Schools (Shad-Darshanas) and Their Founders
 
 | School (Darshana) | Founder | Core Focus / Doctrine | Key Text |
 |---|---|---|---|
@@ -880,15 +882,15 @@ These are additional literary facts relevant to ancient Indian history.
 
 
 
-. Inter-Varna Marriages (Anuloma vs. Pratiloma)
+### 14.3 Inter-Varna Marriages: Anuloma and Pratiloma
+
+| Type | Literal meaning | Rule | Social status in Dharmashastra texts |
+| --- | --- | --- | --- |
+| Anuloma | With the natural order | Higher-Varna man and lower-Varna woman | Permitted or tolerated (hypergamy) |
+| Pratiloma | Against the natural order | Lower-Varna man and higher-Varna woman | Condemned; texts assigned children a lower status |
 
 
-Type	Literal Meaning	Rule	Social / Dharmashastra Status
-Anuloma
-	"With the hair / Natural order"	Higher-Varna man + Lower-Varna woman	Permitted / Tolerated in Dharmashastras (hypergamy).
-Pratiloma
-	"Against the hair / Reverse order"	Lower-Varna man + Higher-Varna woman	Strictly condemned by Brahmanical texts; children were assigned lower status (e.g., Chandala from Shudra father + Brahmana mother).
-
+### 14.4 The Six Vedangas: Quick Recap
 
 The six Vedangas are:
 
@@ -900,10 +902,13 @@ The six Vedangas are:
 | Nirukta   | Etymology and explanation of words |
 | Chhandas  | Vedic metres                       |
 | Jyotisha  | Astronomy and auspicious timings   |
-The five great sacrifices (Pancha Mahayajnas):
-Yajna	Purpose
-Brahma Yajna	Study of Vedas and honouring sages
-Pitru Yajna	Offerings to ancestors
-Deva Yajna	Offerings to deities
-Bhuta Yajna	Offerings and care for living beings
-Manushya Yajna	Hospitality and service to human beings
+
+### 14.5 Five Great Sacrifices (Pancha Mahayajnas)
+
+| Yajna | Purpose |
+| --- | --- |
+| Brahma Yajna | Study of the Vedas and honouring sages |
+| Pitru Yajna | Offerings to ancestors |
+| Deva Yajna | Offerings to deities |
+| Bhuta Yajna | Offerings and care for living beings |
+| Manushya Yajna | Hospitality and service to human beings |
