@@ -563,3 +563,591 @@ These are worth checking before memorising the answer key:
 7. **Q59 – Pavarana:** It is the formal invitation by monks to fellow monks to point out any faults they may have observed during the rainy-season retreat. It is not simply a confession of sins.
 
 **Note:** Your transcript contains 60 questions. I have retained their original sequence and marked questions where the transcript did not clearly provide all the options.
+# **Buddhism and Jainism – Top 40 MCQs**
+
+**Questions, options and answers in the same order as the video**
+
+I have corrected obvious speech-to-text errors and standardised the English wording. Where the transcript gives a questionable answer or explanation, I have added a note.
+
+### **1. Consider the following statements regarding the life and teachings of Vardhamana Mahavira:**
+
+1. Vardhamana Mahavira was born at Kundagrama near Vaishali in Bihar.
+2. He attained Kaivalya (Supreme Knowledge) under a Sal tree on the bank of the Rijupalika River.
+3. Mahavira added Brahmacharya as the fifth vow to the four vows preached by Parshvanatha.
+
+Which of the above statements are correct?
+
+A) Only 1\
+B) Only 2 and 3\
+C) Only 1 and 2\
+D) All 1, 2 and 3
+
+**Answer: D) All 1, 2 and 3**
+
+### **2. Which Buddhist Council was held at Pataliputra during the reign of Ashoka, where the Abhidhamma Pitaka was traditionally associated with its compilation?**
+
+A) First Buddhist Council\
+B) Second Buddhist Council\
+C) Third Buddhist Council\
+D) Fourth Buddhist Council
+
+**Answer: C) Third Buddhist Council**
+
+**Important facts:**
+
+- Held at Pataliputra.
+- Patron: Ashoka.
+- President: Moggaliputta Tissa.
+- Traditionally dated to around 250 BCE.
+- The *Kathavatthu* is associated with Moggaliputta Tissa and this council.
+- The claim that the entire Abhidhamma Pitaka was first compiled at this council is an oversimplification.
+
+### **3. Consider the following statements regarding Syadvada and Anekantavada:**
+
+1. Anekantavada is a central philosophical principle of Jainism. It states that reality is complex and has many aspects.
+2. Syadvada logically develops from Anekantavada and explains conditional or qualified statements through seven modes of predication.
+
+Which of the above statements are correct?
+
+A) Only 1\
+B) Only 2\
+C) Both 1 and 2\
+D) Neither 1 nor 2
+
+**Answer: C) Both 1 and 2**
+
+**Important fact:** Syadvada is also associated with the doctrine of *Saptabhangi Naya* (seven-fold predication).
+
+### **4. Who was the famous Buddhist scholar who composed the Sanskrit Mahakavya *Buddhacharita*, a biography of Gautama Buddha?**
+
+A) Nagarjuna\
+B) Vasumitra\
+C) Ashvaghosha\
+D) Buddhaghosa
+
+**Answer: C) Ashvaghosha**
+
+**Important fact:** Ashvaghosha was associated with the Kushana period and is traditionally linked with Kanishka's court. He also wrote *Saundarananda*.
+
+### **5. Match the Buddhist symbols with the events in Buddha's life.**
+
+| List I – Symbol   | List II – Event       |
+| ----------------- | --------------------- |
+| 1. Lotus and Bull | A. First Sermon       |
+| 2. Horse          | B. Enlightenment      |
+| 3. Bodhi Tree     | C. Great Renunciation |
+| 4. Dharmachakra   | D. Birth              |
+
+Choose the correct code:
+
+A) 1-D, 2-C, 3-B, 4-A\
+B) 1-C, 2-D, 3-A, 4-B\
+C) 1-A, 2-B, 3-C, 4-D\
+D) 1-B, 2-A, 3-D, 4-C
+
+**Answer: A) 1-D, 2-C, 3-B, 4-A**
+
+### **6. Consider the following statements regarding the First Jain Council:**
+
+1. The First Jain Council was held at Pataliputra under the leadership of Sthulabhadra.
+2. Jainism was officially divided into Shvetambara and Digambara sects during this council.
+
+Which of the above statements are correct?
+
+A) Only 1\
+B) Only 2\
+C) Both 1 and 2\
+D) Neither 1 nor 2
+
+**Answer: A) Only 1**
+
+**Important correction:** The traditional account associates the Pataliputra council with Sthulabhadra and the compilation of Jain teachings. The division into Shvetambara and Digambara is traditionally connected with the famine and migration associated with Bhadrabahu and Sthulabhadra, but it should not be stated as an officially completed split at this council.
+
+### **7. Which of the Four Noble Truths of Buddhism refers to the Eightfold Path as the way to end suffering?**
+
+A) Dukkha\
+B) Dukkha Samudaya\
+C) Dukkha Nirodha\
+D) Dukkha Nirodhagamini Patipada
+
+**Answer: D) Dukkha Nirodhagamini Patipada**
+
+**Four Noble Truths:**
+
+1. Dukkha – Life involves suffering.
+2. Dukkha Samudaya – Craving is the cause of suffering.
+3. Dukkha Nirodha – Suffering can cease.
+4. Dukkha Nirodhagamini Patipada – The path leading to the cessation of suffering.
+
+### **8. The Second Buddhist Council was held at Vaishali in 383 BCE. The king who patronised this council belonged to which dynasty?**
+
+A) Haryanka dynasty\
+B) Shishunaga dynasty\
+C) Nanda dynasty\
+D) Maurya dynasty
+
+**Answer: B) Shishunaga dynasty**
+
+**Important facts:**
+
+- King: Kalasoka (also called Kakavarna).
+- Dynasty: Shishunaga.
+- Place: Vaishali.
+- President: Sabbakami.
+- Main issue: Disputes over monastic discipline.
+- Traditional account associates this council with the division between Sthaviravada and Mahasanghika.
+
+### **9. Consider the following statements regarding Sallekhana or Santhara in Jainism:**
+
+1. Sallekhana is a religious practice involving voluntary fasting unto death, traditionally undertaken by Jain ascetics and certain lay followers.
+2. Chandragupta Maurya is traditionally believed to have practised Sallekhana at Shravanabelagola under the guidance of Bhadrabahu.
+
+Which of the above statements are correct?
+
+A) Only 1\
+B) Only 2\
+C) Both 1 and 2\
+D) Neither 1 nor 2
+
+**Answer: C) Both 1 and 2**
+
+**Important fact:** The association of Chandragupta Maurya, Bhadrabahu and Shravanabelagola comes from traditional Jain accounts.
+
+### **10. Which school of Mahayana Buddhism was founded by Nagarjuna and is associated with the doctrine of Shunyavada?**
+
+A) Yogachara\
+B) Vaibhashika\
+C) Madhyamika\
+D) Sautrantika
+
+**Answer: C) Madhyamika**
+
+**Important facts:**
+
+- Founder: Nagarjuna.
+- Doctrine: Shunyavada (Doctrine of Emptiness).
+- Important text: *Mulamadhyamakakarika*.
+- Nagarjuna is associated with the Madhyamika school.
+
+### **11. Match the Jain Tirthankaras with their symbols.**
+
+| List I – Tirthankara | List II – Symbol |
+| -------------------- | ---------------- |
+| 1. Rishabhanatha     | A. Bull          |
+| 2. Parshvanatha      | B. Snake         |
+| 3. Neminatha         | C. Conch         |
+| 4. Mahavira          | D. Lion          |
+
+Choose the correct code:
+
+A) 1-A, 2-B, 3-C, 4-D\
+B) 1-B, 2-C, 3-D, 4-A\
+C) 1-C, 2-D, 3-A, 4-B\
+D) 1-D, 2-A, 3-B, 4-C
+
+**Answer: A) 1-A, 2-B, 3-C, 4-D**
+
+### **12. Consider the following statements regarding Buddhist literature:**
+
+1. Sutta Pitaka contains the main teachings and discourses of Buddha.
+2. Vinaya Pitaka explains the rules and discipline of Buddhist monks and nuns.
+3. Milindapanha records the dialogue between the Indo-Greek king Menander and Buddhist monk Nagasena.
+
+Which of the above statements are correct?
+
+A) Only 1 and 2\
+B) Only 2 and 3\
+C) Only 1 and 3\
+D) All 1, 2 and 3
+
+**Answer: D) All 1, 2 and 3**
+
+**Important facts:**
+
+- Sutta Pitaka – Discourses and teachings.
+- Vinaya Pitaka – Monastic rules.
+- Abhidhamma Pitaka – Philosophical and analytical teachings.
+- Milindapanha – Dialogue between Menander and Nagasena.
+
+### **13. Which Jain text, traditionally attributed to Bhadrabahu, describes the lives of Jain Tirthankaras, including Mahavira and Parshvanatha?**
+
+A) Acharanga Sutra\
+B) Kalpasutra\
+C) Parishishtaparvan\
+D) Tattvartha Sutra
+
+**Answer: B) Kalpasutra**
+
+**Important facts:**
+
+- Kalpasutra – Traditionally attributed to Bhadrabahu.
+- Parishishtaparvan – Written by Hemachandra.
+- Acharanga Sutra – Deals with the conduct of Jain monks.
+
+### **14. Consider the following statements regarding the core principles of Jainism:**
+
+1. Jainism rejects the authority of the Vedas and Vedic sacrifices.
+2. Jainism believes that living beings possess Jiva (soul), and its teachings also recognise life in different forms of existence.
+3. Jainism accepts God as the supreme creator and controller of the universe.
+
+Which of the above statements are correct?
+
+A) Only 1 and 2\
+B) Only 2 and 3\
+C) Only 1 and 3\
+D) All 1, 2 and 3
+
+**Answer: A) Only 1 and 2**
+
+**Important fact:** Jainism does not accept a supreme creator God. It recognises the existence of liberated souls and Tirthankaras.
+
+### **15. What does the Buddhist doctrine of Pratityasamutpada (Dependent Origination) explain?**
+
+A) Everything exists permanently\
+B) Every event arises due to causes and conditions\
+C) The soul is eternal\
+D) The world was created by God
+
+**Answer: B) Every event arises due to causes and conditions**
+
+**Important fact:** Pratityasamutpada means dependent origination. It explains that things arise depending on causes and conditions.
+
+### **16. Which Buddhist school was traditionally called the Hinayana (Lesser Vehicle), followed the earlier teachings and used Pali extensively?**
+
+A) Mahayana\
+B) Vajrayana\
+C) Theravada\
+D) Madhyamika
+
+**Answer: C) Theravada**
+
+**Important correction:** Hinayana is an older sectarian term and is generally avoided in modern academic writing. Theravada is a distinct Buddhist tradition; the two terms should not be treated as perfectly interchangeable.
+
+### **17. Consider the following statements regarding the Three Jewels (Triratna) of Jainism:**
+
+1. The Three Jewels are Samyak Darshana (Right Faith), Samyak Jnana (Right Knowledge) and Samyak Charitra (Right Conduct).
+2. Practising these Three Jewels is essential for attaining liberation (Moksha).
+
+Which of the above statements are correct?
+
+A) Only 1\
+B) Only 2\
+C) Both 1 and 2\
+D) Neither 1 nor 2
+
+**Answer: C) Both 1 and 2**
+
+### **18. Where did Gautama Buddha deliver his first sermon, known as Dharmachakra Pravartana, to his five former companions?**
+
+A) Bodh Gaya\
+B) Kushinagar\
+C) Shravasti\
+D) Sarnath
+
+**Answer: D) Sarnath**
+
+**Important Buddhist places:**
+
+| Event           | Place      |
+| --------------- | ---------- |
+| Birth           | Lumbini    |
+| Enlightenment   | Bodh Gaya  |
+| First Sermon    | Sarnath    |
+| Mahaparinirvana | Kushinagar |
+
+### **19. Consider the following statements regarding royal patronage received by Buddhism and Jainism:**
+
+1. Bimbisara and Ajatashatru of the Haryanka dynasty were contemporaries of Buddha and Mahavira.
+2. Kharavela, the ruler of Kalinga, was an important patron of Jainism.
+
+Which of the above statements are correct?
+
+A) Only 1\
+B) Only 2\
+C) Both 1 and 2\
+D) Neither 1 nor 2
+
+**Answer: C) Both 1 and 2**
+
+**Important facts:**
+
+- Bimbisara and Ajatashatru – Haryanka dynasty.
+- Kharavela – Mahameghavahana/Chedi dynasty of Kalinga; an important Jain patron.
+- Hathigumpha inscription – Associated with Kharavela.
+
+### **20. Rajagriha (Girivraja), where the First Buddhist Council was held, was the capital of which Mahajanapada?**
+
+A) Kosala\
+B) Magadha\
+C) Vatsa\
+D) Avanti
+
+**Answer: B) Magadha**
+
+**Important fact:** Rajagriha was the early capital of Magadha. Pataliputra later became its capital.
+
+### **21. Which Buddhist philosophical doctrine explains that all conditioned things are impermanent (Anicca), subject to suffering (Dukkha), and without a permanent self (Anatta)?**
+
+A) Tilakkhana\
+B) Triratna\
+C) Pratityasamutpada\
+D) Madhyamika
+
+**Answer: A) Tilakkhana**
+
+**Important fact:** Tilakkhana means the Three Marks of Existence:
+
+1. Anicca – Impermanence.
+2. Dukkha – Suffering or unsatisfactoriness.
+3. Anatta – No permanent self.
+
+### **22. According to Jain cosmology, time is divided into two major cycles: Utsarpini and Avasarpini. What does Avasarpini represent?**
+
+A) A period of gradual improvement\
+B) A period of gradual decline in happiness, lifespan and spiritual conditions\
+C) A period without birth and death\
+D) A period of complete liberation
+
+**Answer: B) A period of gradual decline in happiness, lifespan and spiritual conditions**
+
+**Important fact:**
+
+- Avasarpini – Descending cycle.
+- Utsarpini – Ascending cycle.
+
+### **23. Which religious or philosophical movement was founded by Makkhali Gosala and believed strongly in Niyati (destiny or determinism)?**
+
+A) Buddhism\
+B) Ajivika\
+C) Jainism\
+D) Charvaka
+
+**Answer: B) Ajivika**
+
+**Important fact:** Makkhali Gosala was the founder or principal teacher associated with the Ajivika movement.
+
+### **24. Which is the earliest Jain Anga text that explains the rules of Jain monks and the severe austerities practised by Mahavira?**
+
+A) Kalpasutra\
+B) Bhagavati Sutra\
+C) Acharanga Sutra\
+D) Uttaradhyayana Sutra
+
+**Answer: C) Acharanga Sutra**
+
+**Important fact:** Acharanga Sutra is traditionally regarded as the first of the twelve Angas of the Shvetambara Jain canon.
+
+### **25. Which school of Mahayana Buddhism was developed by Asanga and Vasubandhu and is also known as Vijnanavada?**
+
+A) Madhyamika\
+B) Vaibhashika\
+C) Sautrantika\
+D) Yogachara
+
+**Answer: D) Yogachara**
+
+**Important fact:**
+
+- Yogachara – Associated with Asanga and Vasubandhu.
+- Also called Vijnanavada or Consciousness-only school.
+
+### **26. The Buddhist historical texts *Mahavamsa* and *Dipavamsa*, which provide information about Ashoka and the spread of Buddhism, belong to which island country?**
+
+A) Sri Lanka\
+B) Java\
+C) Sumatra\
+D) Myanmar
+
+**Answer: A) Sri Lanka**
+
+**Important fact:** Both are important Pali historical chronicles of Sri Lanka.
+
+### **27. According to Jain philosophy, what is the technical term for the inflow of karmic matter into the soul (Jiva)?**
+
+A) Bandha\
+B) Samvara\
+C) Asrava\
+D) Nirjara
+
+**Answer: C) Asrava**
+
+**Important Jain terms:**
+
+| Term    | Meaning                       |
+| ------- | ----------------------------- |
+| Asrava  | Inflow of karmic matter       |
+| Bandha  | Bondage of the soul by karma  |
+| Samvara | Stoppage of new karmic inflow |
+| Nirjara | Removal of accumulated karma  |
+| Moksha  | Liberation                    |
+
+### **28. Who was the famous Buddhist logician who wrote the important work *Pramanasamuccaya* and helped establish Buddhist logic?**
+
+A) Nagarjuna\
+B) Dignaga\
+C) Ashvaghosha\
+D) Buddhaghosa
+
+**Answer: B) Dignaga**
+
+### **29. In early Jain history, what does the term 'Fourteen Purvas' refer to?**
+
+A) Fourteen Jain temples\
+B) Fourteen types of vows\
+C) Fourteen stages of liberation\
+D) Ancient collections of Jain teachings preserved orally
+
+**Answer: D) Ancient collections of Jain teachings preserved orally**
+
+**Important fact:** The Purvas were ancient bodies of Jain teachings. They were traditionally regarded as lost.
+
+### **30. What does Pavarana refer to in Buddhist monastic discipline?**
+
+A) A ceremony at the end of the rainy-season retreat\
+B) The initiation of a new monk\
+C) Buddha's first sermon\
+D) The admission of women into the Sangha
+
+**Answer: A) A ceremony at the end of the rainy-season retreat**
+
+**Important clarification:** During Pavarana, monks formally invite one another to point out any faults observed in their conduct during the rains retreat.
+
+### **31. According to Jain philosophy, what is the technical term for the actual bondage of the soul by karmic matter?**
+
+A) Asrava\
+B) Dravya Bandha\
+C) Samvara\
+D) Nirjara
+
+**Answer: B) Dravya Bandha**
+
+**Important fact:** Dravya Bandha refers to the material or physical bondage of the soul by karmic matter. Bhava Bandha refers to the mental or internal condition responsible for bondage.
+
+### **32. What was the main significance of the Second Jain Council held at Vallabhi under Devardhigani Kshamashramana around the 5th century CE?**
+
+A) Establishment of Jainism\
+B) Division of Jainism into two sects\
+C) Final compilation and written arrangement of the Shvetambara Jain Agamas\
+D) Establishment of the Digambara sect
+
+**Answer: C) Final compilation and written arrangement of the Shvetambara Jain Agamas**
+
+**Important facts:**
+
+- Place: Vallabhi, Gujarat.
+- President: Devardhigani Kshamashramana.
+- Significance: Compilation of the Shvetambara canon in written form.
+- Traditional date: Often given as around 5th century CE; some accounts give approximately 512 CE.
+
+### **33. Which Mahayana Buddhist Bodhisattva is known as the embodiment of compassion and is often shown holding a lotus flower?**
+
+A) Manjushri\
+B) Avalokiteshvara\
+C) Vajrapani\
+D) Maitreya
+
+**Answer: B) Avalokiteshvara**
+
+**Important facts:**
+
+- Avalokiteshvara – Bodhisattva of compassion.
+- Also known as Padmapani when depicted holding a lotus.
+- In Tibetan Buddhism, the Dalai Lama is traditionally regarded as an incarnation of Avalokiteshvara.
+
+### **34. According to the Jain text *Pravachanasara* written by Acharya Kundakunda, which term refers to the attributes and modes of a substance?**
+
+A) Jiva\
+B) Ajiva\
+C) Guna-Paryaya\
+D) Pudgala
+
+**Answer: C) Guna-Paryaya**
+
+**Important fact:**
+
+- Guna – Attributes or qualities.
+- Paryaya – Modes or changing states.
+
+### **35. What is the Jain technical term for stopping the inflow of new karmic matter into the soul?**
+
+A) Asrava\
+B) Samvara\
+C) Bandha\
+D) Nirjara
+
+**Answer: B) Samvara**
+
+### **36. Which Buddhist school, also known as Sthaviravada, considers the attainment of Arhatship through disciplined practice as the ideal goal?**
+
+A) Mahayana\
+B) Theravada\
+C) Vajrayana\
+D) Yogachara
+
+**Answer: B) Theravada**
+
+**Important correction:** Theravada is associated with the ideal of Arhatship. Avoid treating the historical term Hinayana as an exact synonym for all early Buddhist schools.
+
+### **37. The famous Jain sculpture known as 'Shalabhanjika' or the 'Mirror-Holding Woman' is associated with which cave complex?**
+
+A) Ajanta\
+B) Elephanta\
+C) Ellora\
+D) Karla
+
+**Answer: C) Ellora**
+
+**Note:** The question's identification of the specific sculpture and its description should be checked against the particular image or source used by the video. Ellora contains important Jain cave sculptures.
+
+### **38. Which philosophical work associated with the Vaisheshika school was later discussed and developed by Jain scholars such as Prabhachandra?**
+
+A) Nyaya Sutra\
+B) Brahma Sutra\
+C) Prashastapada Bhashya\
+D) Yoga Sutra
+
+**Answer: C) Prashastapada Bhashya**
+
+### **39. What were the male and female lay followers of Jainism called?**
+
+A) Shravaka and Shravika\
+B) Bhikkhu and Bhikkhuni\
+C) Upasaka and Upasika\
+D) Sramana and Sramani
+
+**Answer: A) Shravaka and Shravika**
+
+**Important distinction:**
+
+- Jainism: Shravaka (male), Shravika (female).
+- Buddhism: Upasaka (male), Upasika (female).
+- Buddhist monks: Bhikkhu.
+- Buddhist nuns: Bhikkhuni.
+
+### **40. Which branch of Mahayana Buddhism is known as Zen Buddhism in East Asia and gives importance to meditation and direct experience?**
+
+A) Madhyamika\
+B) Yogachara\
+C) Zen\
+D) Vajrayana
+
+**Answer: C) Zen**
+
+**Important fact:** Zen developed in East Asia from the Chan tradition of Chinese Buddhism. It gives strong importance to meditation and direct experience.
+
+## **Important corrections to remember for APPSC**
+
+| Question    | Point to remember                                                                                                                                                       |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Q2          | Third Council is associated with Ashoka and Moggaliputta Tissa. Do not state that the entire Abhidhamma Pitaka was definitively compiled there.                         |
+| Q5          | The traditional birth symbols include the lotus and bull; horse represents renunciation; Bodhi tree represents enlightenment; Dharmachakra represents the first sermon. |
+| Q6          | The Jain sect division should not be presented as an officially completed event at the First Jain Council.                                                              |
+| Q8          | Second Buddhist Council: Vaishali, Kalasoka, Sabbakami.                                                                                                                 |
+| Q9          | Chandragupta Maurya's Sallekhana at Shravanabelagola is a traditional Jain account.                                                                                     |
+| Q16 and Q36 | Theravada and Hinayana are not exact interchangeable terms.                                                                                                             |
+| Q19         | Kharavela is associated with the Mahameghavahana/Chedi line of Kalinga, not the Haryanka dynasty.                                                                       |
+| Q29         | Fourteen Purvas were ancient Jain teachings, traditionally said to have been lost.                                                                                      |
+| Q30         | Pavarana is the formal invitation to point out faults at the end of the rains retreat.                                                                                  |
+| Q37         | Verify the specific sculpture identification if this appears in a source-based question.                                                                                |
+
+**Study tip:** Give extra attention to Buddhist Councils, Jain Councils, Buddhist and Jain symbols, important texts and authors, Tirthankaras, philosophical terms, and important places. These are particularly suitable for APPSC matching and statement-based questions.
