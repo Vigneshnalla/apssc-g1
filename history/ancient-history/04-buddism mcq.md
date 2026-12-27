@@ -22,6 +22,12 @@ C. Ajivikas\
 D. Vaisheshika
 
 **Answer: B. Theravada Buddhism**
+Anātman (No-Soul) is a core, universal doctrine across all Buddhist traditions (Theravada, Mahayana, and Vajrayana), not just Theravada.
+
+• ) Digambara Jainism: Accepts the existence of individual eternal souls (Jiva).
+• C) Ajivikas: Believe in Niyativada (strict fate/determinism) and individual souls (Jiva), not Anātman.
+• D) Vaisheshika: An orthodox (Astika) Hindu philosophical school that explicitly accepts the existence of an eternal soul (Atman).
+
 
 **3. Which Buddhist text provides a detailed list of the 16 Mahajanapadas?**
 
