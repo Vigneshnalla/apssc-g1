@@ -14,6 +14,7 @@
 - [Epics and Puranas](#10-important-epics-and-puranas)
 - [APPSC fact checks and traps](#11-important-appsc-fact-checks-and-traps)
 - [Final quick revision](#12-final-quick-revision-must-remember)
+
 ## 1. Introduction and Chronology
 
 - The Vedic Age developed after the decline of the Indus Valley Civilization.
@@ -21,14 +22,10 @@
 - People associated with Vedic culture are commonly called **Indo-Aryans**.
 - They spoke **Vedic Sanskrit**, an early Indo-Aryan language belonging to the Indo-European language family.
 
-### Geographical Expansion
-
-- **Early Vedic Period** → North-western India (Sapta-Sindhu region).
-- **Later Vedic Period** → Gangetic plains (eastward expansion).
 
 ### Theories About the Original Homeland of the Aryans
 
-- **Max Müller** → Central Asian Theory.
+- **Max Müller** → Central Asian Theory  - first eurpoean to desingate aryas as a race.
 - **Bal Gangadhar Tilak** → Arctic Region Theory (*The Arctic Home in the Vedas*).
 
 **Note:** These are historical theories about the Aryans' original homeland, not conclusively established facts.
@@ -36,17 +33,12 @@
 
 ### Division of Vedic Age
 
-| Period                  | Approximate timeline | Main source                           |
-| ----------------------- | -------------------- | ------------------------------------- |
-| Early Vedic (Rig Vedic) | 1500–1000 BCE        | Rigveda                               |
-| Later Vedic             | 1000–600 BCE         | Later Vedas, Brahmanas and Upanishads |
+| Period                  | Approximate timeline | Main source                           | Geographical expansion |
+| ----------------------- | -------------------- | ------------------------------------- | ----------------------- |
+| Early Vedic (Rig Vedic) | 1500–1000 BCE        | Rigveda                               | North-western India (Sapta-Sindhu region) |
+| Later Vedic             | 1000–600 BCE         | Later Vedas, Brahmanas and Upanishads | Gangetic plains (eastward expansion) |
 
 *Note: These dates are approximate scholarly conventions.*
-
-### Geographical Expansion
-
-- **Early Vedic Period** → North-western India (Sapta-Sindhu region).
-- **Later Vedic Period** → Gangetic plains (eastward expansion).
 
 ## 2. Vedic Literature
 
@@ -61,126 +53,76 @@ Vedic literature is broadly divided into four categories.
 
 ### 2.1 Four Vedas
 
-**1. Rigveda – Veda of Hymns**
+#### 1. Rigveda – Veda of Hymns
 
-- Oldest of the four Vedas.
-- Contains 10 Mandalas (books).
-- Contains 1,028 Suktas (hymns).
-- Mandalas 2–7 are known as Family Books.
-- Mandalas 1 and 10 contain relatively later compositions.
-- Mandala 9 is devoted to Soma.
-- Mandala 10 contains important philosophical hymns.
-- Main deities include Indra, Agni, Varuna and Soma.
-- Associated priest: **Hotri** – recites hymns.
+ - Oldest of the four Vedas; surviving recension is **Shakala Shakha** [ school].
+ - Opens with the famous hymn dedicated to fire: **"Agnimile Purohitam"** (RV 1.1.1 — *"I praise Agni, the household priest"*).
+ - word gotra appeared first time ehre
+ - Contains **10 Mandalas** (books), **1,028 Suktas** (hymns), and **10,552 Mantras**.
+ - **Mandalas 2–7** are the oldest *Family Books* (composed by specific Rishi families).
+ - **Mandala 1 and 10** are the latest additions.
+ - **Mandala 3** (composed by Vishvamitra) contains the **Gayatri Mantra** (RV 3.62.10), dedicated to solar deity Savitri.
+ - **Mandala 7** (composed by Vashistha) describes the **Battle of Ten Kings (Dasarajna)** on river **Parushni (Ravi)** — fought between **King Sudas** (of the Bharata clan) and a **confederacy of 10 tribes** (5 Aryan and 5 non-Aryan tribes, guided by Vishvamitra), resulting in Sudas's victory.
+ - **Mandala 9** is devoted entirely to **Soma** (114 hymns).
+ - **Mandala 10** contains major hymns: **Purusha Sukta (10.90)** (first mention of the 4 Varnas - four found varna system), **Nadistuti Sukta (10.75)** (in praise of ~21 rivers), and **Nasadiya Sukta (10.129)** (hymn of creation).
+ - **Key Rivers:** Sindhu (most mentioned), Saraswati (most sacred), Ganga (mentioned once), and Yamuna (three times).
+ - **Main Deities:** Indra (250 hymns), Agni (200 hymns), Varuna, and Soma.
+ - **Associated Texts:** *Aitareya* and *Kaushitaki* (Brahmanas, Aranyakas, Upanishads);
+ - **Associated Priest:** Hotri (recites hymns).
+ - **Upaveda** is **Ayurveda**.
 
-**2. Samaveda – Veda of Music**
+#### 2. Samaveda – Veda of Music
 
-- Known as the Veda of melodies and chants.
-- Most of its verses are derived from the Rigveda.
-- Verses are arranged for singing during sacrifices.
-- Important source for the development of Indian musical traditions.
-- Two main divisions:
-  - Purvarchika
-  - Uttararchika
-- Associated priest: **Udgatri** – sings chants.
+- Known as the **Veda of melodies and chants** (*Saman* = melody); (earliest mention of the 7 musical notes / *Saptaswara*).
+- Contains **1,549 verses** (or 1,875 including repetitions); almost all are borrowed from the **Rigveda** (especially Mandalas 8 and 9), with only **75 original verses**.
+- **Two Main Divisions:** **Purvarchika** (first part, organized by deity: Agni, Indra, Soma) and **Uttararchika** (second part, organized by ritual order).
+- **Surviving Recensions (Shakhas):** **Kauthuma** (most widespread), **Ranayaniya**, and **Jaiminiya** (or Talavakara).
+- **Main Deities:** Soma, Agni, and Indra.
+- **Associated Priest:** **Udgatri** (sings the chants during Soma sacrifices).
+- **Upaveda** is **Gandharvaveda** (music and dance).
 
-**3. Yajurveda – Veda of Sacrificial Formulas**
 
-- Contains instructions and formulas used during Yajnas (sacrifices).
-- Associated priest: **Adhvaryu** – performs sacrificial activities.
-- Two main branches:
+#### 3. Yajurveda – Veda of Sacrificial Formulas
 
-| Branch            | Other name      | Main feature                                |
-| ----------------- | --------------- | ------------------------------------------- |
-| Shukla Yajurveda  | White Yajurveda | Mantras and explanatory prose are separated |
-| Krishna Yajurveda | Black Yajurveda | Mantras and explanatory prose are mixed     |
+- Known as the **Veda of sacrificial prayers and prose formulas** (
+   public sacrifices (**Yajnas**) such as **Rajasuya, Vajapeya,** and **Ashvamedha**.
+- **Two Main Branches:**
 
-- Shatapatha Brahmana belongs to Shukla Yajurveda.
-- Taittiriya Brahmana belongs to Krishna Yajurveda.
+| Branch | Other Name | Main Feature | Key Recensions (Shakhas) |
+| :--- | :--- | :--- | :--- |
+| **Shukla Yajurveda** | White Yajurveda | Mantras (Samhita) and explanatory prose (Brahmana) are **separated** | *Vajasaneyi* (Madhyandina & Kanva) |
+| **Krishna Yajurveda** | Black Yajurveda | Mantras and explanatory prose are **mixed together** | *Taittiriya, Kathaka, Maitrayani,* and *Kapishthala* |
 
-**4. Atharvaveda – Veda of Charms and Spells**
+- **Associated Priest:** **Adhvaryu** (performs the actual physical manual operations of the sacrifice).
+- **Associated Texts:**
+  - **Brahmanas:** *Shatapatha Brahmana* (oldest and largest Brahmana, attached to Shukla Yajurveda; mentions eastern expansion of Aryans/Videgha Mathava) and *Taittiriya Brahmana* (attached to Krishna Yajurveda).
+  - **Upanishads:** *Brihadaranyaka* and *Isha* (Shukla); *Katha, Taittiriya, Shvetashvatara,* and *Maitrayani* (Krishna).
+  - **Upaveda:** **Dhanurveda** (archery and warfare).
 
-- Traditionally considered the fourth Veda.
+
+
+
+#### 4. Atharvaveda – Veda of Charms and Spells
+
+- Traditionally considered the fourth Veda.added last and therefore **excluded from the *Veda Trayi*** (trio of Rig, Sama, and Yajur Vedas).
 - Deals with everyday life, health, healing, protection and domestic rituals.
-- Contains prayers, charms and spells.
-- Associated with Atharvan and Angirasa traditions.
-- Contains 20 Kandas.
-- Associated priest: **Brahman** – supervises the sacrificial ceremony.
-- Gopatha Brahmana belongs to Atharvaveda.
+- Composed by two main Rishi traditions: **Atharvan** (auspicious/healing charms) and **Angirasa** (protective/defensive spells).
+**Surviving Recensions (Shakhas):** **Shaunaka** (most widely studied) and **Paippalada**.
+ Contains **20 Kandas** (books), **730 Suktas** (hymns), and around **6,000 Mantras** (in both verse and prose).
 
-### 2.2 Important Rigvedic Mandalas and Hymns
+- Has **no Aranyakas** attached to it.
+- **Associated Priest:** **Brahman** (chief supervisor who oversees the entire sacrifice and corrects errors).
+- **Associated Texts:**
+  - **Brahmana:** *Gopatha Brahmana* (the only Brahmana attached to Atharvaveda).
+  - **Upanishads:** **Mundaka** (source of India's national motto *"Satyameva Jayate"*), **Mandukya** (smallest Upanishad; source of *Om*), and **Prashna Upanishads (philosophy)**.
+  - **Upaveda:** **Shilpaveda** (architecture and crafts; sometimes also linked to *Arthashastra*).
 
-| Mandala | Important association                          |
-| ------- | ---------------------------------------------- |
-| 1       | Collection of hymns; relatively later material |
-| 2       | Gritsamada                                     |
-| 3       | Vishvamitra; Gayatri Mantra                    |
-| 4       | Vamadeva                                       |
-| 5       | Atri                                           |
-| 6       | Bharadvaja                                     |
-| 7       | Vashistha; Battle of Ten Kings                 |
-| 8       | Kanva and Angirasa traditions                  |
-| 9       | Soma                                           |
-| 10      | Purusha Sukta, Nasadiya Sukta, Nadistuti Sukta |
 
-### Important hymns
-
-| Hymn                | Significance                             |
-| ------------------- | ---------------------------------------- |
-| Gayatri Mantra      | Rigveda 3.62.10; dedicated to Savitr     |
-| Purusha Sukta       | Rigveda 10.90; origin of four Varnas     |
-| Nasadiya Sukta      | Rigveda 10.129; creation of the universe |
-| Nadistuti Sukta     | Rigveda 10.75; praise of rivers          |
-| Hiranyagarbha Sukta | Rigveda 10th Mandala; creation           |
-| Aksha Sukta         | Rigveda 10th Mandala; gambling           |
-
-**Important:** Gayatri Mantra is associated with Sage Vishvamitra.
-
-### 2.3 Important Brahmanas
-
-Brahmanas are prose texts explaining Vedic rituals and sacrifices.
-
-| Brahmana     | Associated Veda   |
-| ------------ | ----------------- |
-| Aitareya     | Rigveda           |
-| Kaushitaki   | Rigveda           |
-| Panchavimsha | Samaveda          |
-| Jaiminiya    | Samaveda          |
-| Shatapatha   | Shukla Yajurveda  |
-| Taittiriya   | Krishna Yajurveda |
-| Gopatha      | Atharvaveda       |
-
-Important facts:
-
-- Shatapatha means Hundred Paths.
-- Shatapatha Brahmana contains the story of Manu and the flood.
-- Gopatha Brahmana is associated with Atharvaveda.
-
-### 2.4 Aranyakas
-
-- Aranyaka means forest text.
-- Explain the symbolic meaning of rituals.
-- Form a link between Brahmanas and Upanishads.
-- Contain philosophical ideas.
 
 ### 2.5 Important Upanishads
 
 Upanishads are philosophical texts and are also known as **Vedanta**.
 
-| Upanishad      | Associated Veda   |
-| -------------- | ----------------- |
-| Aitareya       | Rigveda           |
-| Kaushitaki     | Rigveda           |
-| Chandogya      | Samaveda          |
-| Kena           | Samaveda          |
-| Isha           | Shukla Yajurveda  |
-| Brihadaranyaka | Shukla Yajurveda  |
-| Katha          | Krishna Yajurveda |
-| Taittiriya     | Krishna Yajurveda |
-| Shvetashvatara | Krishna Yajurveda |
-| Mundaka        | Atharvaveda       |
-| Mandukya       | Atharvaveda       |
-| Prashna        | Atharvaveda       |
 
 Important facts:
 
@@ -213,8 +155,6 @@ Vedangas are auxiliary disciplines required for studying and preserving the Veda
 | Gandharvaveda | Music and performing arts     |
 | Sthapatyaveda | Architecture and construction |
 
-*Traditional associations of Upavedas vary across texts.*
-
 ## 3. Early Vedic Period (1500–1000 BCE)
 
 Also known as the Rig Vedic Period.
@@ -244,18 +184,16 @@ Also known as the Rig Vedic Period.
 
 Important facts:
 
-- Sindhu was a major river of the Rigvedic region.
 - Saraswati was highly praised in the Rigveda.
 - Ganga is mentioned only once in the Rigveda.
-- Yamuna is mentioned a few times.
-- Nadistuti Sukta (Rigveda 10.75) praises rivers.
+
 
 ### 3.2 Political Organisation
 
 - Political organisation was mainly tribal.
 - The highest political unit was **Jana (tribe)**.
 - The king was called **Rajan**.
-- Rajan was primarily a tribal chief, not an absolute monarch.
+- Rajan was primarily a tribal chief, not an absolute monarch.[was an elected or clan-approved protector of his tribe (Jana)]
 - His authority was limited by tribal institutions and assemblies.
 - Kingship was not completely hereditary in the developed later sense.
 - The king protected the tribe and cattle and led the people during wars.
@@ -289,36 +227,14 @@ Important facts:
 | Sabha    | Council of elders or selected members    |
 | Samiti   | General tribal assembly                  |
 | Vidatha  | Social, religious and military functions |
-| Gana     | Group or tribal association              |
+| Gana     | Group or tribal association    kinsmen           |
 
 Important points:
 
-- Sabha and Samiti were important political institutions.
 - Samiti was associated with the selection or approval of the king.
 - Women are mentioned as participating in some assemblies.
 - Vidatha was an important institution of the Rigvedic period.
 
-### Battle of Ten Kings (Dasharajna)
-
-- Described in Rigveda, Mandala 7.
-- Associated with King Sudas.
-- Sudas belonged to the Bharata tribe.
-- Fought on the banks of River Parushni (Ravi).
-- Vashistha was associated with Sudas.
-- Sudas emerged victorious against a coalition of tribes.
-
-Important tribes mentioned in the Rigveda:
-
-- Bharatas
-- Purus
-- Yadus
-- Turvashas
-- Anus
-- Druhyus
-- Alinas
-- Pakthas
-- Bhalanas
-- Sibis
 
 ### 3.3 Social Conditions
 
@@ -348,8 +264,6 @@ Purusha Sukta symbolism:
 - Kshatriya – Arms
 - Vaishya – Thighs
 - Shudra – Feet
-
-**Important:** Purusha Sukta is generally considered a relatively late Rigvedic composition. The fully developed rigid birth-based caste system should not be attributed to the entire Early Vedic period.
 
 ### 3.4 Position of Women
 
@@ -409,7 +323,6 @@ Other occupations:
 - Goldsmithing
 - Preparation of ornaments and household vessels
 
-**MCQ trap:** Nishka should not automatically be described as a regular gold coin. It was a valuable object or ornament.
 
 ### 3.6 Religious Conditions
 
@@ -522,6 +435,15 @@ Popular forms of entertainment included:
 | Purohita    | Chief priest and royal adviser        |
 | Senani      | Military commander                    |
 
+Term	Literal Meaning	Historical Context
+Rajan
+	Chief / Ruler	Standard title for the elected tribal leader.
+Janasya Gopa
+	Protector of the tribe (Jana)	Emphasizes rule over people, not fixed land.
+Gopati
+	Lord of cattle	Reflects cattle as the primary wealth of the tribe.
+
+add this as as under rajan
 ### Ratnins – Important royal officials
 
 - Purohita – Chief priest.
@@ -679,14 +601,6 @@ Important comparison for APPSC statement-based MCQs
 ## 6. Archaeological Evidence
 
 ### 6.1 Painted Grey Ware (PGW)
-
-[File:Painted Grey Ware - Sonkh - 1000-600 BCE - Showcase 6-15 - Prehistory and Terracotta Gallery - Government Museum - Mathura 2013-02-24 6461.JPG - Wikimedia Commons](https://images.openai.com/static-rsc-4/dttWUJTH7-iKygsgr9UPCNPO4ki3CCar0AIJ8Kpi7oJr9SeItBCMzhNgmKgeQBUX5g7dCchQYEgEUg0jnazGkdNMfdamws3YCZkY134adrKpUmtAO4OnDFgDPL0j4zhq2MmYSF67w3tPkaeHz8rMsW0rjQKOUexrJNWJlCJsj0M?purpose=inline)
-
-[Terrakotta bemalte graue Ware, Hastinapur, 800-400 v. Chr.](https://images.openai.com/static-rsc-4/-PGp0ih8IiqBYmJVd-8OegEzZ7Zypun8wdaiW5NQYu-tqv3mVnqqYN0DDQ70rOb7p-oVMoGlr0iUFkrAJoSMO_boug1f16BqDnTWvwRwMitF4QIOUE-ke4w5Z7MSQ_B1EfxslTvPse1niz2KgpFnNDfKcE6qUzt0znfXaRkKmsQ?purpose=inline)
-
-[Painted Grey-Ware (PGW) - INSIGHTS IAS - Simplifying UPSC IAS Exam Preparation](https://images.openai.com/static-rsc-4/wVqfBpGhKGjmQ4BV6ayoRY4YD2YJ_G52PoxYFr6DcVQdkLW8P8dXwMhcdV1YjElAiwFZ_LH_jtL3m4yrQyY-vygLaa3uXVn9BYDkNAR44Sd0CCZiuvuK9vYGNH6fEmTBmm83yR_nnX4uaGmEEfSJNXGhJfuhI9c5TLxv1OyUbps?purpose=inline)
-
-10
 
 - PGW means Painted Grey Ware.
 - Associated with the Later Vedic cultural horizon.
@@ -911,12 +825,85 @@ These are additional literary facts relevant to ancient Indian history.
 49. Indra – Most frequently praised Rigvedic deity.
 50. Prajapati – Important Later Vedic deity.
 
-## Final note for your GitHub repository
+## Detailed Comparison: Early Vedic and Later Vedic Periods
 
-**Recommended filename:** `03.Vedic Age.md`
+| Feature | Early Vedic Period (Rig Vedic) | Later Vedic Period |
+|---|---|---|
+| Approximate period | **1500–1000 BCE** | **1000–600 BCE** |
+| Main literary sources | **Rigveda** | Later Vedas, **Brahmanas, Aranyakas** and **Upanishads** |
+| Main region | **Sapta Sindhu**; north-western India and parts of Pakistan | Gangetic plains; **Ganga-Yamuna Doab**, eastern Uttar Pradesh and Bihar |
+| Important rivers | **Sindhu, Saraswati, Vitasta, Asikni, Parushni, Vipasha, Shutudri** | **Ganga** and **Yamuna** |
+| Important tribes / kingdoms | **Bharatas, Purus, Yadus, Turvashas, Anus, Druhyus** | **Kuru, Panchala, Kashi, Kosala** and **Videha** |
+| Political organisation | Tribal; largest unit **Jana**; **Rajan** was primarily a tribal chief with authority limited by institutions and assemblies | Larger territorial units called **Janapadas**; stronger and more hereditary kingship; administration and revenue collection grew |
+| Assemblies | **Sabha, Samiti** and **Vidatha** were important; women are mentioned as participants in some assemblies | **Sabha** and **Samiti** declined in importance; **Vidatha** also declined |
+| Officials | **Purohita, Senani, Gramani, Vrajapati, Spasha** and **Duta** | **Ratnins**; officials included **Purohita, Senani, Gramani, Mahishi, Suta, Sangrahitri, Bhagadugha, Akshavapa, Kshatta, Palagala** and **Govikartana** |
+| Economy | Mainly pastoral; cattle rearing primary; cattle measured wealth; agriculture secondary; barter common | Agriculture became the main occupation; permanent settlements, crafts and trade expanded; land and agricultural production gained importance |
+| Crops | **Barley (Yava)** and wheat | **Rice (Vrihi), barley (Yava)** and wheat; rice gained importance, especially in eastern regions |
+| Animals and wealth | Cattle, sheep, goats and horses reared; cattle were the main measure of wealth | Cattle remained valuable; land and agricultural surplus also gained importance |
+| Metals and exchange | Copper and bronze prominent; no established coinage system known from Early Vedic contexts | Iron use increased; **Shyama Ayas** and **Krishna Ayas** generally interpreted as iron; **Nishka, Shatamana** and **Krishnala** were terms for valuable objects or units of value |
+| Society | Patriarchal; comparatively less stratified; social divisions less rigid; occupations not strictly hereditary | More stratified; Varna divisions more rigid; occupations increasingly associated with birth; **Gotra** gained importance |
+| Varna system | **Purusha Sukta (Rigveda 10.90)** mentions four Varnas; fully developed rigid birth-based caste should not be applied to the whole period | Four-Varna system grew more rigid; **Brahmanas** gained religious status, **Kshatriyas** political and military status, **Vaishyas** were associated with production and trade, and **Shudras** held a subordinate position |
+| Position of women | Comparatively better position; some education and religious participation; women composed hymns; widow remarriage known; no evidence of widespread child marriage; monogamy common, though other forms existed | Position generally declined; participation in assemblies and access to education and religious activities decreased; some women continued philosophical discussions |
+| Women and associations | **Lopamudra** (hymn; associated with **Agastya**), **Ghosha, Apala, Vishvavara** and **Romasha** associated with Rigvedic hymns or tradition | **Gargi Vachaknavi** (debate in **Brihadaranyaka Upanishad**); **Maitreyi** (philosophical discussions with **Yajnavalkya**) |
+| Religion | Nature worship; prayers and **Yajnas**; **Indra** most frequently praised; **Agni, Varuna, Soma** and other natural deities important | Elaborate sacrifices and rituals gained importance; **Brahmanas** gained influence; **Prajapati, Vishnu** and **Rudra** gained prominence; Upanishadic thought developed |
+| Philosophy | **Rita** (cosmic order), **Yajna, Dana** and **Dakshina** | **Brahman, Atman, Karma, Samsara, Moksha** and **Tapas**; liberation, knowledge and questioning of excessive ritualism |
+| Royal sacrifices | — | **Rajasuya** (consecration), **Ashvamedha** (royal supremacy), **Vajapeya** (prestige and chariot race), **Purushamedha** and **Agnishtoma** |
+| Archaeological association | No exclusive Vedic pottery marker | **Painted Grey Ware (PGW)** associated with the Later Vedic cultural horizon; pottery does not conclusively prove that every associated settlement belonged to a Vedic tribe |
+| Entertainment | Chariot racing, horse racing, dancing and music | — |
+| Quick contrast | **Jana; pastoral economy; cattle wealth; Rigveda; relatively flexible social divisions** | **Janapada; agriculture; land and surplus; increased iron use; stronger kingship; more rigid social divisions** |
 
-This is the consolidated version I recommend keeping instead of the repeated versions in your existing file.
 
-One important distinction: the dates, migration interpretations, river identification and archaeological associations should not be treated as absolutely settled facts. The notes deliberately retain appropriate qualifications where historical evidence is debated.
 
-**The Vedic Age chapter is now organised into a single study sequence:** Literature → Early Vedic → Later Vedic → Comparison → Archaeology → Personalities → Terminology → Exam traps.
+
+
+### he 6 Vedangas – Quick Exam Table (APPSC Group 2)
+
+| Vedanga | Meaning / Subject | Personified "Limb" of Veda Purusha | Key Text / Author |
+|---|---|---|---|
+| 1. Shiksha | Phonetics (proper pronunciation & accent) | Nose (Breath) | Pratishakhyas |
+| 2. Kalpa | Rituals & Ceremonies (sacrificial rules) | Hands (Arms) | Kalpa Sutras (Shrauta, Grihya, Dharma) rules for performing sacrifices |
+| 3. Vyakarana | Grammar (linguistic structure) | Mouth | Panini's Ashtadhyayi |
+| 4. Nirukta | Etymology (origin & meaning of archaic words) | Ears | Yaska's Nirukta |
+| 5. Chhandas | Metrics (poetic meter & rhythm) | Feet | Pingala's Chhandashastra |
+| 6. Jyotisha | Astronomy & Astrology (auspicious timings for rituals) | Eyes | Lagadha's Vedanga Jyotisha |
+
+### . All 6 Orthodox Schools (Shad-Darshanas) & Founders (APPSC Match Table)
+
+| School (Darshana) | Founder | Core Focus / Doctrine | Key Text |
+|---|---|---|---|
+| 1. Samkhya | Kapila | Oldest school; dualism of Purusha (consciousness) and Prakriti (matter). | Samkhya Sutra |
+| 2. Yoga | Patanjali | Salvation through physical discipline and meditation (Ashtanga Yoga). | Yoga Sutra |
+| 3. Nyaya | Gautama (Aksapada) | School of Logic and Epistemology (4 sources of valid knowledge). | Nyaya Sutra |
+| 4. Vaisheshika | Kanada (Uluka) | Atomic theory (Paramanu) and realistic classification of matter. | Vaisheshika Sutra |
+| 5. Purva Mimamsa | Jaimini | Vedic ritualism, Dharma, and correct interpretation of Vedic mantras. | Mimamsa Sutra |
+| 6. Uttara Mimamsa (Vedanta) | Badarayana | Philosophy of Brahman and Atman based on the Upanishads (later expanded by Shankara, Ramanuja, Madhva). | Brahma |
+
+
+
+. Inter-Varna Marriages (Anuloma vs. Pratiloma)
+
+
+Type	Literal Meaning	Rule	Social / Dharmashastra Status
+Anuloma
+	"With the hair / Natural order"	Higher-Varna man + Lower-Varna woman	Permitted / Tolerated in Dharmashastras (hypergamy).
+Pratiloma
+	"Against the hair / Reverse order"	Lower-Varna man + Higher-Varna woman	Strictly condemned by Brahmanical texts; children were assigned lower status (e.g., Chandala from Shudra father + Brahmana mother).
+
+
+The six Vedangas are:
+
+| Vedanga   | Subject                            |
+| --------- | ---------------------------------- |
+| Shiksha   | Phonetics and pronunciation        |
+| Kalpa     | Rituals and sacrifices             |
+| Vyakarana | Grammar                            |
+| Nirukta   | Etymology and explanation of words |
+| Chhandas  | Vedic metres                       |
+| Jyotisha  | Astronomy and auspicious timings   |
+The five great sacrifices (Pancha Mahayajnas):
+Yajna	Purpose
+Brahma Yajna	Study of Vedas and honouring sages
+Pitru Yajna	Offerings to ancestors
+Deva Yajna	Offerings to deities
+Bhuta Yajna	Offerings and care for living beings
+Manushya Yajna	Hospitality and service to human beings
