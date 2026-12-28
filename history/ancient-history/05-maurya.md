@@ -647,17 +647,21 @@ There is an apparent difference between the accounts of Megasthenes and the *Art
 | **Dakshinapatha** | Southern route connecting northern India with the Deccan and southern regions          |
 
 **Important trade centres**
+
 - Pataliputra.
 - Taxila.
 - Ujjain.
 - Varanasi.
 - Tamralipti.
+- Bharukachha (Barygaza / Broach), a major western port.
+- Sopara (Supparaka), a western port.
 
 **Important port and commercial centre**
 
-\- **Tamralipti:** Important eastern coastal port connected with overseas trade.
+- **Tamralipti:** Important eastern coastal port connected with overseas trade.
 
 **Trade goods**
+
 - Textiles.
 - Metals.
 - Agricultural products.
@@ -1091,4 +1095,5 @@ The Mauryan Empire extended into parts of the Deccan. Ashokan inscriptions in th
 - [Oxford Academic – Ashoka](https://academic.oup.com/edited-volume/61673/chapter-abstract/548508445?utm_source=chatgpt.com) – Ashoka's reign, inscriptions and languages.
 - [Himachal Pradesh University – Ancient Indian History](https://hpuniv.ac.in/hpuniv/upload/uploadfiles/files/History%20101%20%28E%29.pdf?utm_source=chatgpt.com#page=184) – Mauryan agriculture and economic conditions.
 - [IGNCA – Bali and Bhaga](https://ignca.gov.in/Asi_data/48173.pdf?utm_source=chatgpt.com#page=28) – Distinction between land revenue terms and the Rummindei inscription.
+- [IGNCA – Trade and Commerce of Ancient India](https://ignca.gov.in/Asi_data/74357.pdf#page=128) – Bharukaccha and Sopara among western ports.
 

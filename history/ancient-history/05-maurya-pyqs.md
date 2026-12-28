@@ -726,11 +726,11 @@ The eastern Indian region, particularly Bengal, became well known for fine cotto
 ### **28. In the context of Mauryan society, the term Antyajas refers to:**
 
 A) Foreigners\
-B) Excluded or marginalised social groups\
+B) outcastes\
 C) Farmers\
 D) Soldiers
 
-Answer: B) Excluded or marginalised social groups
+Answer: B) outcastes
 
 **Explanation:**
 
@@ -795,7 +795,7 @@ It could be imposed during emergencies or special circumstances.
 
 ## **Part 3: Questions 31–45**
 
-### **31. What did Strinam mean during the Mauryan period?**
+### **31. . 'Stridhana' in the Mauryan period meant: **
 
 A) Tax imposed on women\
 B) Women's property rights\
@@ -814,9 +814,9 @@ It could include:
 - Gifts from relatives.
 - Other property recognised as belonging to her.
 
-**Important correction:** The transcript pronounces the term as “Strinam”, but the relevant historical term for women's separate property is generally **Stridhana**. Do not memorise “Strinam” as an established synonym without checking the source.
 
-### **32. Which agricultural deity was worshipped during this period?**
+
+### **32. Who was the deity of agriculture worshipped during this time?**
 
 A) Indra\
 B) Sita\
@@ -848,13 +848,7 @@ Wood was widely used in early Indian architecture.
 
 Before the extensive use of stone architecture under the Mauryas, many buildings and structures were constructed using wood.
 
-Important points:
 
-- Wooden palaces and fortifications existed.
-- Wood was commonly used for buildings.
-- Ashoka encouraged large-scale stone architecture, especially pillars and monuments.
-
-**APPSC point:** Wood was widely used in early architecture before the widespread Mauryan use of monumental stone structures.
 
 ### **34. Which is considered an early example of rock-cut architecture in India?**
 
@@ -880,7 +874,7 @@ Important facts:
 
 **APPSC point:** Barabar Caves = Early rock-cut architecture = Bihar = Ajivikas.
 
-### **35. What is the polished surface of Mauryan pillars popularly known as?**
+### **35. the polished surface of Mauryan pillars popularly known as?**
 
 A) Gandhara Polish\
 B) Northern Black Polished Ware\
@@ -889,20 +883,11 @@ D) Terracotta Polish
 
 Answer: C) Mauryan Polish
 
-**Explanation:**
-
-Mauryan pillars are famous for their smooth and highly polished surfaces.
-
-This polish gives the stone a shiny appearance.
-
-It is commonly called Mauryan Polish.
-
 **Important distinction:**
 
 - Mauryan Polish – Finish on stone architecture and sculpture.
 - Northern Black Polished Ware (NBPW) – A type of fine pottery from ancient India.
 
-Do not confuse these two terms.
 
 ### **36. Which animal is NOT found on the abacus of the Sarnath Lion Capital?**
 
@@ -944,13 +929,6 @@ Many Ashokan pillars were made from Chunar sandstone.
 Chunar is located in present-day Uttar Pradesh.
 
 The sandstone was suitable for carving and polishing.
-
-Important features of Ashokan pillars:
-
-- Usually monolithic shafts.
-- Highly polished surfaces.
-- Animal capitals.
-- Inscriptions containing Ashoka's messages.
 
 **APPSC point:** Ashokan pillars – Chunar sandstone – Mauryan Polish.
 
