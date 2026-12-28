@@ -1,719 +1,1235 @@
-# Mauryan Empire - Study Notes
+1. Basic Background
 
-## 1. Mauryan Empire – 321 BCE – 185 BCE (traditional chronology).
+Ruler	Approximate period	Important facts
+Chandragupta Maurya	c. 322–297 BCE	Founded the Mauryan Empire; defeated the Nandas; associated with Chanakya
+Bindusara	c. 297–273 BCE	Son of Chandragupta; Greek sources refer to him as Amitrochates
+Ashoka	c. 268–232 BCE	Greatest Mauryan ruler; promoted Dhamma after the Kalinga War
+Later Mauryas	c. 232–185 BCE	Empire gradually weakened
+Brihadratha	Until c. 185 BCE	Last Mauryan ruler; killed by Pushyamitra
 
-| Ruler               | Reign          |
-| ------------------- | -------------- |
-| Chandragupta Maurya | c. 321–297 BCE |
-| Bindusara           | c. 297–273 BCE |
-| Ashoka              | c. 273–232 BCE |
+Capital: Pataliputra (modern Patna, Bihar).
 
+Dynasty: Maurya dynasty.
+
+Founder: Chandragupta Maurya.
+
+End of dynasty: Pushyamitra Shunga established the Shunga dynasty after killing Brihadratha.
+APPSC Trap: Chandragupta founded the Mauryan Empire. Ashoka did not found it; he expanded and consolidated it.
 Remember: Ashoka's coronation took place around 269 BCE, approximately four years after he came to power.
 
-## 2. Chandragupta Maurya (Founder)
+# **Mauryan Empire (c. 322–185 BCE)**
 
-- Founder of the Mauryan Empire.
-- Overthrew the last Nanda ruler, Dhana Nanda, with the assistance of Chanakya.
-- Established the Mauryan Empire around 321 BCE.
-- Greek and Latin writers referred to him as Sandrokottos (Androcottus).
-- Capital: Pataliputra (modern Patna, Bihar).
+**APPSC Group 1 & Group 2 | Ancient Indian History**
 
-## 2.1 Chanakya – Kautilya – Vishnugupta
+## **1. Sources and Literature**
 
-All three names refer to the same person.
+The history of the Mauryan Empire is reconstructed using literary texts, foreign accounts, inscriptions and archaeological evidence.
 
-| Name        | Identification                    |
-| ----------- | --------------------------------- |
-| Chanakya    | Popular name                      |
-| Kautilya    | Name associated with Arthashastra |
-| Vishnugupta | Another name                      |
+### **1.1 Literary Sources**
 
-- He was the teacher, political adviser and chief strategist of Chandragupta Maurya.
-- He helped Chandragupta overthrow Dhana Nanda.
-- He wrote Arthashastra.
+| Text            | Author / Tradition                                               | Language             | Core theme and importance                                                             |
+| --------------- | ---------------------------------------------------------------- | -------------------- | ------------------------------------------------------------------------------------- |
+| *Arthashastra*  | Kautilya (Chanakya / Vishnugupta), traditionally attributed      | Sanskrit             | Statecraft, kingship, administration, taxation, espionage, economy, law and diplomacy |
+| *Mudrarakshasa* | Vishakhadatta                                                    | Sanskrit             | Political drama about Chandragupta's rise and Chanakya's political strategy           |
+| *Dipavamsa*     | Buddhist monks of Sri Lanka; author not individually established | Pali                 | Buddhist chronicle; traditions about Ashoka and the spread of Buddhism                |
+| *Mahavamsa*     | Traditionally attributed to Mahanama                             | Pali                 | Sri Lankan Buddhist history; Ashoka, the Third Buddhist Council and Mahinda's mission |
+| *Divyavadana*   | Buddhist narrative collection; compiler unknown                  | Sanskrit             | Buddhist stories, including traditions about Ashoka                                   |
+| *Kalpasutra*    | Traditionally attributed to Bhadrabahu                           | Ardhamagadhi Prakrit | Jain Tirthankaras, especially Mahavira; Jain monastic traditions                      |
+| *Puranas*       | Various authors and periods                                      | Sanskrit             | Dynastic lists and traditions about Mauryan rulers                                    |
 
-Arthashastra:
+**Important distinctions**
 
-- Deals with statecraft, administration, taxation, economy, diplomacy, espionage and military affairs.
-- Important source for understanding ancient Indian political and economic administration.
+- *Arthashastra* is a treatise on government and statecraft, not a biography of Chandragupta.
+- *Mudrarakshasa* is a later literary work, not a contemporary record of Chandragupta's reign.
+- *Dipavamsa* and *Mahavamsa* preserve Sri Lankan Buddhist traditions.
+- *Kalpasutra* is a Jain text, not a Buddhist text.
 
-## 2.3 Conquest of Alexander's Successors
+> **Exam Rule / Trap:** The *Arthashastra* is traditionally attributed to Kautilya, but scholars generally recognise that its surviving text was compiled and developed over time. Do not assume every passage describes Mauryan practice exactly.
 
-- Alexander invaded northwestern India in 326 BCE.
-- Chandragupta fought Seleucus around 305 BCE.
-- Chandragupta defeated Seleucus and acquired territories in the northwest.
+### **1.2 Foreign Accounts**
 
-- Seleucus gave territories to Chandragupta.
-- Chandragupta gave Seleucus 500 war elephants.
-- A marriage alliance was also established.
+| Account / Author       | Language | Core theme and importance                                                                  |
+| ---------------------- | -------- | ------------------------------------------------------------------------------------------ |
+| *Indica* – Megasthenes | Greek    | Describes India under Chandragupta: Pataliputra, society, administration, army and economy |
+| Deimachus              | Greek    | Greek ambassador associated with Bindusara's court                                         |
+| Dionysius              | Greek    | Greek envoy mentioned in traditions concerning Mauryan diplomatic relations                |
 
-## 2.4 Megasthenes
+**Megasthenes – important facts**
 
-- Greek ambassador sent by Seleucus to Chandragupta's court.
-- Wrote the book Indica.
-- Indica describes Mauryan administration, society, economy and contemporary India.
-- It is an important foreign literary source for Mauryan history.
+- Megasthenes was a Greek ambassador sent by Seleucus I to Chandragupta Maurya's court.
+- His work *Indica* is lost; its contents survive through quotations by later classical writers.
+- He described Pataliputra's municipal administration as **six committees of five members each**.
+- He classified Indian society into **seven occupational groups**: philosophers, farmers, soldiers, herdsmen, artisans, magistrates and councillors.
 
-Important distinction:
+> **Exam Rule / Trap:** Megasthenes' seven groups are not the traditional four Varnas. His account of social groups is an occupational classification.
 
-- Megasthenes → Indica.
-- Kautilya → Arthashastra.
-- Vishakhadatta → Mudrarakshasa (a later Sanskrit drama about Chandragupta's rise to power).
+### **1.3 Archaeological and Epigraphic Sources**
 
-## 2.5 Chandragupta's Administration and Contributions
+| Source               | Examples                              | Historical importance                                  |
+| -------------------- | ------------------------------------- | ------------------------------------------------------ |
+| Ashokan inscriptions | Rock and pillar edicts                | Dhamma, administration, Kalinga War and royal orders   |
+| Pillars and capitals | Sarnath, Rampurva, Lauriya Nandangarh | Mauryan stone art and imperial authority               |
+| Rock-cut caves       | Barabar and Nagarjuni caves           | Mauryan-period cave architecture and Ajivika patronage |
+| Stupas               | Sanchi                                | Buddhist architecture and Ashoka's patronage           |
+| Excavations          | Kumrahar, Pataliputra                 | Palace and urban remains                               |
+| Coins                | Punch-marked coins                    | Trade and monetary circulation                         |
+| Pottery              | Northern Black Polished Ware (NBPW)   | Urbanisation and material culture                      |
 
-- Maintained a strong centralised administration.
-- Developed an organised military system.
-- Improved roads and trade routes.
-- Promoted agricultural development and irrigation.
-- Maintained an extensive spy network.
-- Had a well-organised revenue and taxation system.
+**Most important archaeological source:** Ashoka's inscriptions are direct evidence from his reign.
 
-## 2.6 Chandragupta and Jainism
+## **2. Political History and Rulers**
 
-- According to Jain tradition, Chandragupta accepted Jainism towards the end of his life.
-- He was associated with the Jain teacher Bhadrabahu.
-- He travelled to Shravanabelagola in Karnataka.
-- He is traditionally believed to have practised Sallekhana.
+### **2.1 Origin of the Mauryas**
 
-- Sallekhana – Jain religious practice of fasting unto death under prescribed conditions.
+- The Mauryan Empire was established around **322 BCE**.
+- It followed the **Nanda dynasty** of Magadha.
+- **Chandragupta Maurya** founded the dynasty.
+- **Pataliputra** was the imperial capital.
+- The empire expanded across much of the Indian subcontinent.
 
-Source: Jain text Parishishtaparvan.
+**Important names**
 
-## 2.7 Chandragupta's Successor
+| Name                              | Identification                                             |
+| --------------------------------- | ---------------------------------------------------------- |
+| Chandragupta Maurya               | Founder of the Mauryan Empire                              |
+| Chanakya / Kautilya / Vishnugupta | Traditionally identified as Chandragupta's adviser         |
+| Dhana Nanda                       | Last Nanda ruler in traditional accounts                   |
+| Seleucus I Nicator                | Hellenistic ruler who came into conflict with Chandragupta |
 
-- His son was Bindusara.
-- Bindusara succeeded him around 297 BCE.
+### **2.2 Chandragupta Maurya (c. 322–297 BCE)**
 
-## 3. Bindusara (Second Mauryan Ruler)
+- Founded the Mauryan Empire after overthrowing the Nandas.
+- Established Pataliputra as the imperial capital.
+- Defeated Seleucus I Nicator in a conflict around 305 BCE.
+- A settlement followed, involving territorial arrangements and a marriage alliance according to classical accounts.
+- Megasthenes visited his court as Seleucus' ambassador.
+- Jain tradition associates Chandragupta with the teacher **Bhadrabahu**.
+- Jain tradition connects his final years with **Shravanabelagola** in Karnataka.
 
-- Son of Chandragupta Maurya.
-- Second ruler of the Mauryan dynasty.
-- Reign: c. 297–273 BCE.
-- Greek writers referred to him as Amitrochates.
-- The name is generally associated with the Sanskrit term Amitraghata, meaning slayer of enemies.
+**Seleucus–Chandragupta settlement**
 
-## 3.1 Important Facts
+- Chandragupta gained territories in the north-west.
+- Seleucus received 500 war elephants according to classical accounts.
+- Megasthenes was sent to the Mauryan court.
 
-- Extended Mauryan authority over much of the Indian subcontinent, particularly towards the Deccan.
-- The southernmost regions were not fully brought under Mauryan control.
-- Maintained diplomatic relations with foreign kingdoms.
+> **Exam Rule / Trap:** Chandragupta was the founder; Ashoka was not. Chandragupta's Jain association is based mainly on later Jain tradition.
 
-## 3.3 Bindusara and Ajivika Sect
+### **2.3 Bindusara (c. 297–273 BCE)**
 
-- Bindusara is traditionally associated with the Ajivika sect.
-- Ajivikas were an ancient religious and philosophical group.
-- They were known for their belief in Niyati (fate or destiny).
+- Son and successor of Chandragupta Maurya.
+- Greek sources refer to him as **Amitrochates**, generally linked to the Sanskrit title *Amitraghata* (destroyer of enemies).
+- Maintained diplomatic relations with Hellenistic rulers.
+- Deimachus is traditionally associated with his court.
+- Expanded or consolidated Mauryan authority in the Deccan according to later accounts.
+- Ashoka succeeded him.
 
-## 3.4 Bindusara's Successor
+### **2.4 Ashoka (c. 268–232 BCE)**
 
-- His son Ashoka succeeded him.
-- Ashoka became one of the most important rulers in ancient Indian history.
-
-Exam facts
-
-- Chandragupta → Sandrokottos.
-- Bindusara → Amitraghata / Amitrochates.
-- Ashoka → Devanampriya Priyadarshi.
-
-## 4. Ashoka the Great
-
-- Grandson of Chandragupta Maurya.
 - Son of Bindusara.
-- Reign: c. 273–232 BCE.
-- Coronation: c. 269 BCE.
-- Capital: Pataliputra.
-- Considered one of the greatest rulers of ancient India.
+- One of the most influential Mauryan rulers.
+- His reign is particularly important for inscriptions, Dhamma policy and Buddhist history.
 
-## 4.1 Names and Titles of Ashoka
+**Kalinga War (c. 261 BCE)**
 
-| Name / Title | Meaning                                                              |
-| ------------ | -------------------------------------------------------------------- |
-| Devanampriya | Beloved of the Gods                                                  |
-| Priyadarshi  | One who looks with kindness / pleasing to behold                     |
-| Chandashoka  | Ashoka before his transformation, traditionally meaning cruel Ashoka |
-| Dharmashoka  | Ashoka associated with Dhamma                                        |
+- Kalinga was conquered during Ashoka's reign.
+- The war caused extensive suffering.
+- Ashoka's **Major Rock Edict XIII** describes the human cost of the conquest.
+- After the war, Ashoka emphasised Dhamma, moral conduct and restraint in warfare.
 
-Remember: Devanampriya Priyadarshi is a particularly important title appearing in Ashokan inscriptions.
+**Important distinction**
 
-## 4.2 Ashoka's Early Life
+- Ashoka's support for Buddhism and his policy of Dhamma are related, but they are not identical.
+- Dhamma was a broad ethical policy intended for people belonging to different religious communities.
 
-- Ashoka was appointed governor of Ujjain during Bindusara's reign, according to traditional accounts.
-- He was also associated with the administration of Taxila.
-- He became emperor after Bindusara's death.
-- Buddhist literary traditions describe a succession conflict among Bindusara's sons.
+### **2.5 Later Mauryas**
 
-Important correction: The story that Ashoka killed 99 brothers is found in Buddhist traditions, but it is not established as a definite historical fact. Do not memorise it as proven history.
+- Ashoka's successors could not maintain the empire's earlier strength.
+- The empire gradually fragmented.
+- Regional powers became increasingly independent.
+- **Brihadratha** was the last Mauryan ruler.
+- **Pushyamitra Shunga**, his commander, killed him around 185 BCE and established the Shunga dynasty.
 
-## 5. Kalinga War (261 BCE)
+### **2.6 Causes of the Decline of the Mauryan Empire**
 
-## 5.1 Background
+| Cause                   | Explanation                                                                        |
+| ----------------------- | ---------------------------------------------------------------------------------- |
+| Weak successors         | Later rulers lacked the political authority and ability to control the vast empire |
+| Large empire            | Distant provinces became difficult to govern                                       |
+| Provincial revolts      | Local authorities and regional powers challenged central control                   |
+| Administrative burden   | Maintaining officials, army and communication across a large empire was expensive  |
+| Economic pressure       | The cost of administration and military maintenance may have strained resources    |
+| Rise of regional powers | Local dynasties and political centres gained strength                              |
+| Succession disputes     | Political instability weakened the dynasty                                         |
 
-- Kalinga was located in present-day Odisha.
-- It was strategically important because of its geographical position, ports and trade.
-- Ashoka invaded Kalinga around 261 BCE.
-- The war took place approximately eight years after his coronation.
+**Historiographical caution**
 
-## 5.2 Results of the War
+- No single cause fully explains the fall of the Mauryas.
+- The theory that Ashoka's policy of non-violence alone caused the decline is not established.
+- The claim that Brahmanical reaction alone ended the dynasty is also debated.
 
-According to Ashoka's 13th Rock Edict:
+> **Exam Rule / Trap:** The Mauryan Empire ended around **185 BCE** when Pushyamitra Shunga killed Brihadratha. Avoid explaining the decline through one unproven cause.
 
-| Particulars                     | Number    |
-| ------------------------------- | --------- |
-| People killed                   | 100,000   |
-| People deported / taken captive | 150,000   |
-| Additional deaths               | Many more |
+## **3. Ashoka's Edicts and Dhamma Policy**
 
-- Ashoka won the war.
-- However, he was deeply affected by the enormous loss of human life.
-- He regretted the violence and suffering caused by the war.
-- He decided to give greater importance to peace and Dhamma.
+Ashoka's inscriptions are the most important contemporary sources for his reign. They were engraved on rocks, pillars and cave walls in different parts of the empire.
 
-## 5.3 Impact of the Kalinga War
+### **3.1 Titles Used by Ashoka**
 
-1. Ashoka gave up aggressive military expansion.
-2. He adopted the policy of Dhamma Vijaya (conquest through Dhamma).
-3. He promoted peace, non-violence and compassion.
-4. He became a supporter of Buddhism.
-5. He promoted public welfare and moral conduct.
+| Title                     | Meaning                                                                   |
+| ------------------------- | ------------------------------------------------------------------------- |
+| **Devanampiya**           | Beloved of the Gods                                                       |
+| **Piyadasi / Priyadarsi** | One who looks with affection; often interpreted as of gracious appearance |
+| **Devanampiya Piyadasi**  | Beloved of the Gods, Piyadasi                                             |
 
-Important distinction: Ashoka did not dissolve his army or completely abandon administration. He changed his approach towards conquest and governance.
+- Most inscriptions identify the ruler by the title **Devanampiya Piyadasi**.
+- The name **Ashoka** appears explicitly in some inscriptions, including Maski.
+- The identification of Devanampiya Piyadasi with Ashoka is supported by inscriptions and later historical evidence.
 
-## 6. Ashoka and Buddhism
+> **Exam Rule / Trap:** Do not say every Ashokan inscription uses the personal name Ashoka. Many use the royal title **Devanampiya Piyadasi**.
 
-## 6.2 Third Buddhist Council
+### **3.2 Major Rock Edicts – Number and Content**
 
-- Held at Pataliputra.
-- Presided over by Moggaliputta Tissa.
-- Patronised by Ashoka.
-- Traditionally dated to around 250 BCE.
-- Its objective was to resolve disputes and purify the Buddhist Sangha.
+| Edict    | Main content / theme                                                                         | Key exam fact                                               |
+| -------- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| **I**    | Restriction on animal slaughter and royal festive animal-killing                             | Ashoka discouraged animal sacrifice and unnecessary killing |
+| **II**   | Medical facilities for humans and animals; medicinal plants, wells and trees                 | Welfare measures extended to humans and animals             |
+| **VII**  | Religious tolerance and the desire for different religious groups to live together           | Promotes respect among religious communities                |
+| **XI**   | Dhamma as the highest gift; respect, kindness and moral conduct                              | **Dhamma-dana** means gift of Dhamma                        |
+| **XII**  | Respect for all religious sects; restraint in praising one's own sect and criticising others | Important edict on inter-religious tolerance                |
+| **XIII** | Kalinga War, suffering caused by conquest, remorse and Dhamma-vijaya                         | Most important source for Ashoka's remorse after Kalinga    |
 
-## 6.3 Buddhist Missionaries
+**Other Major Rock Edicts worth remembering**
 
-Ashoka encouraged the spread of Buddhism outside India.
+| Edict | Main theme                                                               |
+| ----- | ------------------------------------------------------------------------ |
+| III   | Respect for parents, elders and Brahmanas and Shramanas; officers' tours |
+| IV    | Decline of violence and growth of Dhamma                                 |
+| V     | Appointment of Dhamma Mahamatras                                         |
+| VI    | King's concern for public welfare and access to officials                |
+| VIII  | Dhamma tours replacing pleasure tours                                    |
+| IX    | Criticism of meaningless ceremonies; emphasis on Dhamma                  |
+| X     | Little value of fame compared with Dhamma                                |
+| XIV   | Summary and explanation of the inscriptions                              |
 
-Important names:
+### **3.3 Separate Kalinga Rock Edicts**
 
-- Mahendra (Mahinda): Ashoka's son.
-- Sanghamitra: Ashoka's daughter.
+| Edict                         | Main content                                                                                 |
+| ----------------------------- | -------------------------------------------------------------------------------------------- |
+| **Separate Kalinga Edict I**  | Instructions to officers, especially Rajukas and administrative officials; humane governance |
+| **Separate Kalinga Edict II** | Instructions concerning welfare and fair treatment of people in the newly conquered region   |
 
-They were traditionally associated with the spread of Buddhism in Sri Lanka.
+- Found at **Dhauli** and **Jaugada** in the Kalinga region.
+- They contain special instructions for the administration of Kalinga.
+- These replace the usual Major Rock Edicts XIII and XIV at these locations.
 
-## 6.4 Ashoka's Dhamma
+> **Exam Rule / Trap:** Dhauli and Jaugada are associated with the Separate Kalinga Edicts. Do not confuse them with the Rummindei or Nigali Sagar pillar inscriptions.
 
-Dhamma was not a separate religion.
+### **3.4 Important Pillar Inscriptions**
 
-It was a moral code of conduct intended to promote ethical living and social harmony.
+| Inscription                | Place                    | Content / importance                                                                           |
+| -------------------------- | ------------------------ | ---------------------------------------------------------------------------------------------- |
+| **Rummindei (Lumbini)**    | Nepal                    | Ashoka visited Buddha's birthplace; village tax concession                                     |
+| **Nigali Sagar**           | Nepal                    | Ashoka enlarged the stupa of the Buddha Kanakamuni                                             |
+| **Bhabru / Bairat**        | Rajasthan                | Ashoka expresses personal respect for the Buddha, Dhamma and Sangha; recommends Buddhist texts |
+| **Major Pillar Edict I**   | Pillars at several sites | Moral conduct and administration                                                               |
+| **Major Pillar Edict II**  | Pillars at several sites | Dhamma and moral duties                                                                        |
+| **Major Pillar Edict III** | Pillars at several sites | Self-control, purity and gratitude                                                             |
+| **Major Pillar Edict IV**  | Pillars at several sites | Duties of Rajukas and fair administration                                                      |
+| **Major Pillar Edict V**   | Pillars at several sites | List of animals protected and restrictions on killing                                          |
+| **Major Pillar Edict VI**  | Pillars at several sites | Public welfare and the king's concern for his subjects                                         |
+| **Major Pillar Edict VII** | Pillars at several sites | Dhamma, religious tolerance and welfare measures                                               |
 
-Important principles:
+**Rummindei Pillar Inscription – special facts**
 
-1. Respect parents and elders.
-2. Respect teachers, Brahmanas and Shramanas.
-3. Practise non-violence.
-4. Show kindness to servants and slaves.
-5. Respect all religious sects.
-6. Follow truthfulness.
-7. Avoid unnecessary rituals and superstitions.
-8. Practise compassion towards humans and animals.
-9. Promote tolerance and peaceful coexistence.
+- Lumbini is identified as the birthplace of the Buddha.
+- Ashoka visited the village.
+- The village was exempted from **Bali**.
+- The land revenue share was reduced to **one-eighth**.
 
-## 6.5 Dhamma Mahamatras
+**Nigali Sagar Pillar Inscription**
 
-- Ashoka appointed special officers called Dhamma Mahamatras.
-- They were responsible for promoting Dhamma.
-- They worked for the welfare of people.
-- They helped protect the interests of different religious communities.
-- They supervised moral and social welfare activities.
+- Refers to the Buddha **Kanakamuni** (also written Konakamana).
+- Records Ashoka's enlargement of the stupa associated with this Buddha.
 
-Exam point: Dhamma Mahamatras are mentioned in the 5th Rock Edict.
+**Bhabru Edict**
 
-## 7. Ashoka's Inscriptions (Edicts)
-This is a very important area for APPSC Prelims.
+- Also called the **Bairat Edict**.
+- It expresses Ashoka's faith in Buddhism.
+- It recommends certain Buddhist teachings for monks, nuns and lay followers.
 
-- Ashoka communicated his policies and principles through inscriptions.
-- These inscriptions are called Edicts.
-- They were engraved on rocks, pillars and cave walls.
-- They are among the earliest extensive decipherable written records of Indian history.
+### **3.5 Inscriptions Containing the Name "Ashoka"**
 
-## 7.1 Languages and Scripts
+| Site         | Importance                                       |
+| ------------ | ------------------------------------------------ |
+| **Maski**    | Minor Rock Edict explicitly uses the name Ashoka |
+| **Gujarra**  | Uses the name Ashoka                             |
+| **Nittur**   | Uses the name Ashoka                             |
+| **Udegolam** | Uses the name Ashoka                             |
 
-| Script / Language | Region                   |
+> **Exam Rule / Trap:** Maski is especially important because it helped establish the identification of **Devanampiya Piyadasi** with Ashoka. It is not correct to say Maski is the only inscription that uses the name Ashoka.
+
+### **3.6 Cave Inscriptions**
+
+| Cave group          | Ruler             | Religious group / importance   |
+| ------------------- | ----------------- | ------------------------------ |
+| **Barabar Hills**   | Ashoka            | Caves donated to the Ajivikas  |
+| **Nagarjuni Hills** | Dasharatha Maurya | Cave donations to the Ajivikas |
+
+Important Barabar caves associated with Ashoka include **Sudama**, **Karna Chaupar** and **Visvakarma**. The **Lomas Rishi** cave is famous for its decorated entrance; its inscriptional attribution and completion history should not be confused with the inscribed caves.
+
+### **3.7 Languages and Scripts of Ashoka's Inscriptions**
+
+| Region / location                                         | Language          | Script                    |
+| --------------------------------------------------------- | ----------------- | ------------------------- |
+| Most of the empire                                        | Prakrit           | Brahmi                    |
+| North-western region, including Shahbazgarhi and Mansehra | Prakrit           | Kharosthi                 |
+| Kandahar region                                           | Greek and Aramaic | Greek and Aramaic scripts |
+
+**Script differences**
+
+- **Brahmi:** Written from left to right.
+- **Kharosthi:** Written from right to left.
+- **Greek:** Used in some north-western inscriptions.
+- **Aramaic:** Used in some north-western inscriptions.
+
+> **Exam Rule / Trap:** Ashoka's inscriptions were not all written in one script or language. Most are Prakrit in Brahmi; north-western inscriptions provide important exceptions.&#x20;
+>
+> [image](https://www.google.com/s2/favicons?domain=https://academic.oup.com\&sz=32)
+>
+> Oxford Academic+1
+>
+>
+
+### **3.8 Ashoka's Dhamma Policy**
+
+**Dhamma** means a moral and ethical code of conduct. It aimed to promote social harmony and responsible behaviour.
+
+**Main principles**
+
+- Respect parents and elders.
+- Treat servants and workers humanely.
+- Respect Brahmanas and Shramanas.
+- Practise compassion and non-violence.
+- Avoid unnecessary animal slaughter.
+- Respect other religious sects.
+- Speak truthfully and practise self-control.
+- Promote the welfare of humans and animals.
+
+**Dhamma Mahamatras**
+
+- Special officers appointed by Ashoka.
+- Responsible for promoting Dhamma and the welfare of different groups.
+- Associated with the administration of moral and social policy.
+
+**Dhamma-vijaya**
+
+- Means **conquest through Dhamma**.
+- Emphasised moral influence instead of military conquest.
+- Major Rock Edict XIII is the key inscription for this idea.
+
+**Dhamma versus Buddhism**
+
+| Buddhism                                                            | Ashoka's Dhamma                                          |
+| ------------------------------------------------------------------- | -------------------------------------------------------- |
+| A religious and philosophical tradition                             | A broad moral and ethical policy                         |
+| Has specific doctrines such as Four Noble Truths and Eightfold Path | Emphasises compassion, respect and good conduct          |
+| Has a Buddhist Sangha                                               | Intended for people from different religious communities |
+| A religious path to liberation                                      | A policy for social harmony and responsible rule         |
+
+> **Exam Rule / Trap:** Ashoka's Dhamma was not a new religion and was not identical to the complete Buddhist doctrine. It was a public ethical policy influenced by his Buddhist faith.
+
+## **4. Mauryan Administration**
+
+The Mauryan Empire had a **centralised monarchy** supported by ministers, departments, provincial governors, district officials and village authorities.
+
+### **4.1 Saptanga Theory**
+
+The *Arthashastra* explains the state through the **Saptanga theory**, meaning the seven limbs or elements of the state.
+
+| Sanskrit term    | Simple meaning           | Function                                      |
+| ---------------- | ------------------------ | --------------------------------------------- |
+| **Swami**        | King                     | Ruler and head of the state                   |
+| **Amatya**       | Ministers and officials  | Administration and advice                     |
+| **Janapada**     | Territory and population | Land, people and productive resources         |
+| **Durga**        | Fort                     | Defence and security                          |
+| **Kosha**        | Treasury                 | State wealth and revenue                      |
+| **Danda / Bala** | Army and force           | Protection and enforcement of authority       |
+| **Mitra**        | Ally                     | Friendly foreign power and diplomatic support |
+
+**Memory order:** King → Ministers → Territory → Fort → Treasury → Army → Ally.
+
+> **Exam Rule / Trap:** Saptanga means seven elements of the state, not seven departments of the Mauryan government.
+
+### **4.2 Central Administration**
+
+- The **king** was the highest authority.
+- The king was assisted by the **Mantriparishad**, or council of ministers.
+- Senior officials were known as **Amatyas**.
+- Important departments were supervised by **Adhyakshas**, or superintendents.
+
+### **4.3 Eighteen Tirthas – High Officials**
+
+The *Arthashastra* tradition describes **18 Tirthas**, meaning important high offices or positions in the state.
+
+| No. | Tirtha / office              | Simple meaning and principal duty                            |
+| --- | ---------------------------- | ------------------------------------------------------------ |
+| 1   | **Mantri**                   | Chief minister; advises the king                             |
+| 2   | **Purohita**                 | Royal priest and adviser                                     |
+| 3   | **Senapati**                 | Commander-in-chief                                           |
+| 4   | **Yuvaraja**                 | Crown prince; heir to the throne                             |
+| 5   | **Dauvarika**                | Chief gatekeeper; controls palace access                     |
+| 6   | **Antarvamshika**            | Head of the palace guard                                     |
+| 7   | **Prashastri**               | Supervises records, proclamations and official orders        |
+| 8   | **Samaharta**                | Chief revenue collector                                      |
+| 9   | **Sannidhata**               | Chief treasurer; supervises treasury and storehouses         |
+| 10  | **Pradeshta / Pradeshtri**   | District-level supervisory officer                           |
+| 11  | **Nayaka**                   | Head of city security or police                              |
+| 12  | **Paura-vyavaharika**        | City judicial officer                                        |
+| 13  | **Karmantika**               | Superintendent of state works and production establishments  |
+| 14  | **Mantriparishad-Adhyaksha** | Head of the council of ministers                             |
+| 15  | **Dandapala**                | Head of armed enforcement and policing                       |
+| 16  | **Durgapala**                | Superintendent or governor of a fort                         |
+| 17  | **Antapala**                 | Officer in charge of frontier areas and border forts         |
+| 18  | **Atavika**                  | Officer associated with forest territories and forest forces |
+
+**Important financial officers**
+
+| Officer        | Duty                                  |
+| -------------- | ------------------------------------- |
+| **Samaharta**  | Assessed and collected state revenue  |
+| **Sannidhata** | Managed the treasury and state stores |
+
+> **Exam Rule / Trap:** Samaharta = revenue collection; Sannidhata = treasury. Do not interchange their duties. The exact presentation and translation of some Tirtha titles vary between editions and interpretations of the *Arthashastra*.
+
+### **4.4 Adhyakshas – Departmental Superintendents**
+
+**Adhyaksha** means superintendent or head of a department. The *Arthashastra* describes many such offices.
+
+| Adhyaksha                          | Department / duty                                  |
+| ---------------------------------- | -------------------------------------------------- |
+| **Sitadhyaksha**                   | Crown agriculture and state-owned farmland         |
+| **Akaradhyaksha**                  | Mines and mineral resources                        |
+| **Lavanadhyaksha**                 | Salt production and salt trade                     |
+| **Panyadhyaksha**                  | Trade, market goods and commercial regulation      |
+| **Sulkadhyaksha**                  | Customs duties and toll collection                 |
+| **Pautavadhyaksha**                | Weights and measures                               |
+| **Lakshanadhyaksha**               | Minting and regulation of coins                    |
+| **Rupadarshaka**                   | Testing and examining coins and their genuineness  |
+| **Koshthagaradhyaksha**            | Storehouses and granaries                          |
+| **Kup yadhyaksha / Kupyadhyaksha** | Forest produce and non-metallic forest materials   |
+| **Ayudhagaradhyaksha**             | Armouries and state weapons stores                 |
+| **Navadhyaksha**                   | Ships and navigation                               |
+| **Sutradhyaksha**                  | Spinning and textiles                              |
+| **Suradhyaksha**                   | Liquor production and sale                         |
+| **Sunadhyaksha**                   | Slaughterhouses and regulation of animal slaughter |
+| **Ashvadhyaksha**                  | Horses                                             |
+| **Hastyadhyaksha**                 | Elephants                                          |
+| **Rathadhyaksha**                  | Chariots                                           |
+| **Go-adhyaksha**                   | Cattle                                             |
+| **Vivitadhyaksha**                 | Pastures and grazing grounds                       |
+| **Mudradhyaksha**                  | Seals, passes and official permits                 |
+
+**Important term distinctions**
+
+- **Panyadhyaksha:** Supervises trade and market goods.
+- **Sulkadhyaksha:** Supervises customs and duties.
+- **Pautavadhyaksha:** Supervises weights and measures.
+- **Lakshanadhyaksha:** Associated with coin production and standards.
+- **Rupadarshaka:** Examines coins and their genuineness.
+
+### **4.5 Provincial Administration**
+
+The empire was divided into provinces for effective control.
+
+| Provincial centre | Region                   |
 | ----------------- | ------------------------ |
-| Brahmi            | Most parts of the empire |
-| Kharosthi         | Northwestern region      |
-| Greek             | Northwestern frontier    |
-| Aramaic           | Northwestern frontier    |
+| **Taxila**        | North-west               |
+| **Ujjain**        | West                     |
+| **Tosali**        | Kalinga / eastern region |
+| **Suvarnagiri**   | Southern region          |
+| **Pataliputra**   | Imperial centre          |
 
-Remember:
+- Princes of the royal family were sometimes appointed as provincial governors.
+- They were known as **Kumara** or **Aryaputra**.
+- Provincial governors supervised officials and maintained the king's authority.
 
-- Brahmi was written from left to right.
-- Kharosthi was written from right to left.
-- James Prinsep deciphered the Brahmi and Kharosthi scripts in 1837.
+### **4.6 District and Local Administration**
 
-## 7.3 Important Rock Edicts
+| Officer                | Simple meaning and duty                                           |
+| ---------------------- | ----------------------------------------------------------------- |
+| **Pradeshika**         | Supervisory officer who toured and inspected administration       |
+| **Rajuka**             | Rural officer with revenue and judicial responsibilities          |
+| **Yukta**              | Subordinate executive or record-keeping official                  |
+| **Gopa**               | Officer supervising a group of villages; maintained local records |
+| **Sthanika**           | Officer in charge of a larger local administrative unit           |
+| **Gramika**            | Village headman                                                   |
+| **Kumara / Aryaputra** | Royal prince serving as provincial governor                       |
 
-The following are the important points from the 14 Major Rock Edicts. The descriptions are simplified for revision.
+**Important distinction**
 
-| Edict | Important subject                                                     |
-| ----- | --------------------------------------------------------------------- |
-| 1st   | Prohibition of animal sacrifices and restrictions on animal slaughter |
-| 2nd   | Medical facilities for humans and animals; medicinal plants and wells |
-| 3rd   | Respect for parents, Brahmanas and Shramanas; moral conduct           |
-| 4th   | Importance of Dhamma over violence                                    |
-| 5th   | Appointment of Dhamma Mahamatras                                      |
-| 6th   | Welfare and accessibility of the king to his subjects                 |
-| 7th   | Religious tolerance                                                   |
-| 8th   | Dhamma tours replacing pleasure tours                                 |
-| 9th   | Criticism of meaningless ceremonies; importance of Dhamma             |
-| 10th  | Importance of Dhamma over fame and glory                              |
-| 11th  | Explanation of Dhamma and its benefits                                |
-| 12th  | Respect and tolerance towards all religious sects                     |
-| 13th  | Kalinga War, remorse and Dhamma Vijaya                                |
-| 14th  | Explanation of the purpose and nature of the inscriptions             |
+- **Rajuka:** Associated with rural administration and judicial authority.
+- **Yukta:** Executive and record-keeping duties.
+- **Gopa:** Records and supervision of a group of villages.
+- **Sthanika:** Local territorial supervision.
 
-Important: Do not confuse the simplified subjects above with the exact wording of each inscription. For prelims, particularly remember the 2nd, 5th, 12th and 13th edicts.
+### **4.7 Municipal Administration**
 
-## 7.4 Important Pillar Edicts
+Megasthenes described the administration of Pataliputra.
 
-- Ashoka issued seven Major Pillar Edicts.
-- These contain information about Dhamma, administration, public welfare and moral conduct.
-- The 7th Pillar Edict is particularly important because it provides a summary of Ashoka's Dhamma policy.
+- A committee of **30 members**.
+- Divided into **six committees**.
+- Each committee had **five members**.
 
-## 7.5 Important Places Where Inscriptions Were Found
+| Committee | Responsibility                    |
+| --------- | --------------------------------- |
+| 1         | Industries and crafts             |
+| 2         | Foreigners                        |
+| 3         | Registration of births and deaths |
+| 4         | Trade and commerce                |
+| 5         | Manufactured goods                |
+| 6         | Collection of sales tax           |
 
-APPSC special focus:
+> **Exam Rule / Trap:** The 30-member, six-committee system is Megasthenes' description of Pataliputra. Do not automatically apply it to every Mauryan town.
 
-- Yerragudi – Andhra Pradesh.
-- Maski – Karnataka.
-- Dhauli – Odisha.
-- Sarnath – Uttar Pradesh.
+### **4.8 Judicial Administration**
 
-## 7.6 Maski Inscription – Important
+The *Arthashastra* describes two important categories of courts.
 
-- The Maski inscription is particularly important because it explicitly mentions the name Ashoka.
-- It helped establish that Devanampriya Priyadarshi referred to Ashoka.
+| Court               | Meaning and work                                                                                               |
+| ------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **Dharmasthiya**    | Civil court; dealt with disputes involving marriage, inheritance, contracts, property and other civil matters  |
+| **Kantakashodhana** | Criminal and state-protection court; dealt with theft, fraud, corruption, offences and threats to public order |
 
-## 7.7 Sarnath Lion Capital
+**Technical meanings**
 
-- Located at Sarnath, Uttar Pradesh.
-- Originally had four lions standing back-to-back.
-- The Lion Capital was adopted as the National Emblem of India on 26 January 1950.
-- The Ashoka Chakra from the capital appears at the centre of the Indian National Flag.
+- **Dharma:** Law, duty and accepted rules of conduct.
+- **Sthiya:** Connected with a place or established institution.
+- **Kantaka:** Literally a thorn; refers to harmful elements in society.
+- **Shodhana:** Removal or cleansing.
 
-Important: The National Emblem has the motto Satyameva Jayate, taken from the Mundaka Upanishad, not from Ashoka's inscriptions.
+**Easy memory**
 
-## 8. Mauryan Administration
+- **Dharmasthiya = Civil disputes.**
+- **Kantakashodhana = Criminal offences and removal of threats.**
 
-## 8.1 Central Administration
+### **4.9 Espionage System**
 
-- The king was the highest authority.
-- He was responsible for administration, military, justice and revenue.
-- He was assisted by a council of ministers called Mantri Parishad.
+The *Arthashastra* describes an organised network of spies.
 
-Important terms:
+**Purpose**
 
-| Term                      | Meaning                          |
-| ------------------------- | -------------------------------- |
-| Raja                      | King                             |
-| Mantri Parishad           | Council of Ministers             |
-| Mantri Parishad Adhyaksha | Head of the Council of Ministers |
-| Amatya                    | Officials / Ministers            |
-| Purohita                  | Chief priest                     |
-| Senapati                  | Commander of the army            |
+- Collect information about officials.
+- Monitor public opinion.
+- Detect corruption and conspiracies.
+- Report political threats to the king.
 
-Remember: The king was at the apex of the administration.
+**Two broad categories**
 
-## 8.2 Important Officials and Departments
+| Type         | Meaning                                           |
+| ------------ | ------------------------------------------------- |
+| **Sanstha**  | Stationary spies who remained in fixed places     |
+| **Sanchara** | Wandering spies who travelled from place to place |
 
-The Mauryan administration had several departments under different officials.
+**Examples of disguised spies described in the *Arthashastra***
 
-| Official         | Responsibility               |
-| ---------------- | ---------------------------- |
-| Sannidhata       | Treasurer / Head of treasury |
-| Samaharta        | Chief revenue collector      |
-| Sitadhyaksha     | Agriculture                  |
-| Akaradhyaksha    | Mines                        |
-| Panyadhyaksha    | Trade and commerce           |
-| Sulkadhyaksha    | Customs and tolls            |
-| Pautavadhyaksha  | Weights and measures         |
-| Navadhyaksha     | Ships and navigation         |
-| Akaradhyaksha    | Supervision of mines         |
-| Lohadhyaksha     | Iron                         |
-| Lakshanadhyaksha | Mint / coinage               |
+- Students or disciples.
+- Ascetics.
+- Householders.
+- Merchants.
+- Wandering religious persons.
 
-Note: The Arthashastra contains a much larger list of departmental officials. These are selected terminology useful for competitive examinations.
+> **Exam Rule / Trap:** Sanstha = stationary spy; Sanchara = moving spy. These are categories in the *Arthashastra*'s theoretical espionage system.
 
-## 8.3 Provincial Administration
+### **4.10 Military Administration**
 
-The Mauryan Empire was divided into major provinces.
+The Mauryas maintained a large standing army.
 
-| Province     | Capital     |
-| ------------ | ----------- |
-| Central      | Pataliputra |
-| Northwestern | Taxila      |
-| Western      | Ujjain      |
-| Southern     | Suvarnagiri |
-| Eastern      | Tosali      |
+**Main branches**
 
-- The provinces were administered by royal princes or other appointed governors.
-- Royal princes appointed as governors were often called Kumara or Aryaputra.
+1. Infantry
+2. Cavalry
+3. Elephants
+4. Chariots
+5. Navy
+6. Transport and supplies
 
-## 8.4 District Administration
+Megasthenes described a **military board of 30 members divided into six committees of five members each**.
 
-Important officials:
+| Committee | Responsibility         |
+| --------- | ---------------------- |
+| 1         | Navy                   |
+| 2         | Transport and supplies |
+| 3         | Infantry               |
+| 4         | Cavalry                |
+| 5         | Chariots               |
+| 6         | Elephants              |
 
-- Rajuka:  was responsible for measuring land and fixing boundaries
-- Pradeshika: Supervisory and revenue-related official.
-- Yukta: Subordinate administrative and accounting official.
+**Important:** The six-committee description is from Megasthenes' account; the *Arthashastra* separately describes military departments and superintendents.
 
-Remember that their responsibilities could overlap; do not treat the three as an exact modern hierarchy.
+## **5. Socio-Economic Conditions**
 
-## 8.5 Village Administration
+### **5.1 Social Structure – Varna and Occupations**
 
-- Village was the basic unit of administration.
-- Village head was called Gramika or Gramini.
-- The village head was responsible for maintaining village administration.
+- Mauryan society included **Brahmanas, Kshatriyas, Vaishyas and Shudras**.
+- Agriculture, trade, crafts, administration and military service were important occupations.
+- Urban centres contained merchants, artisans, officials and labourers.
+- Religious communities included Brahmanas, Buddhists, Jains and Ajivikas.
 
-Other terms in the Arthashastra's village grouping system:
+**Megasthenes' seven groups**
 
-| Term     | Responsibility                                                |
-| -------- | ------------------------------------------------------------- |
-| Gramika  | Head of a village                                             |
-| Gopa     | Supervision of a group of villages, traditionally five or ten |
-| Sthanika | Officer responsible for a larger territorial division         |
+| Group in Megasthenes' account | Main occupation                       |
+| ----------------------------- | ------------------------------------- |
+| Philosophers                  | Religious and intellectual activities |
+| Farmers                       | Agriculture                           |
+| Soldiers                      | Military service                      |
+| Herdsmen                      | Cattle and livestock rearing          |
+| Artisans                      | Crafts and production                 |
+| Magistrates                   | Administration and public duties      |
+| Councillors                   | Advising the ruler                    |
 
-Correction: The StudyIQ explanation of Gopa as exactly ten villages and Sthanika as exactly 100 villages is an oversimplification. The precise administrative grouping should not be memorised as an unquestionable fixed rule.
+> **Exam Rule / Trap:** Megasthenes' seven groups are not the same as the four-fold Varna system. His account should not be treated as a complete description of all social realities.
 
-## 8.6 Urban Administration
+### **5.2 Slavery Debate**
 
-- The city administration was supervised by an officer called Nagaraka.
-- Megasthenes described the administration of Pataliputra.
-- According to his account, the city administration had a committee of 30 members.
-- It was divided into six committees, each consisting of five members.
+There is an apparent difference between the accounts of Megasthenes and the *Arthashastra*.
 
-The committees dealt with:
+| Source           | Account                                                                                 |
+| ---------------- | --------------------------------------------------------------------------------------- |
+| **Megasthenes**  | Reported that Indians did not have slaves in the Greek sense                            |
+| **Arthashastra** | Recognised forms of slavery and dependent labour, and discussed rules concerning slaves |
 
-1. Industrial activities.
-2. Foreigners.
-3. Registration of births and deaths.
-4. Trade and commerce.
-5. Inspection of manufactured goods.
-6. Collection of sales tax.
+- The *Arthashastra* discusses different categories of **Dasa** (slave or bonded person).
+- It recognises conditions such as birth into slavery, purchase, inheritance and other forms of dependence.
+- It also discusses restrictions, duties and circumstances under which a person could be freed.
 
-Frequently tested
+**Why do the accounts differ?**
 
-&#x20;Megasthenes → 30-member municipal committee → 6 committees → 5 members each.
+- Megasthenes may have understood slavery through the Greek model.
+- Indian forms of servitude and dependence may have differed from Greek chattel slavery.
+- His statement should not be interpreted as proof that slavery or unfree labour did not exist in Mauryan India.
 
-## 9. Mauryan Spy System
+> **Exam Rule / Trap:** "Megasthenes said there was no slavery" and "Kautilya discussed slaves" are both statements found in their respective sources. Do not conclude that Megasthenes proves the complete absence of unfree labour.
 
-- The Mauryan Empire had an extensive intelligence network.
-- Spies were used to collect information about internal and external activities.
-- They helped the king monitor officials, detect conspiracies and obtain information about enemy kingdoms.
+### **5.3 Women and Stridhana**
 
-Arthashastra terminology:
+**Stridhana** means property or wealth belonging to a woman.
 
-- Gudhapurusha – Secret agents / spies.
-- Samstha – Stationary spies.
-- Sanchara – Wandering spies.
+- The *Arthashastra* discusses women's property and inheritance-related rights.
+- **Stridhana** could include gifts received by a woman.
+- Marriage, inheritance, family property and women's economic position were regulated by social customs and legal rules.
+- Women participated in different forms of economic activity.
+- The text also discusses women working in state establishments and other occupations.
 
-| Type     | Function                                                  |
-| -------- | --------------------------------------------------------- |
-| Samstha  | Collected information while remaining in a fixed location |
-| Sanchara | Travelled from place to place to collect information      |
+> **Exam Rule / Trap:** Stridhana is not simply the husband's property. It refers to property belonging to a woman, although the exact rights and control varied by legal and social circumstances.
 
-Remember: The spy system was an important instrument of centralised administration.
+### **5.4 Agriculture and Land Types**
 
-## 10. Mauryan Judicial Administration
+**Agriculture was the mainstay of the Mauryan economy.**
 
-- The king was the highest judicial authority.
-- Courts dealt with civil and criminal matters.
-- Punishments were often severe.
+- Most people depended directly or indirectly on agriculture.
+- Land revenue was a major source of state income.
+- Irrigation and agricultural supervision were important.
+- The state maintained some lands under direct control.
 
-Two important terms from the Arthashastra:
+**Important land categories**
 
-| Court           | Function                                                      |
-| --------------- | ------------------------------------------------------------- |
-| Dharmasthiya    | Civil disputes                                                |
-| Kantakashodhana | Criminal matters and removal of harmful elements from society |
+| Term              | Simple meaning                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Sita**          | Crown land or state-owned agricultural land                                                                                    |
+| **Rashtra**       | Ordinary countryside or territory under the state; often associated with privately cultivated land and revenue-paying villages |
+| **Kedara**        | Cultivated field                                                                                                               |
+| **Arama**         | Garden or orchard                                                                                                              |
+| **Vasti / Vastu** | Habitation or settlement land                                                                                                  |
+| **Pasture land**  | Land used for grazing cattle and other animals                                                                                 |
 
-Important: Kantakashodhana dealt with crimes, corruption and anti-social activities.
+**Sita land**
 
-## 11. Mauryan Military Administration
+- State-owned agricultural land.
+- Supervised by the **Sitadhyaksha**.
+- Could be cultivated through hired labour or leased to cultivators.
+- The state received the prescribed share of produce or revenue.
 
-- The Mauryan Empire maintained a large standing army.
-- The king was the supreme commander.
-- The army included different branches.
+**Agricultural officer**
 
-## 11.1 Six Military Branches
+\- **Sitadhyaksha:** Superintendent of crown agriculture and state farms.
 
-According to Megasthenes, the military administration had six committees.
+### **5.5 Taxes and Revenue**
 
-| Branch    | Function                         |
-| --------- | -------------------------------- |
-| Infantry  | Foot soldiers                    |
-| Cavalry   | Horse soldiers                   |
-| Chariots  | Chariot forces                   |
-| Elephants | War elephants                    |
-| Navy      | Naval forces                     |
-| Transport | Military transport and logistics |
+| Term           | Simple meaning                                                                                          |
+| -------------- | ------------------------------------------------------------------------------------------------------- |
+| **Bhaga**      | King's share of agricultural produce; commonly described in texts as one-sixth, though rates could vary |
+| **Bali**       | Land levy or traditional tax; its exact meaning varied by context                                       |
+| **Kara**       | General tax or tribute                                                                                  |
+| **Shulka**     | Customs duty or toll on trade                                                                           |
+| **Pranaya**    | Special or emergency contribution demanded by the state                                                 |
+| **Vishti**     | Compulsory labour or forced service                                                                     |
+| **Pana**       | Monetary unit used in the *Arthashastra*                                                                |
+| **Karshapana** | Common coin denomination, especially associated with punch-marked coins                                 |
 
-- Total committees: 6.
-- Members in each committee: 5.
-- Total members: 30.
+**Revenue officials**
 
-## 11.2 Important Military Officials
+- **Samaharta:** Chief revenue collector.
+- **Sannidhata:** Treasurer and custodian of state stores.
 
-| Official      | Department |
-| ------------- | ---------- |
-| Padadhyaksha  | Infantry   |
-| Ashvadhyaksha | Cavalry    |
-| Hastadhyaksha | Elephants  |
-| Rathadhyaksha | Chariots   |
+**Important inscriptional example – Rummindei**
 
-## 11.3 Types of Soldiers
+- Ashoka exempted Lumbini from **Bali**.
+- The village's **Bhaga** was reduced to one-eighth.
 
-- Bhrita: Hired or paid soldiers.
-- Mitra: Allied troops.
-- Shreni: Troops organised through associations or guilds.
-- Atavika: Forest troops.
-- Maula: Hereditary soldiers.
+> **Exam Rule / Trap:** Do not treat Bhaga, Bali and Kara as automatically identical. Their precise use can differ across texts and inscriptions. The Rummindei inscription distinguishes Bali from Bhaga.&#x20;
+>
+> [image](https://www.google.com/s2/favicons?domain=https://ignca.gov.in\&sz=32)
+>
+> IGNCA+1
+>
+>
 
-Remember:
+### **5.6 Guilds – Shrenis**
 
-- Maula → Hereditary soldiers.
-- Bhrita → Hired soldiers.
+**Shreni** means a guild or organised association of people engaged in the same occupation or trade.
 
-## 12. Mauryan Economy
+- Artisans and merchants could organise themselves into guilds.
+- Guilds regulated professional activities and production.
+- They supported trade and commercial organisation.
+- They could have their own leaders and internal rules.
 
-## 12.1 Agriculture
+**Examples of occupations associated with guilds**
 
-- Agriculture was the main occupation.
-- The state supervised agricultural activities.
-- Irrigation facilities were developed.
-- Land revenue was an important source of income.
+- Weavers.
+- Metalworkers.
+- Potters.
+- Carpenters.
+- Merchants.
 
-## 12.2 Taxation
+> **Exam Rule / Trap:** Shreni means a guild or occupational association; it does not mean a royal department.
 
-- Land revenue was an important source of state income.
-- The usual land revenue share was approximately one-sixth of the produce.
-- Taxes were also collected from trade, industries, forests and mines.
+### **5.7 Currency and Coins**
 
-Important terms:
+[Mauryan Empire, 270 - 175 BC, Silver Karshapana | Ancient Eastern Coins](https://images.openai.com/static-rsc-4/WRkkhBkk0ukXdMBLQwoUQf2DCrzn6UvaaIyq0NOuMHmBfDqSVQ2trPZ0j9vZFMjoYOn_5XYhQG7itBn5vzeOwUv9H6NwnDRg545scwE4F_zvOyppNmDwleVMK8boBPFuYxd2ZZES9go0P3d21XiM79s4-QUBgmhtXtGJgoaKolA?purpose=inline)
 
-| Term   | Meaning                                   |
-| ------ | ----------------------------------------- |
-| Bhaga  | Share of agricultural produce paid as tax |
-| Bali   | Traditional tax or tribute                |
-| Shulka | Customs duty / toll                       |
-| Kara   | Tax or tribute                            |
+[vcoins.com](https://www.vcoins.com/en/stores/ken_dorney/52/product/mauryan_empire_270__175_bc_silver_karshapana/2062834/Default.aspx?utm_source=chatgpt.com)
 
-## 12.3 Trade and Commerce
+| Term                  | Meaning                                                |
+| --------------------- | ------------------------------------------------------ |
+| **Pana**              | Monetary unit in the *Arthashastra*                    |
+| **Karshapana**        | Coin denomination; punch-marked coins were widely used |
+| **Punch-marked coin** | Metal coin carrying symbols impressed by punches       |
 
-- Internal and external trade flourished.
-- Roads connected major cities and commercial centres.
-- Pataliputra and Taxila were important centres.
-- Trade was conducted in goods such as textiles, horses and other commodities.
-- The state regulated trade and commercial activities.
+- Silver punch-marked coins were important in commercial exchange.
+- Coins supported trade, tax payments and market transactions.
+- Punch-marked coins existed before the Mauryan period and continued after it.
 
-## 12.4 Irrigation
+### **5.8 Trade and Trade Routes**
 
-- Irrigation facilities were developed to support agriculture.
-- Reservoirs and water-management systems were important.
-- Sudarshana Lake in Gujarat is associated with Mauryan administration.
-- It was originally constructed under Chandragupta Maurya's governor Pushyagupta.
-- Later improvements were made during the reign of Ashoka under the governor Tushaspha, according to the Junagadh inscription.
+**Important trade routes**
 
-APPSC fact
+| Route             | Direction / importance                                                                 |
+| ----------------- | -------------------------------------------------------------------------------------- |
+| **Uttarapatha**   | Northern trade route linking north-western and northern India with the Gangetic region |
+| **Dakshinapatha** | Southern route connecting northern India with the Deccan and southern regions          |
 
-&#x20;Sudarshana Lake → Pushyagupta → Chandragupta Maurya.
+**Important trade centres**
 
-## 13. Mauryan Society
+- Pataliputra.
+- Taxila.
+- Ujjain.
+- Varanasi.
+- Tamralipti.
 
-- Society was organised into different occupational and social groups.
-- Agriculture, trade, crafts and animal husbandry were important occupations.
-- Slavery and servitude existed in different forms.
-- Women participated in certain economic, administrative and intelligence activities.
+**Important port and commercial centre**
 
-## 13.1 Stree Dhana
+\- **Tamralipti:** Important eastern coastal port connected with overseas trade.
 
-- Stree Dhana means property belonging to a woman.
-- It included gifts received during marriage and other occasions.
-- It provided women with a form of economic security.
+**Trade goods**
 
-## 13.2 Position of Women
+- Textiles.
+- Metals.
+- Agricultural products.
+- Pottery.
+- Spices and forest products.
+- Jewellery and craft goods.
 
-- Women had a role in household and economic activities.
-- The Arthashastra refers to women employed in certain occupations and intelligence activities.
-- The state had regulations concerning women's property, marriage and protection.
+### **5.9 Transport and Communication**
 
-## 14. Ashoka's Welfare Measures
+- Roads connected provincial centres and major towns.
+- Trade routes supported movement of merchants and goods.
+- River transport was important.
+- State officials supervised commercial activities, weights and measures, and customs duties.
 
-[Ashoka the Great: From Ruthless Conqueror to Peaceful Monk - Ranjit Disha](https://images.openai.com/static-rsc-4/ZxrHi5OeAUQVtPJVhJqAi754N7n7I0uay3py2hXC8UJe9YYZ2VY_4leV_bJ7U2-bUlfwSXKIQG1bJJW5DNsR_cDvcw4mcpvKmylO-KnZaMlAcQDyZhPDWWakwMjYJ6_3vUSVfduqaBUCeeFbeWBvzBIoYJgfF9tnM6tJ63LYhm8?purpose=inline)
+## **6. Religious Conditions**
 
-[10 Mauryan Edicts That Unified Ancient India – TimeBite](https://images.openai.com/static-rsc-4/6u0AuKxoyEfQFQrJj_z3YOcCzfi2EIGPz7qIfuL4EfZMlTQqeD6q99EJr0cN02xT0IoW_hLjxwJ-_W8H-ZJHRCw7upiJngps0QZ0R1B2qlJlaCHwNou8AJgndgAhfBb3vktt_mj2MWOCeI8UissGvpBbMXoHVFtJa9K_ycpNpNI?purpose=inline)
+Mauryan India contained multiple religious traditions. The Mauryan rulers did not all follow the same religious path.
 
-[Smarthistory  –  Buddhist monasteries](https://images.openai.com/static-rsc-4/hy4W3QtMUmDRYJcaLZa_RD8Vw4Vg_RdZKraARpc5sPXjdHIiBkbX1dZEBanig_T3HBXCVkfOSnoVZ2PGw7zAiYnp93CqLdvu7zFCOsgKRbz5q_fPbAdTBy5X36o-7VfRxE0YiefQC8O94qnOjmdLTxTkTXb2zNNzls4YYPr7aog?purpose=inline)
+### **6.1 Brahmanism**
 
-9
+- Brahmanical traditions continued during the Mauryan period.
+- Vedic rituals, sacrifices and the Varna system remained important.
+- Brahmanas held religious and social influence.
+- Ashoka's inscriptions mention respect for **Brahmanas and Shramanas**.
 
-Ashoka gave importance to the welfare of both humans and animals.
+**Shramana** means a renouncer or religious seeker who follows an ascetic tradition.
 
-Important measures:
+### **6.2 Buddhism**
 
-1. Established medical facilities for humans and animals.
-2. Planted trees along roads.
-3. Constructed wells.
-4. Developed resting places for travellers.
-5. Promoted medicinal plants.
-6. Encouraged compassion towards animals.
-7. Worked towards reducing unnecessary slaughter.
-8. Promoted religious tolerance.
-9. Appointed Dhamma Mahamatras.
-10. Encouraged public welfare through administration.
+- Buddhism existed before the Mauryan Empire.
+- Ashoka became its most famous royal patron.
+- He supported the Buddhist Sangha and promoted moral conduct.
+- Buddhist tradition associates Ashoka with the **Third Buddhist Council at Pataliputra**.
+- Buddhist tradition connects Ashoka's son Mahinda and daughter Sanghamitta with the spread of Buddhism in Sri Lanka.
 
-Important: The 2nd Major Rock Edict mentions medical facilities for humans and animals and medicinal arrangements.
+**Third Buddhist Council – traditional account**
 
-## 15. Decline of the Mauryan Empire
+| Feature      | Detail                                       |
+| ------------ | -------------------------------------------- |
+| Place        | Pataliputra                                  |
+| Patron       | Ashoka                                       |
+| President    | Moggaliputta Tissa                           |
+| Main purpose | Purification and clarification of the Sangha |
+| Tradition    | Sri Lankan Theravada tradition               |
 
-[किस राजवंश ने मौर्य साम्राज्य का किया था खात्मा? सेनापति ने ही की थी अशोक के खानदान से गद्दारी - Which dynasty ended the Mauryan Empire and who betrayed Ashoka family](https://images.openai.com/static-rsc-4/QkYzI394Ht83R61VkrmNlX2htW3XJ_guRQnJGhFsbIQ3-CgX07YIvhbV5AhIse0JRMOxSiJwRTcxJlUNV9bN_ATNh5Ou58MgVTQRohKLPETR6ayxQsjc6HOa2U0e87dvITyILfdquzRUQiSpiEePblX0kLwWdF7kOPyYTNlrihU?purpose=inline)
+> **Exam Rule / Trap:** The Third Buddhist Council's details are particularly preserved in the Sri Lankan Theravada tradition. Do not present every detail as universally accepted by all Buddhist schools.
 
-[timesnowhindi.com](https://www.timesnowhindi.com/india/which-dynasty-ended-the-mauryan-empire-and-who-betrayed-ashoka-family-photo-gallery-153208626?utm_source=chatgpt.com)
+### **6.3 Jainism**
 
-- Ashoka died around 232 BCE.
-- After his death, the Mauryan Empire gradually weakened.
-- Later rulers were unable to maintain the empire's territorial unity.
-- The empire eventually came to an end around 185 BCE.
+- Jainism was an established religious tradition during the Mauryan period.
+- Jain tradition associates **Chandragupta Maurya** with Jainism.
+- **Bhadrabahu** is the teacher associated with Chandragupta in this tradition.
+- **Shravanabelagola** is connected with the traditional account of Chandragupta's final years.
+- Jainism emphasised **Ahimsa** (non-violence), asceticism and liberation.
 
-## 15.1 Causes of Decline
+### **6.4 Ajivikas**
 
-1. Weak successors after Ashoka.
-2. Division and weakening of the empire.
-3. Administrative difficulties in controlling a vast territory.
-4. Provincial revolts and political instability.
-5. Weakening of central authority.
-6. Financial and military difficulties.
+- Ajivikas were an ancient Shramana religious community.
+- They are associated with the doctrine of **Niyati**, meaning fate or determinism.
+- They believed that the course of life was governed by an impersonal principle of destiny.
+- Ashoka and his grandson Dasharatha donated caves to the Ajivikas.
+- The Barabar and Nagarjuni cave groups provide important evidence of their royal patronage.
 
-Important historical caution: The claim that Ashoka's support for Buddhism or his policies against animal sacrifice alone caused the empire's decline is not established historical fact. Several political, administrative and economic factors contributed.
+> **Exam Rule / Trap:** The Barabar caves were donated to the **Ajivikas**, not exclusively to Buddhists or Jains.
 
-## 15.2 Last Mauryan Ruler
+### **6.5 Ashoka's Religious Policy**
 
-- Last Mauryan ruler: Brihadratha.
-- He was killed by his military commander Pushyamitra Shunga around 185 BCE.
-- Pushyamitra established the Shunga dynasty.
+- Ashoka personally supported Buddhism.
+- His public Dhamma policy was broader than Buddhism.
+- He encouraged respect for different religious communities.
+- He discouraged unnecessary criticism of other sects.
+- He promoted compassion, restraint and ethical behaviour.
 
-Important
+**Religious groups mentioned in Ashokan inscriptions**
 
-&#x20;Brihadratha → Pushyamitra Shunga → Shunga dynasty.
+- Brahmanas.
+- Shramanas.
+- Different religious sects and communities.
 
-## 16. Important Sources of Mauryan History
+**Important distinction**
 
-APPSC may ask questions matching historians, books and inscriptions.
+| Personal religious association     | Public policy                                      |
+| ---------------------------------- | -------------------------------------------------- |
+| Ashoka's association with Buddhism | Dhamma for social harmony and ethical conduct      |
+| Support for Buddhist institutions  | Respect for Brahmanas and Shramanas                |
+| Buddhist religious teachings       | General moral duties applicable across communities |
 
-| Source               | Information                                           |
-| -------------------- | ----------------------------------------------------- |
-| Arthashastra         | Kautilya; administration, economy and statecraft      |
-| Indica               | Megasthenes; Mauryan society and administration       |
-| Mudrarakshasa        | Vishakhadatta; Chandragupta's rise                    |
-| Ashokan Edicts       | Ashoka's Dhamma, administration and policies          |
-| Junagadh Inscription | Sudarshana Lake and its history                       |
-| Dipavamsa            | Buddhist historical tradition                         |
-| Mahavamsa            | Buddhist historical tradition                         |
-| Parishishtaparvan    | Jain tradition concerning Chandragupta and Bhadrabahu |
+## **7. Mauryan Art and Architecture**
 
-## 17. APPSC Group 2 – Important One-Line Revision
+Mauryan art is divided broadly into **Court Art (Royal Art)** and **Popular Art (Folk Art)**. Extensive use of stone and the polished finish of many monuments are major features.&#x20;
 
-These are the points I recommend memorising before attempting PYQs.
+[image](https://www.google.com/s2/favicons?domain=https://egyankosh.ac.in\&sz=32)
 
-| Question                                              | Answer                               |
-| ----------------------------------------------------- | ------------------------------------ |
-| Who founded the Mauryan Empire?                       | Chandragupta Maurya                  |
-| Who was the last Nanda ruler?                         | Dhana Nanda                          |
-| Who was Chandragupta's political adviser?             | Chanakya                             |
-| What are Chanakya's other names?                      | Kautilya and Vishnugupta             |
-| Who wrote Arthashastra?                               | Kautilya                             |
-| Who wrote Indica?                                     | Megasthenes                          |
-| Who was the Greek ambassador to Chandragupta's court? | Megasthenes                          |
-| Who was known as Sandrokottos?                        | Chandragupta Maurya                  |
-| Who was known as Amitrochates?                        | Bindusara                            |
-| Who was known as Devanampriya Priyadarshi?            | Ashoka                               |
-| Which ruler fought the Kalinga War?                   | Ashoka                               |
-| When was the Kalinga War fought?                      | 261 BCE                              |
-| Which edict describes the Kalinga War?                | 13th Rock Edict                      |
-| Who were Dhamma Mahamatras?                           | Officers appointed to promote Dhamma |
-| Which edict mentions Dhamma Mahamatras?               | 5th Rock Edict                       |
-| Where was the Third Buddhist Council held?            | Pataliputra                          |
-| Who presided over the Third Buddhist Council?         | Moggaliputta Tissa                   |
-| Who spread Buddhism in Sri Lanka?                     | Mahinda and Sanghamitra              |
-| What was Ashoka's policy of conquest called?          | Dhamma Vijaya                        |
-| Which inscription explicitly mentions Ashoka's name?  | Maski inscription                    |
-| Who deciphered Brahmi?                                | James Prinsep                        |
-| What was the capital of the Mauryan Empire?           | Pataliputra                          |
-| Who was the head of the village?                      | Gramika                              |
-| Who was the city administrator?                       | Nagaraka                             |
-| Who was the head of the treasury?                     | Sannidhata                           |
-| Who was the chief revenue collector?                  | Samaharta                            |
-| Who was responsible for agriculture?                  | Sitadhyaksha                         |
-| Who were secret agents called?                        | Gudhapurushas                        |
-| What was the civil court called?                      | Dharmasthiya                         |
-| What was the criminal court called?                   | Kantakashodhana                      |
-| Who constructed Sudarshana Lake originally?           | Pushyagupta                          |
-| Who was the last Mauryan ruler?                       | Brihadratha                          |
-| Who founded the Shunga dynasty?                       | Pushyamitra Shunga                   |
+eGyankosh+1
 
-## 18. Important Corrections to Your Video Material
 
-I have deliberately corrected these points because memorising incorrect information can cost marks in APPSC.
 
-| Video information                                               | Correct information                                                           |
-| --------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| Mauryan Empire ended in 187 BCE                                 | Conventionally dated to 185 BCE                                               |
-| Chandragupta's mother was Mura as established fact              | Mura appears in traditional accounts; his exact parentage is uncertain        |
-| Ashoka definitely killed 99 brothers                            | Buddhist tradition reports this; historically unverified                      |
-| Ashoka built exactly 84,000 stupas                              | Traditional Buddhist account, not a verified historical count                 |
-| Ashoka banned every form of animal killing                      | His restrictions were significant but not a universal ban on all killing      |
-| Ashoka constructed all hospitals for the first time             | His edicts refer to medical arrangements for humans and animals               |
-| Ashoka abolished death penalty                                  | Incorrect; his 4th video point about abolition of death penalty is misleading |
-| Ashoka's Dhamma was Buddhism itself                             | Dhamma was a broader ethical and moral policy                                 |
-| Kalinga's king was definitely Anant Padmanabha                  | Not established by reliable contemporary evidence                             |
-| Chandragupta's marriage to Seleucus's daughter Helen is certain | A marriage alliance is reported, but details are uncertain                    |
+### **7.1 Court Art – Royal Art**
 
-## 19. What to Prioritise for APPSC Prelims
+Includes royal palaces, pillars, stupas and rock-cut caves commissioned or supported by rulers.
 
-Based on the topics in your material, I recommend this revision order:
+#### **A. Palaces and Halls**
 
-Priority 1
+[Life bid for Kumhrar - Telegraph India](https://images.openai.com/static-rsc-4/YblilXpbQ6U2pvrcxQNsW2fZvbJodpVnFHAO3dyO1a641DMC3WkGwVcMUWxMeGQZXQWtT7Ms3UNFU7ce7ssWDp-deXTL8uk5EZsJFYuYUUdbLiUKIB7oYeJzTdLl_iLQvrToLyzfhnUKoU0qvU1E3Vi8bsRh2oqi6UFxPMFPpXI?purpose=inline)
 
-Must prepare thoroughly
+[telegraphindia.com](https://www.telegraphindia.com/bihar/life-bid-for-kumhrar/cid/1376034?utm_source=chatgpt.com)
 
-- Chandragupta Maurya and Chanakya
-- Seleucus and Megasthenes
-- Bindusara
-- Ashoka and Kalinga War
-- Ashoka's inscriptions and edicts
-- Third Buddhist Council
+- **Pataliputra** was the imperial capital.
+- Greek accounts describe a magnificent royal palace.
+- The palace was associated with wooden architecture and elaborate decoration.
+- **Kumrahar** near Patna is an important archaeological site.
+- Remains of an **80-pillared hall** have been found at Kumrahar.
 
-Priority 2
+#### **B. Ashokan Pillars**
 
-Important for factual MCQs
+[බුදුන් වහන්සේ  ප්‍රථම ධර්ම දේශනය පැවැත්වූ  බරණැස  ඉසිපතනාරාමය - Lankadeepa Online](https://images.openai.com/static-rsc-4/b4ktDNUpiDAgkuPYovYC-USJC0SHkABphSqEBm_RIyyBfQfgzqWQDnssd4eofvJsBa3X6vC4S90HfT6vrwhPo_XkHphjCKmUcOsghG_ceT8QflIpflPPa8G-Xpqznhg5JR7GirfvdUU7eXHGvyB7_TPPoYM1ScCCGPywT8jUmDk?purpose=inline)
 
-- Mauryan administration
-- Provincial capitals
-- Officials and their designations
-- Spy system
-- Military committees
-- Revenue and taxation
+[lankadeepa.lk](https://www.lankadeepa.lk/Rasawitha/%E0%B6%B6%E0%B6%AF%E0%B6%B1-%E0%B7%80%E0%B7%84%E0%B6%B1%E0%B7%83-%E0%B6%B4%E0%B6%BB%E0%B6%AE%E0%B6%B8-%E0%B6%B0%E0%B6%BB%E0%B6%B8-%E0%B6%AF%E0%B7%81%E0%B6%B1%E0%B6%BA-%E0%B6%B4%E0%B7%80%E0%B6%AD%E0%B7%80-%E0%B6%B6%E0%B6%BB%E0%B6%AB%E0%B7%83-%E0%B6%89%E0%B7%83%E0%B6%B4%E0%B6%AD%E0%B6%B1%E0%B6%BB%E0%B6%B8%E0%B6%BA/57-546120?utm_source=chatgpt.com)
 
-Priority 3
+**Features**
 
-Prepare for additional coverage
+- Made from a single stone shaft in many examples.
+- Usually made of sandstone.
+- Highly polished surface.
+- Often carried Ashoka's inscriptions.
+- Some had animal capitals.
 
-- Mauryan economy and society
-- Stree Dhana
-- Jainism and Chandragupta
-- Sources of Mauryan history
-- Decline of the Mauryan Empire
+**Important examples**
 
-My recommendation: Don't spend time memorising the dramatic stories about Chanakya, Chandragupta's childhood, Bindusara's birth or Ashoka killing his brothers. Focus on historical facts, inscriptions, administration, terminology and important personalities.
+| Place                  | Important feature      |
+| ---------------------- | ---------------------- |
+| **Sarnath**            | Four-lion capital      |
+| **Rampurva**           | Bull and lion capitals |
+| **Lauriya Nandangarh** | Ashokan pillar         |
+| **Vaishali**           | Lion capital           |
+| **Sankisa**            | Elephant capital       |
 
-This consolidated material covers the major Mauryan Empire topics from your three transcripts. It is a strong revision base, but should be supplemented with APPSC previous-year questions and any syllabus-specific topics not covered in these videos.&#x20;
+**Mauryan pillars versus Achaemenian pillars**
+
+| Mauryan pillars                                    | Achaemenian Persian pillars                                   |
+| -------------------------------------------------- | ------------------------------------------------------------- |
+| Often monolithic stone shafts                      | Often constructed using multiple architectural elements       |
+| Many were erected as independent pillars           | Commonly associated with palace architecture                  |
+| Ashokan inscriptions are a major feature           | Royal inscriptions and palace decoration are important        |
+| Animal capitals include lions, bulls and elephants | Animal capitals commonly include paired animals such as bulls |
+
+> **Exam Rule / Trap:** Mauryan pillars show similarities with Persian/Achaemenian artistic traditions, but Ashokan pillars are not simply copies. Their monolithic shafts, inscriptions and independent placement are important features.
+
+#### **C. Sanchi Stupa**
+
+[Great Stupa. Sanchi, Madhya Pradesh, India](https://images.openai.com/static-rsc-4/jxjDkizkIKhS6toPJDSGkkDJrjhJhVDD22_6AAvy7W4wZpLo1VZte4X8w-vW3a1661OVif1KJprtaV3-hICq7Et-XM9nkVfgO9G4fH5jhnUi5ofo9QNYBLQlaj0yaWJNDOK7_KVapvbx-q_sSNWH0_qzX16BYkzaunfIF8Qx1zfSFNm1ZB_EGYoYx4sydibY?purpose=inline)
+
+- The original brick stupa at Sanchi is associated with Ashoka.
+- It was enlarged and developed in later periods.
+- Its gateways and many sculptural additions belong to later phases.
+
+**Parts of a Stupa**
+
+| Term                 | Simple meaning                                         |
+| -------------------- | ------------------------------------------------------ |
+| **Anda**             | Dome-shaped mound                                      |
+| **Harmika**          | Small square railing-like structure on top of the dome |
+| **Yashti**           | Central pillar rising above the dome                   |
+| **Chhatra**          | Umbrella-like discs placed above the structure         |
+| **Medhi**            | Raised circular terrace or platform around the dome    |
+| **Vedika**           | Railing surrounding the stupa                          |
+| **Torana**           | Decorative gateway                                     |
+| **Pradakshinapatha** | Path used for clockwise circumambulation               |
+
+**Memory connection**
+
+- **Anda = Dome.**
+- **Harmika = Square enclosure on top.**
+- **Yashti = Central pillar.**
+- **Chhatra = Umbrella.**
+- **Vedika = Railing.**
+- **Torana = Gateway.**
+- **Medhi = Raised terrace.**
+
+#### **D. Rock-Cut Caves**
+
+[File:Barabar caves Sudama inside.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/7xYF2e49WZl96Ci4uA93xNfk4EQY3pIzFiUMRwt_QN9aNwKtCFEBOc4ivgGArw89wafwCEQk6_NCtszQ7494_mAM_yXMdYdW893Qx0bfihja4v1h4iuxtfefW2ivpagdWY7NhGAKZKczHbXgTlNiOl6nAVMawKVR0n1RwPI_fSY?purpose=inline)
+
+[commons.wikimedia.org](https://commons.wikimedia.org/wiki/File%3ABarabar_caves_Sudama_inside.jpg?utm_source=chatgpt.com)
+
+**Barabar Hills – Bihar**
+
+- Among the earliest surviving examples of Indian rock-cut architecture.
+- Associated with Ashoka.
+- Several caves were donated to the Ajivikas.
+- Famous for highly polished interiors.
+
+**Nagarjuni Hills – Bihar**
+
+- Associated with Dasharatha Maurya.
+- Cave donations were made to the Ajivikas.
+
+**Important cave names**
+
+| Cave          | Association                            |
+| ------------- | -------------------------------------- |
+| Sudama        | Ashoka; Barabar Hills                  |
+| Karna Chaupar | Ashoka; Barabar Hills                  |
+| Visvakarma    | Ashoka; Barabar Hills                  |
+| Lomas Rishi   | Famous decorated façade; Barabar Hills |
+| Gopi          | Dasharatha; Nagarjuni Hills            |
+| Vapiyaka      | Dasharatha; Nagarjuni Hills            |
+| Vadathika     | Dasharatha; Nagarjuni Hills            |
+
+> **Exam Rule / Trap:** Ashoka is associated with Barabar caves; Dasharatha is associated with Nagarjuni caves. Both are connected with Ajivika patronage.
+
+### **7.2 Popular Art – Folk Art**
+
+#### **A. Yaksha and Yakshini Sculptures**
+
+[Gems Of Mathura Museum - Mathura School Of Art - Inditales](https://images.openai.com/static-rsc-4/1d_CXKvufs0zEhExxpYkwQid0Rx7qDJCNwSubFuKd9VQrDWuDy7hstasmooo7blWdt-TW_uxMrp_lWiQQ-qXwpvb1vAROR1BG6SGig3Xxa7bOhFd1bYUfBdRc2yxdzFXqape7tiiJFiYKMbhYKimOFR5Om8uDEV2m90YxBYg0eQ?purpose=inline)
+
+[The Impossible Museum: How India's Most 'BIMARU' State Built Its Most Advanced Cultural Institution](https://images.openai.com/static-rsc-4/6f5Hz_xjuKDZREaGrhA5I3TfLfHTQioV9Z9d8_gio6glwuJi7nadD6ZUsyxfQ1CCjnd_K_iKo-8pRUWLMyTVPgkuq7qemwcs8LbF4n4XeOmp8cn2-dfN-RJ8_UvImxEWghfvweambQlMZ-15dt9dUvoFHFqpVSsKUE4g_x6MgUs?purpose=inline)
+
+[Indian National Museum](https://images.openai.com/static-rsc-4/IuOCnqFjSSyEDryYFKc88Coh9tkIu4fAmU7RoqnMTSizUssul90Y6x5p-0mb4ye4aJjp18wu1yoiPbLgT1dwjp5__2MHbZq95pJssam7fFmSKHRxe9rxJGg62gBimwXXcbubGWwb5iGaxW9_-qUdQCjEL52alpE0aOkEbDkZeFE?purpose=inline)
+
+[File:Parkham Yaksha, Mathura, 150 BCE (back view).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/fY8DN0P-SA_vRzXPfkJ__Ga1paKndnMcpCMrFlahCfBd0sVhu7Pw61ovpI25GvEAsg-SxkIpU-jvhetfk2SMquKyDLlyLPqFJ3D5552rlQ84d5XfE1cufyTVPPopPhOUCLbympAzFGhqaLcunX5-dwb94GgEeB-1yIkhYhUm6Q0?purpose=inline)
+
+[Sunga Art : Cultural Reflections | Exotic India Art](https://images.openai.com/static-rsc-4/hRQ9dc8ohDnZOAGXakg3VXrP9IQkd5h-whQRPSB1zpUDeY2NAzK-UmdeudueL58z6tHY7J8dIIaJrXAMrkiRlD0tcIOKJlD3_FFXEbvBYOzK5lFocSHl6bOYGzjgCpTjUQkiyJIusyV3y-PWkJ_LXt_w46WUzm_7Q7pxnaIbwrg?purpose=inline)
+
+[Besnagar Yaksha and Yakshis - MAP Academy](https://images.openai.com/static-rsc-4/0nU2wu2_yYhZz2eKKHHrECJfyLiaTOOQgkzsdsJMB8C0xotRJoNu-2IqFY2g_rSaDT3bgg63sf16rvhCDMdfNkcwsm4ge803Rui_vq6xxdgBvQ-QI0DSJ-uRWzWiqBiMQxJlYPO4cumYN_1ttt31FZCx63aTL1_qaX6GSjlu2FI?purpose=inline)
+
+[File:Mudgarpani Yaksha, Mathura, 100 BCE.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/h4aLBd44HD-sccDasdjh84nKtSzE4RbVhRSyApUAOSmD-LsDFeJZERkEwFZHlI69XVIdjnihBvnmqIqPyJ500dTCZz8fXsz-nm-VM-AJcfC1cvCv4taihPNFbHM7_ROEtY-CfJjHUEGaTBO_neFnkAlIvJhUb_ADBs_zgKCQUkg?purpose=inline)
+
+[Besnagar Yaksha and Yakshis - MAP Academy](https://images.openai.com/static-rsc-4/oyVQfJTqU8MRid2gLrInHn0jRfZ8A4kSzvz4p_Id__b4JoxaRwHVYzStQ2HRTu69myE4IsQwB0kAZFgWe2gUvnX6c3z0d8FThTaIqVOhpVPYEijDqGS3iJqV7LU-MYVm4VpyMyW-T55JM07YC_hykOxEQU-rmroOLMTlT-mdfcM?purpose=inline)
+
+- **Yaksha:** Male nature spirit or guardian figure.
+- **Yakshini:** Female nature spirit or fertility-associated figure.
+- These figures were linked with popular religious beliefs and local worship.
+- Large stone sculptures often show a polished surface.
+- They are important examples of early Indian sculpture.
+
+**Didarganj Yakshi**
+
+- Found at Didarganj near Patna.
+- Famous for its polished stone surface.
+- Depicted holding a **Chauri** (fly-whisk).
+- Its exact date and classification as strictly Mauryan remain debated.
+
+#### **B. Ring Stones**
+
+- Small circular stone objects with a central hole.
+- Often decorated with carved patterns and figures.
+- Their exact function is debated.
+- They are associated with early historic material culture.
+- Do not assume every ring stone can be securely dated to the Mauryan period.
+
+#### **C. Northern Black Polished Ware (NBPW)**
+
+[Northern Black Polished Ware (7th-2nd centuries BC)](https://images.openai.com/static-rsc-4/c6VlpbLl-TEN3b_mf2v2NmiT2SiSDIK6W9FeJTGdRlsAc8eVI7pLorOEp6WoMaVCXaqB0VOU8E1UYNtcM69XOxPySfP_BfF2rIYI3jtXf8PDHMhNoUxvBhBLfnLwk8w35M5LoS1kCxvI7YS64rKNnN6yYfNvToD6VmbIgzYLxTw?purpose=inline)
+
+[ancient-buddhist-texts.net](https://ancient-buddhist-texts.net/Maps/During-Asokas-Time/Map-14-7-NBPW.htm?utm_source=chatgpt.com)
+
+**NBPW** means Northern Black Polished Ware.
+
+- Fine pottery with a shiny, polished surface.
+- Usually black or dark grey, though other shades occur.
+- Commonly associated with the Gangetic plains.
+- Important archaeological marker of urban growth and material culture.
+- It existed before the Mauryan period and continued during and after it.
+
+> **Exam Rule / Trap:** NBPW is not exclusive to the Mauryan Empire. It is associated with a broader early historic phase.
+
+## **8. Andhra Pradesh and Telangana Connections**
+
+The Mauryan Empire extended into parts of the Deccan. Ashokan inscriptions in the southern region provide evidence of Mauryan political and administrative influence.
+
+### **8.1 Important Ashokan Inscription Sites**
+
+| Site                     | Present location                 | Importance                                  |
+| ------------------------ | -------------------------------- | ------------------------------------------- |
+| **Erragudi / Yerragudi** | Kurnool district, Andhra Pradesh | Important Ashokan rock-edict site           |
+| **Rajulamandagiri**      | Kurnool region, Andhra Pradesh   | Associated with Ashokan inscriptions        |
+| **Maski**                | Raichur district, Karnataka      | Minor Rock Edict mentioning the name Ashoka |
+| **Brahmagiri**           | Karnataka                        | Ashokan Minor Rock Edicts                   |
+
+**APPSC focus**
+
+- **Erragudi:** Important Ashokan inscription site in Andhra Pradesh.
+- **Rajulamandagiri:** Important site associated with Ashokan inscriptions in the Kurnool region.
+- These inscriptions demonstrate the reach of Ashoka's Dhamma policy in the Deccan.
+
+### **8.2 Amaravati**
+
+[Book tickets to Buddhist Stupa Amaravati](https://images.openai.com/static-rsc-4/REbn3FVSm6JxbZl5Ysrr2_-hXLec2_A5KuS5TsCFdq_S3DjTICdjNiuiG5orsM__uwyqjYMdsAk2KCI2lbrwh96fuYhkmqUSyum49UElvN3S7bnNoN9CTeRKrnNgLh5IVGHuzSmF8qVFjkIr6ZYvSOrXDS5-LPz_9Bke8N04OTo?purpose=inline)
+
+[district.in](https://www.district.in/events/buddhist-stupa-amaravati-buy-tickets?utm_source=chatgpt.com)
+
+- Amaravati is an important Buddhist centre in Andhra Pradesh.
+- It became famous for its Buddhist stupa and sculptural tradition.
+- Its major artistic development belongs mainly to the **later Satavahana and post-Satavahana periods**.
+- Do not automatically attribute the surviving Amaravati sculptures to Ashoka.
+
+### **8.3 Bhattiprolu**
+
+[Exploring the Rich History of Bhattiprolu near Guntur | Incredible India](https://images.openai.com/static-rsc-4/IOUjlGS-KNXT4Nmbb14S96i7onALPmAjSZ9iRiAd9rJw-UyUqZ3cMFwZOUCESClwgXwwJEHzs9Zoac_3NY3cdd38lZj6yPZ6YLAOS2JGwv4kAuAH2Q-4tjyrJrAoB0Oqlh-WL_XLDO50bQ4XfnPgdJ1p0-Z5my6DoaiOyHZ9nIc?purpose=inline)
+
+[incredibleindia.gov.in](https://www.incredibleindia.gov.in/en/andhra-pradesh/guntur/bhattiprolu?utm_source=chatgpt.com)
+
+- Bhattiprolu is an important early Buddhist archaeological site in Andhra Pradesh.
+- It is known for a stupa and relic-related discoveries.
+- The site is particularly important for its distinctive early Brahmi inscriptional evidence.
+- Its inscriptions are associated with a regional variety of early Brahmi.
+
+### **8.4 Mauryan Influence in the Deccan**
+
+- Ashokan inscriptions demonstrate Mauryan political and ideological influence in parts of the Deccan.
+- The southern region was connected with the empire through administrative and communication networks.
+- Buddhist institutions and artistic centres developed in Andhra over a longer period.
+- Amaravati and Bhattiprolu should be studied as important Andhra Buddhist centres, not simply as Ashokan monuments.
+
+> **Exam Rule / Trap:** Ashokan inscription sites in Andhra Pradesh and later Buddhist centres such as Amaravati are different categories of evidence. Do not assume that every major Andhra Buddhist monument was built by Ashoka.
+
+## **9. APPSC Traps and Clarifications**
+
+| No. | Common confusing statement                                                 | Correct clarification                                                                                                     |
+| --- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Megasthenes wrote the *Arthashastra*.                                      | **Kautilya** is traditionally associated with the *Arthashastra*; Megasthenes wrote *Indica*.                             |
+| 2   | *Mudrarakshasa* was written during Chandragupta's reign.                   | It is a later Sanskrit political drama by **Vishakhadatta**.                                                              |
+| 3   | Megasthenes described four Varnas.                                         | He described **seven occupational groups**.                                                                               |
+| 4   | Megasthenes said slavery did not exist in any form.                        | His account differs from the *Arthashastra*, which recognises slavery and dependent labour.                               |
+| 5   | Chandragupta Maurya founded Buddhism.                                      | Buddhism existed before the Mauryan Empire.                                                                               |
+| 6   | Ashoka founded the Mauryan Empire.                                         | **Chandragupta Maurya** founded it.                                                                                       |
+| 7   | Bindusara was called Devanampiya Piyadasi.                                 | The title is associated with Ashoka.                                                                                      |
+| 8   | Ashoka's Dhamma was exactly the same as Buddhist doctrine.                 | Dhamma was a broad ethical and social policy.                                                                             |
+| 9   | Major Rock Edict XIII describes the Kalinga War.                           | Correct. It describes the suffering caused by the conquest and Ashoka's remorse.                                          |
+| 10  | Major Rock Edict XII promotes religious tolerance.                         | Correct. It encourages restraint in praising one's own sect and criticising others.                                       |
+| 11  | Major Rock Edict XI is about the Kalinga War.                              | It emphasises the gift of Dhamma.                                                                                         |
+| 12  | Rummindei is associated with the Buddha Kanakamuni.                        | Rummindei identifies Lumbini as the birthplace of Gautama Buddha.                                                         |
+| 13  | Nigali Sagar records Ashoka's visit to Lumbini.                            | It records the enlargement of the stupa of **Kanakamuni Buddha**.                                                         |
+| 14  | Maski is important because it mentions the name Ashoka.                    | Correct. Other inscriptions, including Gujarra, Nittur and Udegolam, also use the name.                                   |
+| 15  | All Ashokan inscriptions were written in Sanskrit.                         | Most were in **Prakrit**; scripts included Brahmi and Kharosthi, with Greek and Aramaic in the north-west.                |
+| 16  | Brahmi was written from right to left.                                     | Brahmi was written from left to right; Kharosthi was written from right to left.                                          |
+| 17  | Samaharta was the treasurer.                                               | Samaharta collected revenue; Sannidhata managed the treasury.                                                             |
+| 18  | Saptanga means seven ministers.                                            | It means seven elements or limbs of the state.                                                                            |
+| 19  | Sanstha spies were wandering spies.                                        | Sanstha = stationary; Sanchara = wandering.                                                                               |
+| 20  | Dharmasthiya was a criminal court.                                         | Dharmasthiya dealt mainly with civil disputes; Kantakashodhana dealt with criminal and state-protection matters.          |
+| 21  | Bhaga and Bali always mean exactly the same thing.                         | Their usage differs by source and context; Rummindei distinguishes them.                                                  |
+| 22  | Sita land was privately owned land.                                        | Sita land was crown or state-owned agricultural land.                                                                     |
+| 23  | Vishti means land revenue.                                                 | Vishti means compulsory labour or forced service.                                                                         |
+| 24  | Pranaya was an ordinary customs duty.                                      | It refers to a special or emergency contribution in the *Arthashastra*.                                                   |
+| 25  | Pana and Karshapana are names for the same specific coin in every context. | Pana is a monetary unit; Karshapana is a coin denomination.                                                               |
+| 26  | Barabar caves were donated only to Buddhists.                              | They were donated to the **Ajivikas**.                                                                                    |
+| 27  | Dasharatha donated the Barabar caves.                                      | Ashoka is associated with Barabar; Dasharatha with Nagarjuni.                                                             |
+| 28  | All Ashokan pillars were built from several stone blocks.                  | Many famous Ashokan pillars have **monolithic shafts**.                                                                   |
+| 29  | Ashokan pillars were exact copies of Achaemenian pillars.                  | Persian influence is discussed, but Mauryan pillars have distinctive features.                                            |
+| 30  | The entire Sanchi Stupa was built by Ashoka in its present form.           | The original stupa is associated with Ashoka; later rulers enlarged and decorated it.                                     |
+| 31  | Didarganj Yakshi is unquestionably Mauryan.                                | Its exact dating and classification are debated.                                                                          |
+| 32  | NBPW originated only during the Mauryan period.                            | It existed before and continued after the Mauryan period.                                                                 |
+| 33  | Amaravati's surviving sculptural tradition is entirely Mauryan.            | Its major development is associated with later periods, especially the Satavahanas and successors.                        |
+| 34  | Brihadratha founded the Shunga dynasty.                                    | Pushyamitra Shunga killed Brihadratha and established the Shunga dynasty.                                                 |
+| 35  | Ashoka's non-violence alone caused the Mauryan decline.                    | The decline had several political, administrative and economic factors; this single-cause explanation is not established. |
+
+## **10. Rapid Revision**
+
+### **10.1 Master One-Liner Revision Table**
+
+| Topic                                    | One-line fact                             |
+| ---------------------------------------- | ----------------------------------------- |
+| Mauryan Empire                           | c. 322–185 BCE                            |
+| Founder                                  | Chandragupta Maurya                       |
+| Capital                                  | Pataliputra                               |
+| Adviser                                  | Chanakya / Kautilya                       |
+| Last Nanda ruler                         | Dhana Nanda                               |
+| Greek ruler who fought Chandragupta      | Seleucus I Nicator                        |
+| Greek ambassador at Chandragupta's court | Megasthenes                               |
+| Megasthenes' book                        | *Indica*                                  |
+| Bindusara's Greek name                   | Amitrochates                              |
+| Ashoka's reign                           | c. 268–232 BCE                            |
+| Kalinga War                              | c. 261 BCE                                |
+| Edict describing Kalinga War             | Major Rock Edict XIII                     |
+| Ashoka's royal title                     | Devanampiya Piyadasi                      |
+| Inscription mentioning the name Ashoka   | Maski, among others                       |
+| Dhamma                                   | Moral and ethical code                    |
+| Dhamma officers                          | Dhamma Mahamatras                         |
+| Conquest through Dhamma                  | Dhamma-vijaya                             |
+| Major Rock Edict II                      | Medical care for humans and animals       |
+| Major Rock Edict V                       | Dhamma Mahamatras                         |
+| Major Rock Edict VII                     | Religious tolerance                       |
+| Major Rock Edict XI                      | Gift of Dhamma                            |
+| Major Rock Edict XII                     | Inter-religious respect                   |
+| Major Rock Edict XIII                    | Kalinga War and remorse                   |
+| Rummindei                                | Lumbini; Buddha's birthplace              |
+| Nigali Sagar                             | Kanakamuni Buddha's stupa                 |
+| Bhabru Edict                             | Ashoka's personal Buddhist faith          |
+| Brahmi                                   | Written left to right                     |
+| Kharosthi                                | Written right to left                     |
+| Greek and Aramaic                        | Used in some north-western inscriptions   |
+| Saptanga                                 | Seven elements of the state               |
+| Samaharta                                | Chief revenue collector                   |
+| Sannidhata                               | Treasurer                                 |
+| Sitadhyaksha                             | Superintendent of crown agriculture       |
+| Panyadhyaksha                            | Superintendent of trade and goods         |
+| Sulkadhyaksha                            | Customs and tolls                         |
+| Pautavadhyaksha                          | Weights and measures                      |
+| Rupadarshaka                             | Examines coins                            |
+| Sanstha                                  | Stationary spies                          |
+| Sanchara                                 | Wandering spies                           |
+| Dharmasthiya                             | Civil court                               |
+| Kantakashodhana                          | Criminal and state-protection court       |
+| Bhaga                                    | King's share of agricultural produce      |
+| Bali                                     | Land levy or traditional tax              |
+| Kara                                     | General tax or tribute                    |
+| Shulka                                   | Customs duty or toll                      |
+| Pranaya                                  | Special or emergency contribution         |
+| Vishti                                   | Compulsory labour                         |
+| Sita                                     | Crown land                                |
+| Shreni                                   | Guild                                     |
+| Pana                                     | Monetary unit                             |
+| Karshapana                               | Coin denomination                         |
+| Uttarapatha                              | Northern trade route                      |
+| Dakshinapatha                            | Southern trade route                      |
+| Third Buddhist Council                   | Pataliputra                               |
+| President of Third Buddhist Council      | Moggaliputta Tissa                        |
+| Chandragupta's Jain teacher              | Bhadrabahu                                |
+| Chandragupta's traditional final place   | Shravanabelagola                          |
+| Ajivika caves                            | Barabar and Nagarjuni                     |
+| Barabar caves                            | Ashoka                                    |
+| Nagarjuni caves                          | Dasharatha                                |
+| Sarnath capital                          | Four lions                                |
+| National Emblem                          | Based on Sarnath Lion Capital             |
+| Great Stupa                              | Sanchi                                    |
+| Anda                                     | Stupa dome                                |
+| Harmika                                  | Square structure above the dome           |
+| Vedika                                   | Railing                                   |
+| Medhi                                    | Raised terrace                            |
+| Torana                                   | Gateway                                   |
+| Yaksha                                   | Male nature spirit                        |
+| Yakshini                                 | Female nature spirit                      |
+| Didarganj Yakshi                         | Famous polished sculpture; dating debated |
+| NBPW                                     | Northern Black Polished Ware              |
+| Last Mauryan ruler                       | Brihadratha                               |
+| Founder of Shunga dynasty                | Pushyamitra Shunga                        |
+| End of Mauryan dynasty                   | c. 185 BCE                                |
+| AP Ashokan inscription site              | Erragudi / Yerragudi                      |
+| Another AP inscription site              | Rajulamandagiri                           |
+| Andhra Buddhist centre                   | Amaravati                                 |
+| Early Buddhist site in AP                | Bhattiprolu                               |
+
+### **10.2 True / False Statement Trap Check**
+
+| No. | Statement                                                                                      | Answer & Explanation                                                                 |
+| --- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| 1   | Chandragupta Maurya founded the Mauryan Empire.                                                | **True** – He overthrew the Nandas and established the dynasty.                      |
+| 2   | Megasthenes wrote the *Arthashastra*.                                                          | **False** – Kautilya is traditionally associated with it.                            |
+| 3   | Megasthenes visited Chandragupta's court.                                                      | **True** – He was sent by Seleucus I.                                                |
+| 4   | Megasthenes described seven occupational groups.                                               | **True** – These are not the four Varnas.                                            |
+| 5   | Bindusara was also known as Amitrochates.                                                      | **True** – This name appears in Greek accounts.                                      |
+| 6   | Major Rock Edict XIII describes the Kalinga War.                                               | **True** – It records the suffering and Ashoka's remorse.                            |
+| 7   | Major Rock Edict XI emphasises Dhamma as a gift.                                               | **True** – It praises the gift of Dhamma.                                            |
+| 8   | Major Rock Edict XII promotes respect among religious sects.                                   | **True** – It discourages sectarian criticism.                                       |
+| 9   | Rummindei identifies Lumbini as the Buddha's birthplace.                                       | **True** – It also records a tax concession.                                         |
+| 10  | Nigali Sagar records the enlargement of Kanakamuni's stupa.                                    | **True** – It refers to the previous Buddha Kanakamuni.                              |
+| 11  | Maski is important for mentioning Ashoka by name.                                              | **True** – Other inscriptions also use the name.                                     |
+| 12  | All Ashokan inscriptions are in Brahmi.                                                        | **False** – Kharosthi, Greek and Aramaic are also found.                             |
+| 13  | Kharosthi was written from left to right.                                                      | **False** – It was written from right to left.                                       |
+| 14  | Saptanga theory contains seven elements of the state.                                          | **True** – Swami, Amatya, Janapada, Durga, Kosha, Danda and Mitra.                   |
+| 15  | Samaharta was responsible for the treasury.                                                    | **False** – Sannidhata managed the treasury.                                         |
+| 16  | Sitadhyaksha supervised crown agricultural lands.                                              | **True** – Sita means state-owned agricultural land.                                 |
+| 17  | Vishti means compulsory labour.                                                                | **True** – It refers to forced service.                                              |
+| 18  | Shreni means an occupational guild.                                                            | **True** – Guilds organised artisans and merchants.                                  |
+| 19  | Sanstha refers to wandering spies.                                                             | **False** – Sanstha means stationary spies.                                          |
+| 20  | Sanchara refers to wandering spies.                                                            | **True** – They moved from place to place.                                           |
+| 21  | Dharmasthiya dealt mainly with civil disputes.                                                 | **True** – Kantakashodhana dealt with criminal and state-protection matters.         |
+| 22  | Megasthenes denied slavery while the *Arthashastra* discusses it.                              | **True** – Their accounts differ; interpret them carefully.                          |
+| 23  | Ashoka's Dhamma was a separate new religion.                                                   | **False** – It was a broad ethical policy.                                           |
+| 24  | Ashoka donated Barabar caves to the Ajivikas.                                                  | **True** – The caves are important evidence of Ajivika patronage.                    |
+| 25  | Dasharatha is associated with the Nagarjuni caves.                                             | **True** – He continued Ajivika cave patronage.                                      |
+| 26  | The Sarnath Lion Capital is the basis of India's National Emblem.                              | **True** – It was adopted on 26 January 1950.                                        |
+| 27  | The entire Sanchi Stupa in its present form was built by Ashoka.                               | **False** – The original structure is associated with him; later additions followed. |
+| 28  | NBPW is exclusive to the Mauryan period.                                                       | **False** – It belongs to a broader early historic phase.                            |
+| 29  | Amaravati's major sculptural development is associated with the Satavahanas and later periods. | **True** – It should not be treated as exclusively Mauryan.                          |
+| 30  | Brihadratha was the last Mauryan ruler.                                                        | **True** – Pushyamitra Shunga killed him around 185 BCE.                             |
+| 31  | Pushyamitra Shunga established the Shunga dynasty.                                             | **True** – He succeeded the last Mauryan ruler.                                      |
+| 32  | Ashoka's non-violence alone caused the Mauryan Empire's decline.                               | **False** – The decline had multiple causes, and this single-cause claim is debated. |
+| 33  | Erragudi is an Ashokan inscription site in Andhra Pradesh.                                     | **True** – It is an important AP epigraphic site.                                    |
+| 34  | Bhattiprolu is famous for early Buddhist archaeological remains.                               | **True** – It is also important for its early inscriptional evidence.                |
+| 35  | The surviving Amaravati sculptural tradition is entirely from Ashoka's reign.                  | **False** – Its major development belongs to later periods.                          |
+
+### **Sources for factual cross-checking**
+
+- [IGNOU – Mauryan Art](https://egyankosh.ac.in/bitstream/123456789/115663/3/Unit-9.pdf?utm_source=chatgpt.com#page=20) – Court art, folk art, pillars, caves and sculpture.
+- [Indian inscriptions – Ashokan edicts and scripts](https://ignca.gov.in/Asi_data/17904.pdf?utm_source=chatgpt.com#page=212) – Distribution of rock, pillar and cave inscriptions.
+- [Oxford Academic – Ashoka](https://academic.oup.com/edited-volume/61673/chapter-abstract/548508445?utm_source=chatgpt.com) – Ashoka's reign, inscriptions and languages.
+- [Himachal Pradesh University – Ancient Indian History](https://hpuniv.ac.in/hpuniv/upload/uploadfiles/files/History%20101%20%28E%29.pdf?utm_source=chatgpt.com#page=184) – Mauryan agriculture and economic conditions.
+- [IGNCA – Bali and Bhaga](https://ignca.gov.in/Asi_data/48173.pdf?utm_source=chatgpt.com#page=28) – Distinction between land revenue terms and the Rummindei inscription.
