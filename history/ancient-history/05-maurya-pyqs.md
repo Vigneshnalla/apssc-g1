@@ -1422,7 +1422,8 @@ The major subjects include:
 
 **APPSC point:** Arthashastra = 15 Adhikaranas.
 
-### **59. Which Sri Lankan historical chronicles help in reconstructing Mauryan history?**
+### **59. 59. Which text is considered the Ceylonese (Sri Lankan) chronicle
+that helps in reconstructing Mauryan history?**
 
 A) Mahavamsa\
 B) Dipavamsa\
@@ -1564,13 +1565,11 @@ D) Neither 1 nor 2
 
 **APPSC fact check:** The teacher’s explanation says 150 chapters, but the question’s first statement says 180 chapters. Therefore, statement 1 is incorrect as worded. Do not confuse **180 sections** with **150 chapters**.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://ddceutkal.ac.in\&sz=32)
-
-DDCE Utkal University+1
 
 
-
-### **2. According to Megasthenes, which officials were responsible for measuring land and inspecting irrigation channels?**
+### **2. 2. Which of the following Mauryan officials was responsible for the
+measurement of land and inspection of irrigation channels as per
+Megasthenes?**
 
 A) Rajukas\
 B) Agronomoi\
@@ -1597,7 +1596,8 @@ D) Sannidhatas
 
 **APPSC trap:** Agronomoi is a term used by Megasthenes. It is not the same as the Sanskrit administrative title Rajuka.
 
-### **3. According to the Junagadh inscription of Rudradaman, who constructed the Sudarshana Lake during Chandragupta Maurya’s reign?**
+### **3. 3. The Junagarh Rock Inscription provides information about the construction
+of the Sudarshana Lake by which Mauryan provincial governor?**
 
 A) Tushaspha\
 B) Rajuka\
@@ -1625,15 +1625,13 @@ D) Pushyagupta
 
 ### **4. Consider the following statements about Ashoka’s Dhamma:**
 
-1. It was a new religion established by Ashoka in place of Buddhism.
-2. It stressed respect for elders and non-violence towards animals.
+1. It was a new religion established by Ashoka to replace Buddhism.
+
+2. It emphasized respect for elders and non-violence towards animals.
 
 Which of the statements given above is/are correct?
 
-A) Only 1\
-B) Only 2\
-C) Both 1 and 2\
-D) Neither 1 nor 2
+
 
 **Answer: B) Only 2**
 
@@ -1718,7 +1716,8 @@ D) Brihadratha
 
 **Remember:** Chandragupta → Bindusara → Ashoka.
 
-### **8. The famous Dharma Chakra, which forms part of India’s National Emblem, is associated with which Ashokan pillar?**
+### **8. Which Ashokan pillar inscription features the famous 'Wheel of Law'
+harmachakra) that is now part of the National Emblem of India?**
 
 A) Vaishali Pillar\
 B) Rampurva Pillar\
@@ -1830,7 +1829,8 @@ D) Major Rock Edict XII
 
 **APPSC fact check:** Avoid writing that Ashoka immediately prohibited every form of animal killing throughout the empire. The edict describes restrictions and reductions; the exact scope should not be overstated.
 
-### **13. Which Greek ruler sent Megasthenes as an ambassador to the court of Chandragupta Maurya?**
+### **13. Which Greek king sent Megasthenes as an ambassador to the court of
+Chandragupta Maurya after signing a treaty?**
 
 A) Antiochus I\
 B) Ptolemy II\
@@ -1854,23 +1854,19 @@ D) Antigonus
 | Megasthenes      | Greek ambassador; author of *Indica*                |
 | Deimachus        | Ambassador at Bindusara’s court                     |
 
-### **14. Which term is mentioned in the Arthashastra for a category of female agents or women employed in intelligence work?**
 
-A) Samstha\
-B) Parivrajika\
-C) Sansthanika\
+14. What was the name of the special spies (female spies) mentioned in Kautilya's Arthashastra who were employed in the intelligence system?
+
+A) Samstha
+B) Parivrajika
+C) Sansthanika
 D) Rajuka
+Answer: B) Parivrajika
+Explanation:
+• Parivrajika (Correct): In Book 1, Chapter 12 of the Arthashastra, Kautilya specifically describes Parivrajika (wandering female ascetics, often impoverished widows) as key female secret agents under the roaming spy network (Sanchara). Because of their religious status, they had unrestricted access to royal harems and high-ranking officials' homes to gather intelligence.
+• Samstha & Sansthanika: Refer to stationary spies posted permanently in one location to monitor local activities.
+• Rajuka: Refers to a district-level land surveyor and magistrate with judicial powers, not a spy.
 
-**Answer: B) Parivrajika**
-
-**Explanation:**
-
-- The *Arthashastra* describes an organised intelligence system.
-- It refers to different categories of secret agents.
-- **Parivrajika** is associated with women who worked as agents, often using the appearance or role of a wandering religious woman.
-- The terms **Samstha** and **Sanchara** are used in discussions of stationary and roaming spies.
-
-**Important correction:** The transcript gives “Vishakanya” as the answer. That is not a safe or reliable general answer to this question. *Vishakanya* is a figure in traditional accounts, but **Parivrajika** is the more relevant term for a female agent in the Arthashastra context.
 
 ### **15. Which Ashokan inscription records the reduction of land revenue at Lumbini to one-eighth of the produce?**
 
@@ -1900,38 +1896,49 @@ D) Topra Pillar Inscription
 
 ## **Part 2: Questions 16–30**
 
-### **16. Match the Mauryan provincial regions with their respective capitals.**
 
-| Region           | Capital        |
-| ---------------- | -------------- |
-| 1. Uttarapatha   | a. Taxila      |
-| 2. Avantirashtra | b. Ujjain      |
-| 3. Kalinga       | c. Tosali      |
-| 4. Dakshinapatha | d. Suvarnagiri |
-| 5. Prachya       | e. Pataliputra |
 
-A) 1-a, 2-b, 3-c, 4-d, 5-e\
-B) 1-b, 2-a, 3-d, 4-c, 5-e\
-C) 1-a, 2-c, 3-b, 4-e, 5-d\
-D) 1-e, 2-b, 3-c, 4-d, 5-a
+Here is the cleaned-up, formatted version of Question 16 with standardized spelling, proper table alignment, and clear answer choices:
 
-**Answer: A) 1-a, 2-b, 3-c, 4-d, 5-e**
+16. Match the Mauryan provincial regions with their respective capitals.
 
-**Explanation:**
 
-The Mauryan Empire was divided into major administrative regions. Important provincial centres included:
+Region	Capital
+1. Uttarapatha
+	a. Tosali
+2. Avantirashtra
+	b. Taxila
+3. Kalinga
+	c. Ujjain
+4. Dakshinapatha
+	d. Suvarnagiri
 
-| Region        | Direction / Area       | Capital     |
-| ------------- | ---------------------- | ----------- |
-| Uttarapatha   | North-west             | Taxila      |
-| Avantirashtra | West                   | Ujjain      |
-| Kalinga       | East                   | Tosali      |
-| Dakshinapatha | South                  | Suvarnagiri |
-| Prachya       | Central/eastern region | Pataliputra |
+A) 1-a, 2-b, 3-c, 4-d
+B) 1-b, 2-c, 3-a, 4-d
+C) 1-d, 2-c, 3-a, 4-b
+D) 1-b, 2-a, 3-c, 4-d
+Answer: B) 1-b, 2-c, 3-a, 4-d
+Explanation:
+During Ashoka’s reign, the Mauryan Empire was divided into five major administrative provinces (Chakras), each governed by a royal prince (Kumara or Aryaputra):
 
-**APPSC trap:** Remember the capital-region pairs. Suvarnagiri is associated with the southern province, not Kalinga.
+Province / Region	Geographical Area	Capital
+Uttarapatha
+	North-West	Taxila
+Avantirashtra
+	West	Ujjain
+Kalinga
+	East (added by Ashoka)	Tosali
+Dakshinapatha
+	South	Suvarnagiri (in modern-day Kurnool district, Andhra Pradesh)
+Prachya / Magadha
+	Central / Eastern Core	Pataliputra (Imperial Capital)
 
-### **17. According to Jain tradition, which Mauryan ruler gave up his throne and spent his final days at Shravanabelagola?**
+Exam Trap: Examiners often swap Tosali (Kalinga/East) and Suvarnagiri (Dakshinapatha/South). Remember Suvarna (gold) points to the gold-bearing regions of the Deccan/South.
+Please share the next question from your notes whenever you're ready!
+
+
+### **17. 17. According to Jain tradition, which Mauryan emperor abdicated his throne
+and starved himself to death (Sallakhana) at Shravanabelagola??**
 
 A) Bindusara\
 B) Ashoka\
@@ -1958,12 +1965,15 @@ D) Chandragupta Maurya
 
 **Fact check:** This account is based mainly on Jain tradition. Do not present every detail of the story as independently established historical fact.
 
-### **18. Which of the following statements about Mauryan courts is correct?**
+### **18. Which of the following is CORRECT regarding the 'Dharmasthiya' and
+'Kantakasodhana' courts in the Mauryan period?**
 
-A) Dharmasthiya dealt with criminal cases; Kantakashodhana dealt with civil cases.\
-B) Dharmasthiya dealt with civil cases; Kantakashodhana dealt with criminal cases.\
-C) Both dealt only with religious matters.\
-D) Both dealt only with revenue disputes.
+A) Dharmasthiya was Criminal Court; Kantakasodhana was Civil Court /
+
+B) Dharmasthiya was Civil Court; Kantakasodhana was Criminal Court
+
+C) Both were Revenue Courts /Bo se
+D) Both were Military Courts / B0 Os sev
 
 **Answer: B) Dharmasthiya dealt with civil cases; Kantakashodhana dealt with criminal cases.**
 
@@ -1981,7 +1991,9 @@ According to Kautilya’s *Arthashastra*, two important types of courts were:
 - **Dharmasthiya = Civil disputes**
 - **Kantakashodhana = Criminal matters**
 
-### **19. Which Ashokan inscription mentions Greek rulers such as Antiochus, Ptolemy, Antigonus, Magas and Alexander?**
+### **19. Which Ashokan inscription specifically mentions the names of
+contemporary Hellenistic (Greek) kings such as Antiochus II, Ptolemy II
+Philadelphus, Antigonus, Magas, and Alexander?r?**
 
 A) Major Rock Edict II\
 B) Major Rock Edict V\
@@ -2060,11 +2072,15 @@ According to Kautilya’s *Arthashastra*:
 | Sulkadhyaksha    | Customs and tolls    |
 | Lakshanadhyaksha | Coinage and mint     |
 
-### **22. At which place was Ashoka’s bilingual inscription found in Greek and Aramaic?**
+22. Ashoka's inscription at which of the following sites uses the Aramaic and
+Greek scripts, proving the multilingual nature of his empire?
+மலல்ல லனக எகச லஸ்லன் நசல் ரசலல்,
 
-A) Sarnath\
-B) Dhauli\
-C) Kandahar\
+A) Shahbazgarhi / 22538
+B) Mansehra / 50Las
+C) Kandahar (Shar-i-Kuna) / s5 (5-2-0)
+
+
 D) Sanchi
 
 **Answer: C) Kandahar**
@@ -2092,7 +2108,7 @@ B) Rajuka\
 C) Samaharta\
 D) Nagarika
 
-**Answer: D) Nagarika**
+**Answer: D) Nagaraka**
 
 **Explanation:**
 
@@ -2133,7 +2149,8 @@ D) Land granted to merchants
 | Bhaga        | King’s share of agricultural produce        |
 | Bali         | Traditional offering or tax                 |
 
-### **25. The Barabar Caves in Bihar were donated by Ashoka and his grandson Dasharatha to which religious sect?**
+### **25. 25. Rock-cut Barabar Caves in Bihar were donated by Ashoka and his grandson
+Dasharatha to the followers of which religious sect??**
 
 A) Ajivikas\
 B) Buddhists\
@@ -2243,11 +2260,12 @@ siva.sh
 
 
 
-### **29. Which item did Bindusara request from Antiochus I but was unable to obtain?**
+### **29. Which of the following Hellenistic items was explicitly requested by
+Bindusara from Antiochus I, but was REFUSED on legal grounds?**
 
 A) Sweet wine\
 B) Dried figs\
-C) A Greek philosopher\
+C) A Sophist/Philosopher
 D) Horses
 
 **Answer: C) A Greek philosopher**
@@ -2363,7 +2381,8 @@ D) Major Rock Edict XIII
 
 **Remember:** Major Rock Edict V = Dhamma Mahamatras.
 
-### **34. Which officer worked under the Rajuka in the Mauryan administrative system and performed administrative duties?**
+### **34. 34. In the Mauryan provincial system, who was the immediate subordinate
+officer under the Rajuka in rural revenue and judicial administration??**
 
 A) Yukta\
 B) Nagarika\

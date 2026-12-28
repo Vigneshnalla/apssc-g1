@@ -337,9 +337,9 @@ According to a Greek account:
 
 | Inscription                | Place                | Content / importance                                                                           |
 | -------------------------- | -------------------- | ---------------------------------------------------------------------------------------------- |
-| **Rummindei**              | Lumbini, Nepal       | Identifies Buddha's birthplace; village tax concession                                         |
-| **Nigali Sagar**           | Nepal                | Ashoka enlarged the stupa of Buddha Kanakamuni                                                 |
-| **Bhabru / Bairat**        | Rajasthan            | Ashoka expresses personal respect for Buddha, Dhamma and Sangha; recommends Buddhist teachings |
+| **Rummindei**              | Lumbini, Nepal       | Identifies the Buddha's birthplace; records Ashoka's visit, exemption from **Bali**, and reduction of **Bhaga** to one-eighth |
+| **Nigali Sagar**           | Nepal                | Records Ashoka's enlargement of the stupa of Kanakamuni Buddha (also called Kanakamana / Konakamana) |
+| **Bhabru / Bairat**        | Rajasthan            | Expresses Ashoka's personal faith in Buddhism and recommends selected teachings for monks, nuns and lay followers |
 | **Major Pillar Edict I**   | Various pillar sites | Moral conduct and administration                                                               |
 | **Major Pillar Edict II**  | Various pillar sites | Dhamma and moral duties                                                                        |
 | **Major Pillar Edict III** | Various pillar sites | Self-control, purity and gratitude                                                             |
@@ -347,24 +347,6 @@ According to a Greek account:
 | **Major Pillar Edict V**   | Various pillar sites | Animals protected and restrictions on killing                                                  |
 | **Major Pillar Edict VI**  | Various pillar sites | Public welfare and the king's concern for subjects                                             |
 | **Major Pillar Edict VII** | Various pillar sites | Dhamma, religious tolerance and welfare measures                                               |
-
-**Rummindei Pillar Inscription**
-
-- Located at **Lumbini**, the birthplace of Gautama Buddha.
-- Ashoka visited Lumbini.
-- The village was exempted from **Bali**.
-- The land revenue share was reduced to **one-eighth**.
-
-**Nigali Sagar Pillar Inscription**
-
-- Refers to **Kanakamuni Buddha** (also written Kanakamana or Konakamana).
-- Records Ashoka's enlargement of the stupa associated with this Buddha.
-- It is an important early inscriptional reference to a stupa.
-
-**Bhabru / Bairat Edict**
-
-- Expresses Ashoka's personal faith in Buddhism.
-- Recommends selected Buddhist teachings for monks, nuns and lay followers.
 
 ### **3.5 Inscriptions Containing the Name Ashoka**
 
@@ -1118,7 +1100,8 @@ The Mauryan Empire extended into parts of the Deccan. Ashokan inscriptions in th
 
 - **Erragudi:** Important Ashokan inscription site in Andhra Pradesh.
 - **Rajulamandagiri:** Another important Ashokan inscription site in the Kurnool region.
-- Both provide evidence of Ashoka's influence in the Deccan.
+- The Erragudi and Rajulamandagiri inscriptions provide evidence of Ashoka's influence in the Deccan.
+- **Suvarnagiri:** Southern provincial centre, often identified with **Jonnagiri** near Erragudi in Kurnool district; **Kanakagiri** is an alternative scholarly identification.
 
 ### **8.2 Amaravati**
 
