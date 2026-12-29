@@ -17,21 +17,19 @@
 | **Bindusara**           | c. 297–273 BCE      | Son of Chandragupta; titled **Amitraghata**; Greek form **Amitrochates**                             |
 | **Ashoka**              | c. 268–232 BCE      | Conquered Kalinga; issued inscriptions; promoted Dhamma and supported Buddhism                       |
 | **Dasharatha**          | After Ashoka        | Donated caves to Ajivikas at Nagarjuni                                                               |
-| **Samprati**            | Later Mauryan ruler | Traditionally associated with Jainism                                                                |
+| **Samprati** | Later Mauryan ruler | Ashoka's grandson; converted to **Jainism** under monk **Suhastin**; called **"Jain Ashoka"** in Jain texts (*Parishishtaparvan written by the Jain scholar Hemachandra.*) for building Jain temples and sending missionaries to South India. |
 | **Brihadratha**         | Until c. 185 BCE    | Last Mauryan ruler; killed by Pushyamitra Shunga                                                     |
 
 > **Exam Rule / Trap:** Chandragupta founded the Mauryan Empire. Ashoka expanded and consolidated it; he did not found it. Ashoka's coronation is commonly dated to around 269 BCE, several years after his accession.
 
 ## **1. Sources and Literature**
 
-Mauryan history is reconstructed through **literary sources, foreign accounts, inscriptions, coins and archaeological remains**.
-
 ### **1.1 Literary Sources**
 
 | Text                  | Author / tradition                                          | Language             | Main subject and importance                                                                                           |
 | --------------------- | ----------------------------------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | **Arthashastra**      | Kautilya / Chanakya / Vishnugupta (traditional attribution) | Sanskrit             | Statecraft, administration, taxation, economy, law, espionage, diplomacy and military organisation                    |
-| **Mudrarakshasa**     | Vishakhadatta                                               | Sanskrit             | Political drama about Chandragupta's rise, Chanakya's strategy and the fall of Nanda rule                             |
+| **Mudrarakshasa**     | Vishakhadatta                                               | Sanskrit             | Political drama about Chandragupta's rise, Chanakya's strategy and the fall of Nanda rule  [Before 322 BCE: Nanda Dynasty (Last King: Dhana Nanda; Chief Minister: Rakshasa).]                           |
 | **Ashokavadana**      | Buddhist tradition; compiler unknown                        | Sanskrit             | Buddhist legends about Ashoka, his conversion and patronage                                                           |
 | **Divyavadana**       | Buddhist narrative collection; compiler unknown             | Sanskrit             | Buddhist stories, including the Ashoka–Upagupta tradition                                                             |
 | **Dipavamsa**         | Sri Lankan Buddhist tradition                               | Pali                 | Early Sri Lankan Buddhist chronicle; Ashoka, Buddhist missions and spread of Buddhism                                 |
@@ -66,15 +64,6 @@ Mauryan history is reconstructed through **literary sources, foreign accounts, i
 | **Trayi**      | Knowledge of the three Vedas                                   |
 | **Varta**      | Agriculture, cattle-rearing and trade                          |
 | **Dandaniti**  | Science of government, law, punishment and political authority |
-
-**Important connections**
-
-- **Anvikshiki** = Philosophy and reasoning.
-- **Trayi** = Vedic knowledge.
-- **Varta** = Economic activities.
-- **Dandaniti** = Governance and punishment.
-
-> **Exam Rule / Trap:** The *Arthashastra* has **15 books, 150 chapters and 180 sections**. Do not write 180 chapters. Its surviving text developed through compilation over time, so every passage should not be treated as a direct description of Mauryan practice.
 
 ### **1.3 Important Buddhist Text Connections**
 
@@ -129,12 +118,6 @@ According to a Greek account:
 - Antiochus reportedly sent the wine and figs.
 - He did not send the philosopher, reportedly because Greek law did not permit the sale of philosophers.
 
-> **Exam Rule / Trap:**
->
-> - **Megasthenes – Chandragupta.**
-> - **Deimachus – Bindusara.**
-> - **Dionysius – traditionally associated with Ashoka.**
-
 ### **1.5 Archaeological and Epigraphic Sources**
 
 | Source                       | Important examples                    | Historical importance                                                 |
@@ -177,14 +160,13 @@ According to a Greek account:
 - Seleucus received **500 war elephants**, according to classical accounts.
 - **Megasthenes** visited Chandragupta's court as Seleucus' ambassador.
 - Jain tradition associates Chandragupta with the teacher **Bhadrabahu**.
-- Jain tradition connects his final years with **Shravanabelagola** in Karnataka.
-- Jain tradition also associates him with **Sallekhana**, a final religious vow of renunciation.
+- * **Jain Tradition & Final Years:** Later Jain texts (like Hemachandra's *Parishishtaparvan*) record that **Chandragupta Maurya** abdicated his throne after a 12-year famine in Magadha, accepted Jainism under the monk **Bhadrabahu**, migrated to **Shravanabelagola** (Karnataka), and ended his life through **Sallekhana** (ritual fasting unto death).
 
 **Important matching**
 
 | Person              | Association                                                    |
 | ------------------- | -------------------------------------------------------------- |
-| Chandragupta Maurya | Founder of Mauryan Empire; Jain tradition and Shravanabelagola |
+| Chandragupta Maurya | Founder of the Mauryan Empire; Jain tradition and Shravanabelagola |
 | Chanakya            | Adviser to Chandragupta                                        |
 | Seleucus I Nicator  | Hellenistic ruler who made an agreement with Chandragupta      |
 | Megasthenes         | Greek ambassador at Chandragupta's court                       |
@@ -201,59 +183,46 @@ According to a Greek account:
 - **Deimachus**, sent by Antiochus I, is associated with his court.
 - Traditionally associated with expansion or consolidation of Mauryan power in the Deccan.
 
-**Important matching**
-
-| Person / title | Association                            |
-| -------------- | -------------------------------------- |
-| Bindusara      | Amitraghata                            |
-| Amitrochates   | Greek form associated with Amitraghata |
-| Deimachus      | Greek ambassador at Bindusara's court  |
-| Antiochus I    | Sent Deimachus                         |
 
 ### **2.4 Ashoka (c. 268–232 BCE)**
 
-- Son of Bindusara.
-- One of the most influential Mauryan rulers.
-- Issued inscriptions across different regions of his empire.
+
+* **Accession & Coronation:** Son of Bindusara and **Subhadrangi**; seized the throne around **c. 273 BCE** (traditionally after a succession struggle) and held his formal coronation in **c. 269 BCE**.
+* **Titles:** Known in inscriptions as **Devanampiya Piyadasi** (*Beloved of the Gods, of gracious appearance*), and explicitly named **Ashoka** in **Maski, Gujarra, Nittur, and Udegolam** edicts.
+
 - Promoted Dhamma and supported Buddhism.
-- His reign is especially important for the study of inscriptions, administration, religion and art.
+
 
 **Kalinga War (c. 261 BCE)**
 
-- Kalinga was conquered by Ashoka.
-- Kalinga roughly corresponds to parts of present-day Odisha and adjoining regions.
-- The war caused extensive suffering.
-- **Major Rock Edict XIII** describes the human cost of the conquest.
-- Ashoka expressed remorse and emphasised **Dhamma-vijaya**, or conquest through Dhamma.
-- Kalinga later became independent after the decline of Mauryan power.
-- **Kharavela**, a later ruler of the Mahameghavahana/Chedi line, is known from the **Hathigumpha inscription**.
+* **Event & Year:** Fought in **c. 261 BCE** (8th year after Ashoka's coronation); Ashoka conquered **Kalinga** (coastal Odisha and northern Andhra) and made **Tosali** its provincial capital.
+* **Primary Source & Shift:** **Major Rock Edict XIII** records the war's massive casualties (100,000 killed, 150,000 deported) and Ashoka's remorse, marking his shift from **Bheri-ghosha** (war drums / military conquest) to **Dhamma-vijaya / Dhamma-ghosha** (conquest through Dhamma).
+* **Later Independence:** Kalinga regained independence after Mauryan decline under **Kharavela** of the **Mahameghavahana (Chedi) dynasty**, recorded in the **Hathigumpha inscription** (Udayagiri, Odisha).
 
-> **Exam Rule / Trap:** The Hathigumpha inscription is associated with **Kharavela**, not Ashoka. Ashoka was the Mauryan ruler who conquered Kalinga.
+> **Exam Rule / Trap:** **Ashoka** conquered Kalinga (recorded in **Major Rock Edict XIII**); **Kharavela** issued the **Hathigumpha inscription**—do not mix them up.
 
-### **2.5 Later Mauryas**
 
-- Ashoka's successors could not maintain the empire's earlier strength.
-- The empire gradually fragmented.
-- Regional powers became increasingly independent.
-- **Dasharatha** is associated with donations of caves to Ajivikas.
-- **Samprati** is traditionally associated with Jainism.
-- **Brihadratha** was the last Mauryan ruler.
-- **Pushyamitra Shunga**, Brihadratha's commander, killed him around 185 BCE and established the Shunga dynasty.
+### **2.5 Later Mauryas (c. 232–185 BCE)**
 
-### **2.6 Sudarshana Lake**
+* **Dasharatha (Grandson of Ashoka):** Used the title **Devanampiya** and donated rock-cut caves at **Nagarjuni Hills** (Bihar) to the **Ajivikas**.
+* **Samprati (Grandson of Ashoka):** Converted to **Jainism** under the monk **Suhastin** and is celebrated in Jain texts (*Parishishtaparvan*) as the **"Jain Ashoka"** for building thousands of Jain temples and sending missionaries to South India.
+* **Brihadratha (Last Mauryan Ruler):** Assassinated around **c. 185 BCE** during a military parade by his Brahmin commander-in-chief **Pushyamitra Shunga**, who established the **Shunga Dynasty**.
 
-| Person           | Association                                                       |
-| ---------------- | ----------------------------------------------------------------- |
-| **Pushyagupta**  | Constructed Sudarshana Lake during Chandragupta Maurya's reign    |
-| **Tushaspha**    | Associated with additional irrigation works during Ashoka's reign |
-| **Rudradaman I** | Junagadh inscription records the history of the lake              |
 
-- **Sudarshana Lake** was constructed during Chandragupta Maurya's reign.
-- **Pushyagupta**, a provincial governor under Chandragupta, constructed it.
-- During Ashoka's reign, **Tushaspha** made additional arrangements, including canals.
-- The history of the lake is recorded in the **Junagadh inscription of Rudradaman I**.
+### **2.6 Sudarshana Lake (Girnar / Junagadh, Gujarat)**
 
-> **Exam Rule / Trap:** Pushyagupta = construction of Sudarshana Lake; Tushaspha = later irrigation works. Do not interchange them.
+* **Primary Source:** **Junagadh Rock Inscription of Rudradaman I** (c. 150 CE — earliest long inscription in chaste Sanskrit).
+he history of the lake is recorded in the Junagadh inscription of Rudradaman I.
+
+| Ruler / Dynasty | Governor / Official | Contribution to Sudarshana Lake |
+| :--- | :--- | :--- |
+| **Chandragupta Maurya** *(Maurya)* | **Pushyagupta** *(Vaishya governor)* | **Originally constructed** the artificial reservoir across the Suvarnasikata and Palashini rivers. |
+| **Ashoka** *(Maurya)* | **Tushaspha** *(Yavana / Greek governor)* | Added **irrigation canals** (*pranali*) to the lake. |
+| **Rudradaman I** *(Saka Kshatrapa)* | **Suvisakha** *(Parthian minister)* | **Repaired** the breached dam from his own royal treasury without imposing extra taxes (*Vishti*). |
+| **Skandagupta** *(Gupta)* | **Chakrapalita** *(son of Parnadatta)* | **Rebuilt** the embankment again in c. 455–456 CE (recorded in Skandagupta's Junagadh inscription). |
+
+> **Exam Rule / Trap:** **Pushyagupta** = original construction (under Chandragupta); **Tushaspha** = canals added (under Ashoka). Do not interchange them.
+
 
 ### **2.7 Causes of the Decline of the Mauryan Empire**
 
@@ -270,7 +239,6 @@ According to a Greek account:
 - The Mauryan Empire ended around **185 BCE**.
 - **Pushyamitra Shunga** killed Brihadratha and founded the Shunga dynasty.
 
-> **Exam Rule / Trap:** The decline cannot be explained by one cause alone. The claim that Ashoka's non-violence by itself caused the fall is not established.
 
 ## **3. Ashoka's Edicts and Dhamma Policy**
 
@@ -311,35 +279,32 @@ According to a Greek account:
 - **Dhamma-dana:** Gift of Dhamma or moral teaching.
 - **Dhamma-yatra:** Tour for promoting Dhamma.
 - **Dhamma-vijaya:** Conquest through Dhamma.
-- **Bheri-ghosha:** Sound of war drums.
-- **Dhamma-ghosha:** Proclamation or spread of Dhamma.
+• Bheri-ghosha (Sound of War Drums): The loud drumbeats announcing war and military conquest.
+• Dhamma-ghosha (Sound / Announcement of Dhamma): Replacing war drums with public announcements spreading peace, morality, and good conduct across the empire.
 
 > **Exam Rule / Trap:** Major Rock Edict V = Dhamma Mahamatras; Edict XII = religious tolerance; Edict XIII = Kalinga War and remorse; Edict XI = gift of Dhamma.
 
-### **3.3 Separate Kalinga Rock Edicts**
+### **3.3 Separate Kalinga Rock Edicts (Dhauli & Jaugada, Odisha)**
 
-| Edict                         | Main content                                                       |
-| ----------------------------- | ------------------------------------------------------------------ |
-| **Separate Kalinga Edict I**  | Instructions to officers, especially Rajukas; humane governance    |
-| **Separate Kalinga Edict II** | Welfare and fair treatment of people in the newly conquered region |
+* **Why They Exist:** In Kalinga (**Dhauli** and **Jaugada**), Ashoka **omitted Major Rock Edicts XI, XII, and XIII** (avoiding reminders of the Kalinga War bloodshed) and replaced them with **two special local edicts** to pacify and reassure the newly conquered region:
+  1. **Separate Kalinga Edict I:** Orders royal officers (*Mahamatras* & *Rajukas*) to govern fairly and avoid unjust imprisonment or torture.
+  2. **Separate Kalinga Edict II:** Reassures Kalinga subjects and border tribes with Ashoka's famous paternal message: **"All men are my children."**
+* **Dhauli Special Feature:** Features a famous **rock-cut Elephant sculpture** carved directly out of living rock above the edict (symbolizing Buddha / Ashoka's gentle rule).
 
-- Found at **Dhauli** and **Jaugada** in the Kalinga region.
-- They contain special instructions for the administration of Kalinga.
-- They replace the usual Major Rock Edicts XIII and XIV at these locations.
+> **Exam Rule / Trap:** **Dhauli & Jaugada** (Odisha) are the **only two sites** with Separate Kalinga Edicts (replacing Edict XIII). Do not confuse Dhauli's rock-cut elephant with Sarnath or Sankisa pillar capitals.
 
-**Dhauli – special feature**
-
-\- Dhauli is famous for an **elephant sculpture carved from rock** near the inscription.
-
-> **Exam Rule / Trap:** Dhauli = Elephant sculpture and Separate Kalinga Edicts. Do not confuse it with Rummindei or Nigali Sagar.
 
 ### **3.4 Important Pillar Inscriptions**
 
 | Inscription                | Place                | Content / importance                                                                           |
 | -------------------------- | -------------------- | ---------------------------------------------------------------------------------------------- |
 | **Rummindei**              | Lumbini, Nepal       | Identifies the Buddha's birthplace; records Ashoka's visit, exemption from **Bali**, and reduction of **Bhaga** to one-eighth |
-| **Nigali Sagar**           | Nepal                | Records Ashoka's enlargement of the stupa of Kanakamuni Buddha (also called Kanakamana / Konakamana) |
-| **Bhabru / Bairat**        | Rajasthan            | Expresses Ashoka's personal faith in Buddhism and recommends selected teachings for monks, nuns and lay followers |
+
+Nigali Sagar
+	Kapilavastu region, Nepal	Kanakamuni Buddha (Previous Buddha)	Records Ashoka doubling the size of Kanakamuni's stupa; earliest epigraphic mention of the word "Stupa".
+|
+| **Bhabru / Bairat** | **Bairat** *(Viratnagar)*, Rajasthan | Calls himself **"King of Magadha"** (*Piyadasi Laja Magadhe*); directly proves Ashoka's **personal faith in Buddhism** (*Buddha, Dhamma, Sangha*) and recommends **7 Buddhist scriptures** for monks, nuns, and lay followers. |
+
 | **Major Pillar Edict I**   | Various pillar sites | Moral conduct and administration                                                               |
 | **Major Pillar Edict II**  | Various pillar sites | Dhamma and moral duties                                                                        |
 | **Major Pillar Edict III** | Various pillar sites | Self-control, purity and gratitude                                                             |
@@ -359,21 +324,17 @@ According to a Greek account:
 
 > **Exam Rule / Trap:** Maski is especially important for identifying Devanampiya Piyadasi with Ashoka. It is not the only inscription that mentions the name Ashoka.
 
-### **3.6 Cave Inscriptions**
+### **3.6 Cave Inscriptions (Jehanabad / Gaya District, Bihar)**
 
-| Cave group / cave   | Ruler                      | Importance                                                             |
-| ------------------- | -------------------------- | ---------------------------------------------------------------------- |
-| **Barabar Hills**   | Ashoka                     | Caves donated to Ajivikas                                              |
-| Sudama Cave         | Ashoka                     | Barabar cave; polished interior                                        |
-| Karna Chaupar       | Ashoka                     | Barabar cave                                                           |
-| Visvakarma          | Ashoka                     | Barabar cave                                                           |
-| Lomas Rishi         | Mauryan-period association | Famous for horseshoe-shaped Chaitya arch imitating wooden architecture |
-| **Nagarjuni Hills** | Dasharatha Maurya          | Cave donations to Ajivikas                                             |
-| Gopi Cave           | Dasharatha                 | Nagarjuni cave                                                         |
-| Vapiyaka Cave       | Dasharatha                 | Nagarjuni cave                                                         |
-| Vadathika Cave      | Dasharatha                 | Nagarjuni cave                                                         |
+| Cave Group / Key Cave | Patron Ruler | Key Exam Facts |
+| :--- | :--- | :--- |
+| **Barabar Hills (4 Caves)** *(Sudama, Lomas Rishi, Karna Chaupar, Visvakarma)* | **Ashoka** | Earliest surviving rock-cut caves in India; donated to the **Ajivikas**; famous for mirror-like **Mauryan Polish** interiors. |
+| **↳ Sudama Cave** *(Barabar)* | **Ashoka** | Oldest datable cave (12th regnal year); dedicated to Ajivikas with a polished circular inner chamber. |
+| **↳ Lomas Rishi Cave** *(Barabar)* | **Mauryan Period** *(Uninscribed)* | Famous for its **horseshoe-shaped Chaitya arch (*Gavaksha*)** imitating wooden architecture, with a carved elephant frieze. |
+| **Nagarjuni Hills (3 Caves)** *(Gopi, Vapiyaka, Vadathika)* | **Dasharatha Maurya** | Donated to the **Ajivikas** by Ashoka's grandson Dasharatha. |
 
-> **Exam Rule / Trap:** Ashoka is associated with Barabar caves; Dasharatha is associated with Nagarjuni caves. Both groups are connected with Ajivika patronage.
+> **Exam Rule / Trap:** **Ashoka = Barabar Caves**; **Dasharatha = Nagarjuni Caves**; **Both were donated to the Ajivikas** (not Buddhists or Jains).
+
 
 ### **3.7 Languages and Scripts**
 
@@ -393,36 +354,17 @@ According to a Greek account:
 
 ### **3.8 Ashoka's Dhamma Policy**
 
-**Dhamma** means a moral and ethical code of conduct. It aimed to promote social harmony and responsible behaviour.
+* **Core Definition:** **Dhamma** (Prakrit for Sanskrit *Dharma*) was a **broad social and ethical code of conduct** aimed at maintaining peace, social harmony, and religious tolerance across a diverse empire—**not** a new religion or sectarian Buddhist theology.
+* **Key Officers (*Dhamma Mahamatras*):** Appointed in Ashoka's **13th regnal year** (recorded in **Major Rock Edict V**) to spread Dhamma, promote inter-sect harmony, and protect the welfare of prisoners, elders, and vulnerable groups.
+* **Key Policy Terms:** **Dhamma-vijaya** (conquest through Dhamma, replacing *Bheri-ghosha* / war drums), **Dhamma-yatra** (Dhamma tours, replacing royal hunts in Edict VIII), and **Dhamma-dana** (gift of Dhamma, Edict XI).
 
-**Main principles**
+| Aspect | Buddhism (Religion) | Ashoka's Dhamma (State Policy) |
+| :--- | :--- | :--- |
+| **Core Focus** | Four Noble Truths, Eightfold Path, & *Nirvana* | Social harmony, non-violence (*Ahimsa*), & respect for all sects |
+| **Target Audience** | Buddhist monks (*Sangha*) & lay Buddhists | All subjects regardless of religion (Brahmanas, Shramanas, Jains, Ajivikas) |
 
-- Respect parents and elders.
-- Treat servants and workers humanely.
-- Respect Brahmanas and Shramanas.
-- Practise compassion and non-violence.
-- Avoid unnecessary animal slaughter.
-- Respect other religious sects.
-- Speak truthfully and practise self-control.
-- Promote the welfare of humans and animals.
-
-**Dhamma Mahamatras**
-
-- Special officers appointed by Ashoka.
-- Their appointment is mentioned in **Major Rock Edict V**.
-- They promoted Dhamma and looked after the welfare of different groups.
-- Their responsibilities included religious communities and vulnerable groups.
-
-**Dhamma versus Buddhism**
-
-| Buddhism                                      | Ashoka's Dhamma                                          |
-| --------------------------------------------- | -------------------------------------------------------- |
-| Religious and philosophical tradition         | Broad moral and ethical policy                           |
-| Includes Four Noble Truths and Eightfold Path | Emphasises compassion, respect and good conduct          |
-| Has a Buddhist Sangha                         | Intended for people from different religious communities |
-| A path to liberation                          | A policy for social harmony and responsible rule         |
-
-> **Exam Rule / Trap:** Ashoka's Dhamma was not a new religion and was not identical to the complete Buddhist doctrine. It was a public ethical policy influenced by his Buddhist faith.
+> **Exam Rule / Trap:** In statement-based MCQs, mark **"Ashoka's Dhamma was a new religion"** or **"Dhamma was identical to Buddhism"** as **FALSE**—it was a public ethical code influenced by Buddhist humanism.
+.
 
 ## **4. Mauryan Administration**
 
@@ -645,80 +587,67 @@ The *Arthashastra* describes an organised network of spies.
 
 ### **4.10 Military Administration**
 
-The Mauryas maintained a large standing army.
+- **Supreme command:** The **King** was the highest authority, while the **Senapati** was the **Commander-in-Chief** of the standing army. The *Arthashastra* identifies the **Nayaka** as a battlefield leader.
+- **Megasthenes' 30-member War Office (*Indica*):** A **30-member board** divided into **6 committees of 5 members each** supervised military departments:
 
-**Main branches**
+| Committee | Military wing / responsibility |
+| :--- | :--- |
+| **1** | **Navy** (*Admiralty*) |
+| **2** | **Transport, commissariat and supplies** (food, bullock carts, weapons and mechanics) |
+| **3** | **Infantry** (foot soldiers) |
+| **4** | **Cavalry** (horse soldiers) |
+| **5** | **Chariots** |
+| **6** | **Elephants** |
 
-1. Infantry.
-2. Cavalry.
-3. Elephants.
-4. Chariots.
-5. Navy.
-6. Transport and supplies.
+- **Classical army-strength reports:** Pliny reports **600,000 infantry**, **30,000 cavalry** and **9,000 war elephants**, describing them as kept on daily pay. Plutarch separately reports **8,000 chariots** for the Prasii; this is not Pliny's figure. Treat these figures as ancient estimates.
 
-Megasthenes described a **military board of 30 members divided into six committees of five members each**.
-
-| Committee | Responsibility         |
-| --------- | ---------------------- |
-| 1         | Navy                   |
-| 2         | Transport and supplies |
-| 3         | Infantry               |
-| 4         | Cavalry                |
-| 5         | Chariots               |
-| 6         | Elephants              |
-
-- **Senapati** was the supreme commander of the Mauryan army.
-- Military officials supervised recruitment, equipment, transport and supplies.
+> **Exam Rule / Trap:** According to Megasthenes, both **Pataliputra's Municipal Board** and the **Mauryan Military Board** had **30 members divided into 6 committees of 5 members each**.
 
 ## **5. Socio-Economic Conditions**
 
-### **5.1 Society – Varna and Occupations**
+### **5.1 Social Structure & Class Divisions**
 
-- Mauryan society included **Brahmanas, Kshatriyas, Vaishyas and Shudras**.
-- Agriculture, trade, crafts, administration and military service were important occupations.
-- Urban centres contained merchants, artisans, officials and labourers.
-- Religious communities included Brahmanas, Buddhists, Jains and Ajivikas.
+- **Varna and Shudra status:** The four-fold *Varna* system persisted. Kautilya distinguishes Shudras who were Arya by birth, who could not be sold or pledged into slavery, from people born into slavery. He also recommends settling Shudras on new agricultural land and employing them in state agriculture and the army.
+- **Marginalized groups (*Antyajas*):** Communities placed outside the four-fold *Varna* order, such as *Chandalas*, *Nishadas* and *Svapakas*, were associated with town outskirts.
+- **Megasthenes' seven occupational groups (*Indica*):** Megasthenes describes seven occupational groups and says they did not intermarry or change professions. This is his account of social organization, not the traditional four-fold *Varna* classification.
 
-**Megasthenes' seven groups**
+| Rank | Megasthenes' group | Key exam detail |
+| --- | --- | --- |
+| **1** | **Philosophers** (*sophists*) | Brahmanas and Shramanas; described as the fewest in number, tax-exempt, and performing public rituals. |
+| **2** | **Farmers** (*husbandmen*) | Described as the largest group; exempt from military service and left undisturbed during wars. |
+| **3** | **Herdsmen and hunters** | Nomadic or forest dwellers; paid taxes in livestock and cleared wild beasts from cultivated areas. |
+| **4** | **Artisans and traders** | State armourers and shipbuilders received royal wages and provisions; Megasthenes describes artisans as tax-exempt. |
+| **5** | **Soldiers** | Described as the second-largest group; paid and maintained by the state even in peacetime. |
+| **6** | **Overseers / inspectors** | Intelligence officers (*episkopoi*) who reported directly to the king. |
+| **7** | **Councillors and assessors** | Ministers, judges and advisers; described as few in number and highest in authority. |
 
-| Group                     | Main occupation                       |
-| ------------------------- | ------------------------------------- |
-| Philosophers              | Religious and intellectual activities |
-| Farmers                   | Agriculture                           |
-| Soldiers                  | Military service                      |
-| Herdsmen                  | Cattle and livestock rearing          |
-| Artisans and traders      | Crafts and commercial activities      |
-| Magistrates               | Administration and public duties      |
-| Councillors and assessors | Advising and assisting the ruler      |
+> **Exam Rule / Trap:** Traditional texts describe **four Varnas**; Megasthenes describes **seven occupational groups**.
 
-> **Exam Rule / Trap:** Megasthenes' seven groups are not the same as the four-fold Varna system. His account is an occupational classification.
+---
 
-### **5.2 Slavery Debate**
+### **5.2 Slavery & Labour (*Dasa–Bhataka*)**
 
-There is an apparent difference between the accounts of Megasthenes and the *Arthashastra*.
+| Source | Stand on slavery | Key exam fact |
+| --- | --- | --- |
+| **Megasthenes (*Indica*)** | Claimed that slavery did not exist in India. | His account may reflect differences between Indian forms of servitude and Greek chattel slavery. |
+| **Kautilya (*Arthashastra*)** | Lists **nine categories of slaves (*Dasas*)**. | Describes enslavement through birth, sale, debt and war captivity (*dhvajahrita*); also discusses slaves' property and inheritance rights and ways to gain freedom, including self-redemption. |
+| **Ashokan edicts** (*RE IX, XI and XIII*) | Urge humane treatment of **Dasas and Bhatakas**. | *Dasas* are slaves or dependent persons; *Bhatakas* are hired wage labourers. |
 
-| Source           | Account                                                                                |
-| ---------------- | -------------------------------------------------------------------------------------- |
-| **Megasthenes**  | Reported that Indians did not have slaves in the Greek sense                           |
-| **Arthashastra** | Recognised forms of slavery and dependent labour and discussed rules concerning slaves |
+> **Exam Rule / Trap:** “Megasthenes stated that slavery was absent in India” = **True** as a report of his account. “Slavery did not exist in Mauryan India” = **False**; the *Arthashastra* describes enslaved and dependent people.
 
-- The *Arthashastra* discusses different categories of **Dasa** (slave or bonded person).
-- It recognises conditions such as birth into slavery, purchase, inheritance and other forms of dependence.
-- It also discusses restrictions, duties and circumstances under which a person could be freed.
+---
 
-> **Exam Rule / Trap:** Megasthenes' statement does not prove that unfree labour did not exist. His account and the *Arthashastra* reflect different descriptions and understandings of servitude.
+### **5.3 Status of Women & *Stridhana***
 
-### **5.3 Women and Stridhana**
+- **Stridhana (woman's property):** A woman's wealth included bridal gifts, ornaments and maintenance of up to **2,000 panas** in the *Arthashastra*. It was treated as her property, though specific rules could affect what she retained after remarriage.
+- **Marriage and divorce (*Arthashastra*):** The text recognizes **eight forms of marriage**—the first four approved (*dharmya*) and the last four unapproved (*adharmya*). It discusses widow remarriage, *niyoga* (a distinct practice), and divorce (*moksha*) under specified conditions, including mutual enmity, cruelty or desertion; rules differ by marriage type.
+- **State employment of women:**
+  - **Royal bodyguards:** Megasthenes and Kautilya mention armed female guards protecting the king's palace.
+  - **Intelligence:** Women, including *Parivrajikas*, could be employed as secret agents.
+  - **Textiles:** Widows, disabled women and destitute women could work in state spinning and weaving workshops under the **Sutradhyaksha**.
+- **Officer associated with women:** Ashoka's **Major Rock Edict XII** refers to the **Ithijhakha Mahamatra** (also rendered *Stri-adhyaksha Mahamatra*), an official associated with women's affairs.
 
-**Stridhana** means property or wealth belonging to a woman.
-
-- It could include gifts received during marriage and gifts from relatives.
-- The *Arthashastra* discusses women's property and inheritance-related rights.
-- Women participated in spinning, weaving and other economic activities.
-- The text also mentions women employed in intelligence-related activities and certain royal-security duties.
-- **Stridhyaksha Mahamatra** is a term appearing in discussions of officials connected with women; do not confuse it with Stridhana, which means a woman's property.
-
-> **Exam Rule / Trap:** Stridhana = woman's property; it is not a tax imposed on women.
+> **Exam Rule / Trap:** **Stridhana** means a woman's property, not a tax. The **Ithijhakha Mahamatra** was associated with women's affairs.
 
 ### **5.4 Agriculture and Land Types**
 
