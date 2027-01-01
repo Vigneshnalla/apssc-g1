@@ -1,4 +1,4 @@
-﻿# Chapter 2: Marriage (Rules, endogamy/exogamy, forms, personal laws, recent amendments)
+# Chapter 2: Marriage (Rules, endogamy/exogamy, forms, personal laws, recent amendments)
 # **Chapter 2: Marriage**
 
 ## **APPSC Group 2 – Indian Society**
@@ -27,7 +27,7 @@
 
 ### **2. Rules of Mate Selection**
 
-Marriage rules determine **who may marry whom**. Indian society has traditionally followed rules of endogamy, exogamy and status-based mate selection.
+
 
 #### **2.1 Endogamy – Marriage Within the Group**
 
@@ -55,18 +55,20 @@ A person is prohibited from marrying within a specified group.
 | **Sapinda exogamy** | Marriage outside prohibited close relationships traced through common ancestors.      |
 | **Village exogamy** | Marriage outside one's own village; traditionally prominent in parts of North India.  |
 
-**Sapinda rule under Hindu Marriage Act, 1955**
 
-- Section **3(f)** defines the sapinda relationship.
-- It extends to **five generations through the father** and **three generations through the mother**, counting the person concerned as specified by the Act.
-- Section **5(v)** prohibits marriage between sapindas unless a valid custom or usage governing both parties permits it.
-- Violation of Section 5(v) makes the marriage **void under Section 11**, not merely voidable under Section 12.&#x20;
+Sapinda Rule under the Hindu Marriage Act, 1955
 
-  [image](https://www.google.com/s2/favicons?domain=https://indiacode.ecourtsindia.com\&sz=32)
+• Section 3(f) — Definition: Defines who is a Sapinda (close blood relative sharing a common ancestor).
+• Generation Limit: Extends up to 5 generations on the father’s side and 3 generations on the mother’s side (counting yourself as Generation 1).
+• Section 5(v) — Prohibition & Exception: Bans marriage between Sapindas unless an old, accepted custom (family/community tradition) allows it (e.g., Menarikam in South India).
+• Section 11 vs. Section 12 — Punishment/Status:
+	• Breaking Section 5(v) makes the marriage Void under Section 11 (completely invalid from Day 1, even if nobody complains).
+	• It is NOT Voidable under Section 12 (Section 12 only applies to force, fraud, etc., not Sapinda marriages).
 
-  IndiaCode+1
+Quick Exam Q&A
 
-
+• Question: If two Sapindas marry without a valid custom, what is the status of the marriage?
+• Answer: Void under Section 11 (never valid in the eyes of the law).
 
 #### **2.3 Hypergamy and Hypogamy**
 
@@ -79,14 +81,7 @@ These concepts describe marriage according to the relative social status of the 
 
 - **Anuloma:** traditionally treated as an upward-status marriage.
 - **Pratiloma:** traditionally condemned in orthodox texts.
-- Do not confuse these traditional status rules with present-day legal validity or individual freedom of choice.&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://pscchronicles.com\&sz=32)
-
-  PSC Chronicles+1
-
-
-
+&#x20;
 #### **2.4 Preferential Marriages**
 
 These are marriages encouraged or preferred by a community's customary rules.
@@ -105,11 +100,6 @@ These are marriages encouraged or preferred by a community's customary rules.
 - The maternal uncle has a significant position in South Indian kinship.
 - North Indian Hindu communities generally place stronger restrictions on cousin marriage and often follow village and clan exogamy.
 - These are broad regional patterns, not rules followed identically by every community.&#x20;
-
-  MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
-
-
 **Important related terms**
 
 - **Sambandham:** a historical visiting-husband alliance among Nair women and younger Namboodiri men in Kerala. Children belonged to the mother's *tharavad*.
@@ -137,11 +127,6 @@ These are marriages encouraged or preferred by a community's customary rules.
 - **Toda of the Nilgiri Hills, Tamil Nadu:** historically associated with fraternal polyandry.
 - W\.H.R. Rivers documented Toda marriage practices in *The Todas* (1906).
 - A traditional bow-and-arrow ceremony was associated with establishing social fatherhood among the Toda.&#x20;
-
-  MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
-
-
 #### **3.3 Serial Monogamy**
 
 - A person has one spouse at a time.
@@ -190,15 +175,10 @@ The *Manusmriti* describes eight forms of marriage. They are traditionally divid
 - **Rakshasa:** capture.
 - **Paishacha:** condemned form involving absence of valid consent.
 
-The eightfold classification is a traditional textual classification. A tribal custom resembling capture or bride-price does not automatically become a surviving form of *Manusmriti* marriage.&#x20;
-
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
-
-
+&#x20;
 ### **5. Tribal Marriage Systems in India**
 
-Tribal marriage practices differ across communities. They reflect local customs, economic conditions, family arrangements and community rules. No single form is universal among Indian tribes.
+
 
 #### **5.1 Eight Ways of Acquiring a Mate**
 
@@ -247,11 +227,6 @@ Tribal marriage practices differ across communities. They reflect local customs,
 
 - Section **2(2)** of the Hindu Marriage Act, 1955 ordinarily excludes members of Scheduled Tribes unless the Central Government directs otherwise by notification.
 - Therefore, applicable legislation and proved community customs may govern tribal marriages.&#x20;
-
-  MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
-
-
 ### **6. Religious Personal Laws and Marriage Reforms**
 
 #### **6.1 Major Marriage Laws in India**
@@ -310,9 +285,6 @@ IndiaCode+2
 - Section **7:** objections may be raised within 30 days on the statutory grounds.
 - Section **21:** succession generally follows the Indian Succession Act.
 - Section **21A:** preserves Hindu succession rules where both parties belong to the specified Hindu, Buddhist, Sikh or Jain communities.
-
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
 #### **6.4 Dowry Prohibition Act, 1961**
 
 - Prohibits giving, taking or demanding dowry.
@@ -347,13 +319,6 @@ MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
 - Section **14:** marriage solemnised in violation of an injunction is void.
 - Section **9:** provides punishment for an adult male who contracts a child marriage.
 - The Act came into force on **1 November 2007**.&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://indiacode.ecourtsindia.com\&sz=32)
-
-  IndiaCode+1
-
-
-
 **Minimum age debate**
 
 - Present general legal minimum age remains **21 for males and 18 for females**.
@@ -377,11 +342,6 @@ MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
 - The **Indian Christian Marriage Act, 1872** provides for authorised persons to solemnise Christian marriages.
 - The **Divorce Act, 1869** provides grounds and procedures for divorce.
 - The **2001 amendment** introduced divorce by mutual consent and made the grounds gender-neutral.&#x20;
-
-  MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
-
-
 #### **6.7 Parsi Marriage and Divorce Act, 1936**
 
 - Governs marriage and divorce among **Parsi Zoroastrians**.
@@ -389,11 +349,6 @@ MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
 - Provides for Parsi matrimonial courts and a system involving **delegates**.
 - A valid Parsi marriage is associated with the religious ceremony called **Ashirvad**, performed by a Parsi priest in the presence of witnesses.
 - The Act recognises monogamy; a subsequent marriage during the lifetime of a spouse is subject to the law's provisions on bigamy.&#x20;
-
-  MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
-
-
 ### **7. Muslim Marriage and Divorce**
 
 #### **7.1 Nikah – Muslim Marriage**
@@ -471,11 +426,6 @@ Mehr is the amount of money or property that the husband is obliged to provide t
   - Impotence, qualifying mental illness or specified disease.
   - Cruelty.
   - Other grounds recognised under Muslim law.&#x20;
-
-    MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
-
-
 ### **8. Uniform Civil Code (UCC)**
 
 - **Article 44** of the Constitution directs the State to endeavour to secure a **Uniform Civil Code** throughout India.
@@ -495,9 +445,6 @@ Mehr is the amount of money or property that the husband is obliged to provide t
 - Religious freedom and cultural diversity.
 - Uniformity versus legal pluralism.
 - Protection of individual rights within personal-law systems.
-
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
-
 ## **High-Probability APPSC Conceptual Distinctions**
 
 | Concept 1         | Concept 2             | Exact distinction                                                                     |
