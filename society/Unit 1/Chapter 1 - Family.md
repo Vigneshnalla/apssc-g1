@@ -25,7 +25,7 @@ MedhaPrep-Indian-Society-Ch1-Ch5.pdf
 | ------------------------ | -------------------------------------------------- | ------------------------------------------------------- |
 | **Kathleen Gough**       | Nayar marriage; child's birth-status rights        | “The Nayars and the Definition of Marriage” (1959)      |
 | **L.H. Morgan**          | Descriptive vs. classificatory kinship terminology | *Systems of Consanguinity and Affinity* (1871)          |
-| **Iravati Karve**        | Four Indian kinship zones                          | *Kinship Organisation in India* (1953)                  |
+| **Iravati Karve**        | Four Indian kinship zones       - joint family is described                   | *Kinship Organisation in India* (1953)                  |
 | **I.P. Desai**           | Joint family as a continuum                        | *Some Aspects of Family in Mahuva* (1964)               |
 | **K.M. Kapadia**         | Functional approach to jointness                   | 1958                                                    |
 | **M.S. Gore**            | Adult male coparceners + dependants                | *Urbanization and Family Change* (1968)                 |
@@ -121,13 +121,8 @@ MedhaPrep-Indian-Society-Ch1-Ch5.pdf
 | **Nair**  | Kerala                    | Matrilineal descent                                   |
 | **Toda**  | Nilgiri Hills, Tamil Nadu | Historically practised fraternal polyandry            |
 
-**Khasi authority:** Maternal uncle traditionally exercises important family authority; matrilineal descent does not automatically mean matriarchy.
+Why Khasi is the classic exam trap: Even though the Khasi follow matrilineal descent (women get the property and family name), actual decision-making power and authority traditionally rest with the maternal uncle (the mother's brother). Therefore, the Khasi are matrilineal, not matriarchal.
 
-
-
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf
-
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf
 
 
 
