@@ -1,7 +1,5 @@
-# Chapter 2: Marriage (Rules, endogamy/exogamy, forms, personal laws, recent amendments)
-# **Chapter 2: Marriage**
+# Chapter 2: Marriage — APPSC Group 2 Indian Society
 
-## **APPSC Group 2 – Indian Society**
 
 ### **1. Meaning and Sociological Definitions**
 
@@ -56,19 +54,12 @@ A person is prohibited from marrying within a specified group.
 | **Village exogamy** | Marriage outside one's own village; traditionally prominent in parts of North India.  |
 
 
-Sapinda Rule under the Hindu Marriage Act, 1955
+#### **Sapinda Rule under the Hindu Marriage Act, 1955**
 
-• Section 3(f) — Definition: Defines who is a Sapinda (close blood relative sharing a common ancestor).
-• Generation Limit: Extends up to 5 generations on the father’s side and 3 generations on the mother’s side (counting yourself as Generation 1).
-• Section 5(v) — Prohibition & Exception: Bans marriage between Sapindas unless an old, accepted custom (family/community tradition) allows it (e.g., Menarikam in South India).
-• Section 11 vs. Section 12 — Punishment/Status:
-	• Breaking Section 5(v) makes the marriage Void under Section 11 (completely invalid from Day 1, even if nobody complains).
-	• It is NOT Voidable under Section 12 (Section 12 only applies to force, fraud, etc., not Sapinda marriages).
-
-Quick Exam Q&A
-
-• Question: If two Sapindas marry without a valid custom, what is the status of the marriage?
-• Answer: Void under Section 11 (never valid in the eyes of the law).
+- **Section 3(f) — Definition:** Defines who is a *sapinda*, based on a shared line of ascent through a common ancestor.
+- **Generation limit:** The relationship extends to the **fifth generation through the father** and the **third generation through the mother**, counting the person concerned as the first generation.
+- **Section 5(v) — Prohibition and exception:** Marriage between sapindas is prohibited unless a valid custom or usage governing each party permits it; *Menarikam* is a traditional example in parts of South India.
+- **Sections 11 and 12 — Status:** A marriage that violates Section 5(v), without an applicable custom, is **void under Section 11**. It is not a voidable marriage under Section 12.
 
 #### **2.3 Hypergamy and Hypogamy**
 
@@ -93,13 +84,16 @@ These are marriages encouraged or preferred by a community's customary rules.
 | **Levirate**                 | A widow marries her deceased husband's brother.               | Junior levirate: husband's younger brother; senior levirate: husband's elder brother. |
 | **Sororate**                 | A widower marries his deceased wife's sister.                 | Opposite direction to levirate.                                                       |
 
+- **Menarikam:** A traditional marriage custom in parts of Andhra Pradesh and South India involving preferred cross-cousin unions, including marriage to a maternal uncle's daughter, and in some communities, maternal uncle–niece marriage. Practices vary by community.
+
+
 **South Indian and Andhra Pradesh–Telangana context**
 
 - **Cross-cousin marriage** is a recognised traditional preference in many South Indian communities.
-- The mother's brother's daughter is an important preferred spouse in several Dravidian kinship systems.
 - The maternal uncle has a significant position in South Indian kinship.
 - North Indian Hindu communities generally place stronger restrictions on cousin marriage and often follow village and clan exogamy.
 - These are broad regional patterns, not rules followed identically by every community.&#x20;
+
 **Important related terms**
 
 - **Sambandham:** a historical visiting-husband alliance among Nair women and younger Namboodiri men in Kerala. Children belonged to the mother's *tharavad*.
@@ -180,53 +174,30 @@ The *Manusmriti* describes eight forms of marriage. They are traditionally divid
 
 
 
-#### **5.1 Eight Ways of Acquiring a Mate**
+#### **5.1 Marriage Practices and Youth Dormitories**
 
-| Method                    | Meaning                                                                                                  | Tribal example / associated term                                                      |
-| ------------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| **Probationary marriage** | The prospective groom lives with the bride's family for a trial period before the marriage is finalised. | **Kuki** communities.                                                                 |
-| **Marriage by capture**   | A woman is taken as a bride; in some communities the practice may be symbolic.                           | Particular **Naga** groups.                                                           |
-| **Marriage by trial**     | A prospective groom proves his ability or courage through a test or contest.                             | **Bhil** communities.                                                                 |
-| **Marriage by purchase**  | The groom's family gives bride-price to the bride's family.                                              | Bride-price practices among **Bhil** communities; *Dapa* is associated with the Bhil. |
-| **Marriage by service**   | The groom works for the bride's family instead of, or as an alternative to, paying bride-price.          | **Gond** communities; *Lamsena* refers to a service-groom.                            |
-| **Marriage by exchange**  | Two families exchange marriage partners, commonly daughters.                                             | **Koya and Savara** communities.                                                      |
-| **Marriage by elopement** | The couple leaves together to marry, sometimes against family preference.                                | **Yerukala**; *Erra Pelli* is associated with elopement.                              |
-| **Marriage by intrusion** | A woman enters the household of the man she wishes to marry and asserts her intention to remain.         | **Ho**; *Anadar* is the associated term.                                              |
+| Tribe / community | Marriage practice and associated term | Key detail |
+| ----------------- | ------------------------------------- | ---------- |
+| **Ho** | Marriage by negotiation (*Diku Andi*) and intrusion (*Anadar*) | *Diku Andi* means marriage by negotiation; it appeared in an **APPSC 2024** question. In intrusion, a woman enters the household of the man she wishes to marry and asserts her intention to remain. |
+| Particular **Naga** groups | Marriage by capture | A woman is taken as a bride; in some communities the practice may be symbolic. |
+| **Kuki** communities | Probationary marriage | The prospective groom lives with the bride's family for a trial period before the marriage is finalised. |
+| **Bhil** communities | Marriage by trial and marriage by purchase (*Dapa*) | The prospective groom may prove his ability or courage through a test or contest; *Dapa* refers to bride-price. |
+| **Koya and Savara** communities | Marriage by exchange | Two families exchange marriage partners, commonly daughters. |
+| **Yerukala** | Marriage by elopement (*Erra Pelli*) | The couple leaves together to marry, sometimes against family preference. |
+| **Gond** communities | Marriage by service (*Lamsena*) | The groom serves the bride's family instead of, or as an alternative to, paying bride-price. |
+| **Toda** of the Nilgiri Hills, Tamil Nadu | Fraternal polyandry | Historically practised among the Toda. |
 
-**APPSC-specific tribal facts**
+**Youth dormitories**
 
-| Tribe               | Important marriage / social practice                                         |
-| ------------------- | ---------------------------------------------------------------------------- |
-| **Ho**              | *Diku Andi* – marriage by negotiation.                                       |
-| **Naga**            | Marriage by capture reported among particular groups.                        |
-| **Kuki**            | Marriage by probation reported among some communities.                       |
-| **Toda**            | Historically practised fraternal polyandry.                                  |
-| **Bhil**            | *Dapa* – bride-price; marriage by trial is also reported.                    |
-| **Koya and Savara** | Marriage by exchange.                                                        |
-| **Yerukala**        | *Erra Pelli* – elopement marriage.                                           |
-| **Gond**            | *Lamsena* – groom serves the bride's family.                                 |
-| **Muria Gond**      | *Ghotul* – youth dormitory associated with socialisation and mate selection. |
-| **Oraon**           | *Dhumkuria* – youth dormitory.                                               |
-| **Naga (Lhota)**    | *Morung* – village youth dormitory.                                          |
-
-**APPSC PYQ – 2024**
-
-- **Diku Andi** means **marriage by negotiation among the Ho**.
-- Do not confuse it with:
-  - Exchange marriage – Koya and Savara.
-  - Capture marriage – Naga.
-  - Probationary marriage – Kuki.&#x20;
-
-    [image](https://www.google.com/s2/favicons?domain=https://medhaprep.com\&sz=32)
-
-    APPSC Group 2+3
-
-
+- **Ghotul (Muria Gond):** A youth dormitory associated with socialisation and mate selection.
+- **Dhumkuria (Oraon):** A youth dormitory.
+- **Morung (Lhota Naga):** A village youth dormitory.
 
 **Hindu Marriage Act and Scheduled Tribes**
 
 - Section **2(2)** of the Hindu Marriage Act, 1955 ordinarily excludes members of Scheduled Tribes unless the Central Government directs otherwise by notification.
 - Therefore, applicable legislation and proved community customs may govern tribal marriages.&#x20;
+
 ### **6. Religious Personal Laws and Marriage Reforms**
 
 #### **6.1 Major Marriage Laws in India**
@@ -270,10 +241,8 @@ The *Manusmriti* describes eight forms of marriage. They are traditionally divid
 
 - **Void marriage:** legally invalid under the statutory conditions.
 - **Voidable marriage:** remains legally effective unless annulled by a court.
+- **Shilpa Sailesh v. Varun Sreenivasan (2023):** The Supreme Court held that it may dissolve a marriage on the ground of irretrievable breakdown under **Article 142**, even without the consent of both spouses, if the facts establish that the marriage has irretrievably broken down. The power is discretionary and exercised to do complete justice.
 
-[image](https://www.google.com/s2/favicons?domain=https://indiacode.ecourtsindia.com\&sz=32)
-
-IndiaCode+2
 
 #### **6.3 Special Marriage Act, 1954**
 
@@ -293,9 +262,6 @@ IndiaCode+2
 - **Section 4:** punishment for demanding dowry.
 - The Act came into force on **1 July 1961**.&#x20;
 
-  [image](https://www.google.com/s2/favicons?domain=https://www.indiacode.nic.in\&sz=32)
-
-  India Code+1
 
 
 
@@ -326,9 +292,6 @@ IndiaCode+2
 - The Bill **lapsed with the dissolution of the 17th Lok Sabha in 2024**; it did not become law.
 - Therefore, do not write 21 years as the current legal minimum age for women.&#x20;
 
-  [image](https://www.google.com/s2/favicons?domain=https://sansad.in\&sz=32)
-
-  Digital Sansad+1
 
 
 
@@ -409,9 +372,6 @@ Mehr is the amount of money or property that the husband is obliged to provide t
   - Provides for subsistence allowance and custody-related provisions under Sections 5 and 6.
 - The 2019 Act concerns **Talaq-e-Biddat and similar instantaneous and irrevocable forms**; it does not make every form of Muslim divorce illegal.&#x20;
 
-  [image](https://www.google.com/s2/favicons?domain=https://indiacode.nic.in\&sz=32)
-
-  India Code+2
 
 
 
@@ -464,31 +424,3 @@ Mehr is the amount of money or property that the husband is obliged to provide t
 - **Sambandham:** historical Nair–Namboodiri relationship; **Niyoga:** temporary arrangement to produce an heir.
 - **Mehr:** belongs to the Muslim wife; **dowry:** prohibited transfer connected with marriage.
 - **Current minimum marriage age:** male 21, female 18; the 2021 proposal to raise women's age to 21 did not become law.
-
-### **Sources for further reference**
-
-- MedhaPrep PDF – *Family, Marriage and Kinship*, especially the marriage rules, tribal customs, Hindu marriage forms, legal reforms and PYQ explanations.&#x20;
-
-  MedhaPrep-Indian-Society-Ch1-Ch5.pdf
-
-  MedhaPrep-Indian-Society-Ch1-Ch5.pdf
-
-  MedhaPrep-Indian-Society-Ch1-Ch5.pdf
-
-- IGNOU – [Marriage as a Social Institution](https://ebooks.inflibnet.ac.in/socp4/chapter/marriage-as-a-social-institution-changing-nature-and-emerging-trends/?utm_source=chatgpt.com) for sociological definitions and theoretical approaches.&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://ebooks.inflibnet.ac.in\&sz=32)
-
-  Sociology of India+1
-
-- India Code – [Hindu Marriage Act, 1955](https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf?utm_source=chatgpt.com) and [Muslim Women (Protection of Rights on Marriage) Act, 2019](https://indiacode.nic.in/bitstream/123456789/11564/1/a2019-20.pdf?utm_source=chatgpt.com).&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://www.indiacode.nic.in\&sz=32)
-
-  India Code+1
-
-- APPSC Group 2, 2024 – [Question 63: Diku Andi](https://medhaprep.com/appsc-group-2-2023-question-paper/q-63?utm_source=chatgpt.com).&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://medhaprep.com\&sz=32)
-
-  APPSC Group 2

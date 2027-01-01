@@ -1,6 +1,15 @@
-# Chapter 1: Family — MCQs with Answers and Explanations
+# Unit 1: Previous Year Questions
 
-## **1. Who defined family as a group characterised by a sufficiently precise and enduring sexual relationship for procreation and child-rearing?**
+## Contents
+
+- [Chapter 1: Family](#chapter-1-family)
+- [Chapter 2: Marriage](#chapter-2-marriage)
+
+## Chapter 1: Family
+
+**MCQs with Answers and Explanations**
+
+### **1. Who defined family as a group characterised by a sufficiently precise and enduring sexual relationship for procreation and child-rearing?**
 
 A. Kingsley Davis\
 B. MacIver and Page\
@@ -14,7 +23,7 @@ D. Burgess and Locke
 - MacIver and Page emphasised the biological and child-rearing responsibilities of the family.
 - Their definition highlights the role of a stable sexual relationship in establishing a family.
 
-## **2. What is the main characteristic of a consanguine family?**
+### **2. What is the main characteristic of a consanguine family?**
 
 A. Based on blood relationships\
 B. Based on marital relationships\
@@ -29,7 +38,7 @@ D. Based on adoption
 - It includes relationships between parents, children, brothers and sisters.
 - Consanguinity means blood relationship.
 
-## **3. What type of family residence exists when a newly married couple lives with or near the husband's parents?**
+### **3. What type of family residence exists when a newly married couple lives with or near the husband's parents?**
 
 A. Matrilocal\
 B. Neolocal\
@@ -45,7 +54,7 @@ D. Avunculocal
 - **Patri = Father.**
 - **Local = Place of residence.**
 
-## **4. A nuclear family generally consists of whom?**
+### **4. A nuclear family generally consists of whom?**
 
 A. Grandparents, uncles, parents and children\
 B. Husband, wife and married children\
@@ -60,7 +69,7 @@ D. Husband, wife and their unmarried children
 - It generally consists of a married couple and their dependent, unmarried children.
 - It is also called a conjugal family.
 
-## **5. Who authored the book *Kinship Organization in India*, which provides a standard description of the Indian joint family?**
+### **5. Who authored the book *Kinship Organization in India*, which provides a standard description of the Indian joint family?**
 
 A. Irawati Karve\
 B. M.N. Srinivas\
@@ -75,7 +84,7 @@ D. A.R. Desai
 - The book explains family and kinship systems in different regions of India.
 - It is an important reference for understanding Indian family structures.
 
-## **6. Socialisation of children is considered which type of function of the family?**
+### **6. Socialisation of children is considered which type of function of the family?**
 
 A. Secondary function\
 B. Primary function\
@@ -90,7 +99,7 @@ D. Religious function
 - From birth, children learn social values, customs, traditions and behaviour through their families.
 - Family is the first agency of socialisation.
 
-## **7. Which of the following tribes in India is a prominent example of a matriarchal family system?**
+### **7. Which of the following tribes in India is a prominent example of a matriarchal family system?**
 
 A. Gonds\
 B. Bhils\
@@ -106,7 +115,7 @@ D. Chenchus
 - Property and family lineage are traditionally traced through the mother.
 - The youngest daughter traditionally inherits ancestral property.
 
-## **8. What is neolocal residence?**
+### **8. What is neolocal residence?**
 
 A. The couple lives in the husband's sister's house.\
 B. The couple lives in a new place away from both families.\
@@ -121,7 +130,7 @@ D. The couple lives with the village head.
 - They live separately from both the husband's and wife's parental families.
 - Urbanisation has contributed to the growth of neolocal residence.
 
-## **9. Which factor is primarily responsible for the transition from joint families to nuclear families in India?**
+### **9. Which factor is primarily responsible for the transition from joint families to nuclear families in India?**
 
 A. Industrialisation\
 B. Increase in agriculture\
@@ -136,7 +145,7 @@ D. Lack of transportation facilities
 - People migrate from villages to cities for jobs.
 - This migration encourages the formation of smaller nuclear families instead of traditional joint families.
 
-## **10. A family established through marriage is known as:**
+### **10. A family established through marriage is known as:**
 
 A. Family of Orientation\
 B. Extended Family\
@@ -151,7 +160,7 @@ D. Matrilocal Family
 - It generally consists of the individual, their spouse and children.
 - It is different from the family in which a person is born.
 
-## **11. Who described the Indian joint family as people living under one roof, eating food cooked at one hearth and holding joint property?**
+### **11. Who described the Indian joint family as people living under one roof, eating food cooked at one hearth and holding joint property?**
 
 A. M.N. Srinivas\
 B. G.S. Ghurye\
@@ -168,7 +177,7 @@ D. K.M. Kapadia
   2. Common kitchen and meals.
   3. Joint property.
 
-## **12. What is the family in which an individual is born and raised called?**
+### **12. What is the family in which an individual is born and raised called?**
 
 A. Family of Orientation\
 B. Family of Procreation\
@@ -183,7 +192,7 @@ D. Affinal Family
 - It is the family where a person receives their initial socialisation.
 - Family of Procreation is the family established through marriage.
 
-## **13. In a matrilineal family, through whom are descent and inheritance generally traced?**
+### **13. In a matrilineal family, through whom are descent and inheritance generally traced?**
 
 A. Father\
 B. Both parents equally\
@@ -198,7 +207,7 @@ D. Father's brother
 - Family name, lineage and inheritance are traditionally transmitted through the maternal line.
 - Example: Nairs of Kerala.
 
-## **14. Why is a nuclear family often called a conjugal family?**
+### **14. Why is a nuclear family often called a conjugal family?**
 
 A. Because of blood relationships between siblings\
 B. Because of the marital relationship between husband and wife\
@@ -213,7 +222,7 @@ D. Because of religious rituals
 - A nuclear family is primarily based on the marital relationship between husband and wife.
 - Therefore, it is also called a conjugal family.
 
-## **15. Which of the following is considered a secondary function of the family?**
+### **15. Which of the following is considered a secondary function of the family?**
 
 A. Reproduction\
 B. Regulation of sexual behaviour\
@@ -229,7 +238,7 @@ D. Socialisation of children
 - Schools and other educational institutions can also perform educational functions.
 - Other secondary functions include religious and recreational activities.
 
-## **16. In the changing Indian family structure, individualism leads to:**
+### **16. In the changing Indian family structure, individualism leads to:**
 
 A. Strengthening of joint families\
 B. Preference for nuclear families\
@@ -244,7 +253,7 @@ D. Reduction in divorce rates
 - People increasingly prefer independent living arrangements.
 - This contributes to the growth of nuclear families.
 
-## **17. Who holds authority in a patriarchal family?**
+### **17. Who holds authority in a patriarchal family?**
 
 A. The eldest female member of the family\
 B. The eldest male member of the family\
@@ -259,7 +268,7 @@ D. The children of the family
 - Traditionally, the father or eldest male member exercises decision-making power.
 - The term is associated with male authority within the family.
 
-## **18. What is the residence pattern in which a married couple lives in the house of the wife's mother's brother called?**
+### **18. What is the residence pattern in which a married couple lives in the house of the wife's mother's brother called?**
 
 A. Neolocal\
 B. Patrilocal\
@@ -274,7 +283,7 @@ D. Avunculocal
 - Avunculus is a Latin term meaning maternal uncle.
 - This residence pattern is found in certain matrilineal societies.
 
-## **19. Live-in relationships are an example of which type of change in the family system?**
+### **19. Live-in relationships are an example of which type of change in the family system?**
 
 A. Structural change\
 B. Traditional change\
@@ -289,7 +298,7 @@ D. Religious reform
 - It represents a changing social trend in modern society.
 - It is considered an alternative arrangement to traditional marriage.
 
-## **20. A family consisting of more than two generations living together is called:**
+### **20. A family consisting of more than two generations living together is called:**
 
 A. Extended Family\
 B. Nuclear Family\
@@ -304,7 +313,7 @@ D. Reconstituted Family
 - It may include grandparents, parents, children, uncles, aunts and other relatives.
 - It is larger than a nuclear family.
 
-## **21. What is the family formed when two previously married individuals, who have children from earlier marriages, marry again and live together?**
+### **21. What is the family formed when two previously married individuals, who have children from earlier marriages, marry again and live together?**
 
 A. Nuclear Family\
 B. Reconstituted or Blended Family\
@@ -319,7 +328,7 @@ D. Consanguine Family
 - One or both partners may have children from previous marriages.
 - The children and new spouses become part of a blended family.
 
-## **22. What is the family system in which both husband and wife share authority and decision-making equally?**
+### **22. What is the family system in which both husband and wife share authority and decision-making equally?**
 
 A. Patriarchal Family\
 B. Matriarchal Family\
@@ -334,7 +343,7 @@ D. Avunculocal Family
 - Husband and wife share authority and responsibilities.
 - Both participate equally in family decision-making.
 
-## **23. According to the four universal functions of the family, which of the following is NOT included?**
+### **23. According to the four universal functions of the family, which of the following is NOT included?**
 
 A. Sexual function\
 B. Economic function\
@@ -352,7 +361,7 @@ D. Reproductive and educational function
   3. Economic function.
   4. Educational function.
 
-## **24. In the context of the Nair community of Kerala, what is the traditional joint family unit headed by the senior female member called?**
+### **24. In the context of the Nair community of Kerala, what is the traditional joint family unit headed by the senior female member called?**
 
 A. Illom\
 B. Tarawad\
@@ -368,7 +377,7 @@ D. Gotra
 - The family traditionally follows the maternal lineage.
 - **Karnavan** is the traditional head of the Tarawad, generally the eldest male member of the maternal lineage.
 
-## **25. Which of the following is a push factor that encourages the transformation of joint families into nuclear families?**
+### **25. Which of the following is a push factor that encourages the transformation of joint families into nuclear families?**
 
 A. Better employment opportunities in cities\
 B. Conflicts and lack of privacy in joint families\
@@ -383,7 +392,7 @@ D. Urban lifestyle
 - Family conflicts and lack of personal privacy may encourage individuals to move away from joint families.
 - These factors promote the formation of nuclear families.
 
-## **26. What is a single-parent family?**
+### **26. What is a single-parent family?**
 
 A. A child living with only one parent due to divorce or death\
 B. A child living with both parents and grandparents\
@@ -398,7 +407,7 @@ D. A family consisting of two married couples
 - It may result from divorce, separation or the death of a spouse.
 - The parent may be either the mother or the father.
 
-## **27. What is the system of descent in which both the father's and mother's lineages are considered for different purposes called?**
+### **27. What is the system of descent in which both the father's and mother's lineages are considered for different purposes called?**
 
 A. Unilineal Descent\
 B. Bilateral Descent\
@@ -423,7 +432,7 @@ Answer: A) Talcott Parsons
 Explanation:
 • Talcott Parsons (an American functionalist sociologist) compared the family to a "factory" that produces stable, well-adjusted human personalities.
 
-## **29. Matrilocal residence is generally found in which type of societies?**
+### **29. Matrilocal residence is generally found in which type of societies?**
 
 A. Patriarchal societies\
 B. Matriarchal societies\
@@ -453,7 +462,7 @@ Answer: C) G.P. Murdock
 - It states that some form of family or household exists in every society.
 - However, the sociologist's name and complete options are missing from the transcript.
 
-## **31. Who introduced the concept of the Symmetrical Family, in which the roles of husband and wife become more similar and shared?**
+### **31. Who introduced the concept of the Symmetrical Family, in which the roles of husband and wife become more similar and shared?**
 
 A. Young and Willmott\
 B. Anthony Giddens\
@@ -472,7 +481,7 @@ D. Judith Butler
   - Family decision-making.
 - The traditional division of roles becomes less rigid.
 
-## **32. In patrilineal descent, through whom are property and family names generally transmitted?**
+### **32. In patrilineal descent, through whom are property and family names generally transmitted?**
 
 A. Mother to daughter\
 B. Maternal uncle to nephew\
@@ -487,7 +496,7 @@ D. Grandparents to grandchildren
 - Family name, lineage and inheritance traditionally pass through the male line.
 - It is widely followed in Indian society.
 
-## **33. Which of the following is a pull factor contributing to the growth of nuclear families in urban areas?**
+### **33. Which of the following is a pull factor contributing to the growth of nuclear families in urban areas?**
 
 A. Poverty in villages\
 B. Lack of land in rural areas\
@@ -502,7 +511,7 @@ D. Family conflicts at home
 - Urban areas offer opportunities for independent living and personal freedom.
 - These attractions encourage people to establish nuclear families.
 
-## **34. A Family of Orientation is the family in which an individual:**
+### **34. A Family of Orientation is the family in which an individual:**
 
 A. Is born and socialised\
 B. Gets married and establishes a new family\
@@ -517,7 +526,7 @@ D. Establishes a separate household after marriage
 - It provides the initial environment for socialisation.
 - It teaches basic values, customs and traditions.
 
-## **35. What is a polyandrous family?**
+### **35. What is a polyandrous family?**
 
 A. One man having several wives\
 B. One woman having several husbands\
@@ -532,7 +541,7 @@ D. A family without children
 - It is an example of plural marriage.
 - Example: Toda tribe of the Nilgiri Hills.
 
-## **36. What change has been observed in the authority structure of modern Indian families?**
+### **36. What change has been observed in the authority structure of modern Indian families?**
 
 A. Increase in complete patriarchal dominance\
 B. Shift from authoritarian decisions towards democratic and egalitarian decisions\
@@ -557,7 +566,7 @@ D) A family living in two different cities
 Answer: B) Divorced parents form two separate households for the children
 
 
-## **38. Who argued that the nuclear family is most suitable for industrial society?**
+### **38. Who argued that the nuclear family is most suitable for industrial society?**
 
 A. M.N. Srinivas\
 B. Irawati Karve\
@@ -573,7 +582,7 @@ D. G.S. Ghurye
 - Individuals may need to move from one place to another for employment.
 - Smaller nuclear families can move more easily than large joint families.
 
-## **39. What is the main difference between a family and a household?**
+### **39. What is the main difference between a family and a household?**
 
 A. Family is based on kinship, whereas a household is based on common residence.\
 B. A household is always larger than a family.\
@@ -589,7 +598,7 @@ D. There is no difference between them.
 - Household members may or may not be related by blood or marriage.
 - Therefore, every household need not be a family.
 
-## **40. The Empty Nest Syndrome is a term used to describe:**
+### **40. The Empty Nest Syndrome is a term used to describe:**
 
 A. A family without children\
 B. The feeling of loneliness experienced by parents when their children leave home\
@@ -608,14 +617,14 @@ D. A family where both parents are employed
 
 **Total: 40 MCQs**, maintaining the original lecture sequence.
 
-# Chapter 2: Marriage
-## **Indian Society – Marriage: MCQs with Answers and Explanations**
+## Chapter 2: Marriage
+**Indian Society – Marriage: MCQs with Answers and Explanations**
 
 **APPSC Group 1 & Group 2 | Math Sticks by Bhagyasri**
 
 The questions are presented in the same order as the lecture, retaining the original four options, answers and explanations. Where the transcript does not provide complete options or information, I have marked it rather than inventing content.
 
-## **1. Who defined marriage as a relationship between one or more men and women, recognised by custom or law?**
+### **1. Who defined marriage as a relationship between one or more men and women, recognised by custom or law?**
 
 A. Edward Westermarck\
 B. D.N. Majumdar\
@@ -630,7 +639,7 @@ D. Kingsley Davis
 - He discussed this definition in his book *History of Human Marriage*.
 - The definition highlights the social and legal recognition of marriage.
 
-## **2. What is the practice called when a man marries his deceased wife's sister?**
+### **2. What is the practice called when a man marries his deceased wife's sister?**
 
 A. Levirate\
 B. Sororate\
@@ -646,7 +655,7 @@ D. Pratiloma Marriage
 - **Sororate = Marriage with deceased wife's sister.**
 - **Levirate = Marriage with deceased husband's brother.**
 
-## **3. Which type of marriage involves the union of one woman with several brothers at the same time?**
+### **3. Which type of marriage involves the union of one woman with several brothers at the same time?**
 
 A. Polygyny\
 B. Non-fraternal Polyandry\
@@ -665,7 +674,7 @@ D. Group Marriage
 - **Fraternal = Brothers.**
 - **Polyandry = One woman with multiple husbands.**
 
-## **4. What is the rule that requires an individual to marry within their own social group, caste or tribe called?**
+### **4. What is the rule that requires an individual to marry within their own social group, caste or tribe called?**
 
 A. Exogamy\
 B. Endogamy\
@@ -681,7 +690,7 @@ D. Anuloma Marriage
 - The Indian caste system traditionally follows the rule of caste endogamy.
 - It is associated with maintaining caste boundaries.
 
-## **5. According to ancient Hindu scriptures, what type of marriage involves giving a daughter to a virtuous and educated groom without accepting anything in return?**
+### **5. According to ancient Hindu scriptures, what type of marriage involves giving a daughter to a virtuous and educated groom without accepting anything in return?**
 
 A. Arsha Marriage\
 B. Daiva Marriage\
@@ -697,7 +706,7 @@ D. Brahma Marriage
 - No payment or bride price is accepted in return.
 - It is considered a religiously approved form of marriage.
 
-## **6. What is the practice of bride price commonly found in many tribal societies?**
+### **6. What is the practice of bride price commonly found in many tribal societies?**
 
 A. Payment made by the bride's family to the groom\
 B. Payment made by the groom's family to the bride's family\
@@ -715,7 +724,7 @@ D. A religious fee paid to the priest
   - Bride price: Groom's family pays the bride's family.
   - Dowry: Traditionally, the bride's family gives money or property to the groom's side.
 
-## **7. Anuloma marriage refers to a union between:**
+### **7. Anuloma marriage refers to a union between:**
 
 A. High-caste woman and low-caste man\
 B. High-caste man and low-caste woman\
@@ -730,7 +739,7 @@ D. Marriage within the same village
 - It is also called hypergamy.
 - Traditional Dharmashastra texts recognised this form to a limited extent.
 
-## **8. Under Muslim personal law, what is Mehr?**
+### **8. Under Muslim personal law, what is Mehr?**
 
 A. A gift given by the father to his daughter\
 B. A penalty imposed for divorce\
@@ -746,7 +755,7 @@ D. A religious tax
 - It provides financial security to the bride.
 - It is an important element of a Muslim marriage.
 
-## **9. Which type of Hindu marriage involves the groom giving a pair of cows and bulls to the bride's father?**
+### **9. Which type of Hindu marriage involves the groom giving a pair of cows and bulls to the bride's father?**
 
 A. Gandharva Marriage\
 B. Arsha Marriage\
@@ -761,7 +770,7 @@ D. Paishacha Marriage
 - Traditionally, this offering was associated with religious duties and rituals.
 - It was not considered an ordinary commercial purchase of the bride.
 
-## **10. In which year was the Special Marriage Act enacted, allowing inter-religious marriages without conversion?**
+### **10. In which year was the Special Marriage Act enacted, allowing inter-religious marriages without conversion?**
 
 A. 1955\
 B. 1956\
@@ -777,7 +786,7 @@ D. 1961
 - People belonging to different religions can marry under this Act without converting their religion.
 - The Hindu Marriage Act was enacted separately in 1955.
 
-## **11. Under Muslim personal law, what is the Iddat period?**
+### **11. Under Muslim personal law, what is the Iddat period?**
 
 A. The engagement period before marriage\
 B. The waiting period a woman observes before remarriage after divorce or her husband's death\
@@ -792,7 +801,7 @@ D. The period during which the marriage ceremony takes place
 - It is a period before she can remarry.
 - Its duration depends on the circumstances, such as divorce or widowhood.
 
-## **12. What is the tribal marriage custom in which the groom lives in the bride's house and works for her family to earn the right to marry her?**
+### **12. What is the tribal marriage custom in which the groom lives in the bride's house and works for her family to earn the right to marry her?**
 
 A. Marriage by Capture\
 B. Marriage by Exchange\
@@ -808,7 +817,7 @@ D. Marriage by Intrusion
 - When the groom cannot afford the bride price (Oli), he works in the bride's father's household.
 - His labour serves as an alternative to monetary payment.
 
-## **13. In which year was the Christian Marriage Act governing Christian marriages in India passed?**
+### **13. In which year was the Christian Marriage Act governing Christian marriages in India passed?**
 
 A. 1972\
 B. 1872\
@@ -823,7 +832,7 @@ D. 1937
 - It regulates Christian marriages in India.
 - It provides rules relating to solemnisation and registration of Christian marriages.
 
-## **14. What is Levirate marriage?**
+### **14. What is Levirate marriage?**
 
 A. Marriage with the deceased husband's brother\
 B. Marriage with the maternal uncle\
@@ -840,7 +849,7 @@ D. Marriage with the deceased husband's sister
   - Levirate = Deceased husband's brother.
   - Sororate = Deceased wife's sister.
 
-## **15. What is the tribal marriage practice in which a woman forcibly enters the house of her desired man and remains there until marriage takes place called?**
+### **15. What is the tribal marriage practice in which a woman forcibly enters the house of her desired man and remains there until marriage takes place called?**
 
 A. Marriage by Purchase\
 B. Marriage by Exchange\
@@ -857,7 +866,7 @@ D. Marriage by Intrusion
   - Ho tribe: Anadar.
   - Birhor tribe: Bolo Bapla.
 
-## **16. Nikah-e-Mut'ah is a form of marriage found among which Muslim community?**
+### **16. Nikah-e-Mut'ah is a form of marriage found among which Muslim community?**
 
 A. Sunni Muslims\
 B. Shia Muslims\
@@ -872,7 +881,7 @@ D. Protestant Christians
 - The duration of the marriage and Mehr are agreed upon in advance.
 - It is not recognised as a valid marriage by Sunni schools of Islamic law.
 
-## **17. Which type of Hindu marriage involves abducting a woman against her wishes and is considered an improper form of marriage?**
+### **17. Which type of Hindu marriage involves abducting a woman against her wishes and is considered an improper form of marriage?**
 
 A. Rakshasa Marriage\
 B. Paishacha Marriage\
@@ -887,7 +896,7 @@ D. Gandharva Marriage
 - It is one of the eight traditional forms of Hindu marriage.
 - It is considered a disapproved form.
 
-## **18. What is Cross-Cousin Marriage?**
+### **18. What is Cross-Cousin Marriage?**
 
 A. Marriage between a father's sister's child and a mother's brother's child\
 B. Marriage between the children of two brothers\
@@ -905,7 +914,7 @@ D. Marriage within the same Gotra
 - It is commonly associated with the South Indian kinship system.
 - It is also associated with the traditional practice of marrying certain cross-cousins, often called Mena­rikam in Telugu.
 
-## **19. Under the Hindu Marriage Act, how many generations are prohibited for marriage under the Sapinda rule on the father's side?**
+### **19. Under the Hindu Marriage Act, how many generations are prohibited for marriage under the Sapinda rule on the father's side?**
 
 A. Three generations\
 B. Seven generations\
@@ -922,7 +931,7 @@ D. Ten generations
 - The counting includes the person concerned as the first generation.
 - Marriage between Sapindas is prohibited unless a recognised custom permits it.
 
-## **20. Among which tribal community is the practice of Marriage by Trial, where a man must prove his bravery, found?**
+### **20. Among which tribal community is the practice of Marriage by Trial, where a man must prove his bravery, found?**
 
 A. Santhals\
 B. Bhils\
@@ -938,7 +947,7 @@ D. Nagas
 - Young men demonstrate their courage and strength in a traditional contest.
 - The winner may get the opportunity to marry the woman of his choice.
 
-## **21. Under which section of the Hindu Marriage Act, 1955, is divorce by mutual consent permitted?**
+### **21. Under which section of the Hindu Marriage Act, 1955, is divorce by mutual consent permitted?**
 
 A. Section 10\
 B. Section 13B\
@@ -953,7 +962,7 @@ D. Section 24
 - Both husband and wife jointly seek dissolution of marriage.
 - They must satisfy the statutory conditions under the Act.
 
-## **22. Under Muslim law, what is the divorce initiated by the wife, generally involving the return or settlement of Mehr, called?**
+### **22. Under Muslim law, what is the divorce initiated by the wife, generally involving the return or settlement of Mehr, called?**
 
 A. Talaq-e-Tafweez\
 B. Mubarat\
@@ -968,7 +977,7 @@ D. Lian
 - It generally involves an arrangement concerning Mehr or other consideration.
 - It is different from Mubarat, which is based on mutual agreement between husband and wife.
 
-## **23. Under which section of the Hindu Marriage Act does Restitution of Conjugal Rights (RCR) come?**
+### **23. Under which section of the Hindu Marriage Act does Restitution of Conjugal Rights (RCR) come?**
 
 A. Section 9\
 B. Section 11\
@@ -983,7 +992,7 @@ D. Section 5
 - When one spouse withdraws from the society of the other without reasonable excuse, the aggrieved spouse may approach the court.
 - The court can grant a decree subject to the statutory conditions.
 
-## **24. In Muslim marriage, Talaq-e-Hasan is considered:**
+### **24. In Muslim marriage, Talaq-e-Hasan is considered:**
 
 A. Instant triple talaq\
 B. Revocable divorce pronounced in three separate periods\
@@ -998,7 +1007,7 @@ D. Divorce only through a court
 - It is not the same as instant triple talaq.
 - It allows an opportunity for reconciliation during the prescribed period.
 
-## **25. Under Section 11 of the Hindu Marriage Act, 1955, which of the following is NOT a ground for declaring a marriage void?**
+### **25. Under Section 11 of the Hindu Marriage Act, 1955, which of the following is NOT a ground for declaring a marriage void?**
 
 A. Bigamy\
 B. Marriage within prohibited Sapinda relationships\
@@ -1017,7 +1026,7 @@ D. Impotency
 - Impotency is not a ground under Section 11.
 - Under Section 12, a marriage may be voidable in specified circumstances, including non-consummation due to the respondent's impotence.
 
-## **26. What was the major judgment in the 2017 Shayara Bano v. Union of India case?**
+### **26. What was the major judgment in the 2017 Shayara Bano v. Union of India case?**
 
 A. Legalised polygamy\
 B. Prohibited instant triple talaq\
@@ -1032,7 +1041,7 @@ D. Permitted only civil marriages
 - The Court set aside the practice of instant triple talaq (Talaq-e-Biddat).
 - It became a landmark judgment concerning Muslim women's rights.
 
-## **27. Under the Dissolution of Muslim Marriages Act, 1939, if the husband's whereabouts have not been known, after how many years can the wife seek divorce?**
+### **27. Under the Dissolution of Muslim Marriages Act, 1939, if the husband's whereabouts have not been known, after how many years can the wife seek divorce?**
 
 A. One year\
 B. Two years\
@@ -1046,7 +1055,7 @@ D. Five years
 - Section 2(i) of the Dissolution of Muslim Marriages Act, 1939, provides this ground.
 - A Muslim woman may seek dissolution if her husband's whereabouts have not been known for four years.
 
-## **28. Under the Prohibition of Child Marriage Act, 2006, what is the minimum marriage age for men and women in India?**
+### **28. Under the Prohibition of Child Marriage Act, 2006, what is the minimum marriage age for men and women in India?**
 
 A. Not completely provided in the transcript\
 B. Not completely provided in the transcript\
@@ -1062,7 +1071,7 @@ D. Not completely provided in the transcript
   - Female: **18 years**.
 - These are the minimum ages prescribed under the Prohibition of Child Marriage Act, 2006.
 
-## **29. A relationship in which a couple lives together without getting married is legally termed:**
+### **29. A relationship in which a couple lives together without getting married is legally termed:**
 
 A. Formal Marriage\
 B. Living Relationship\
@@ -1077,7 +1086,7 @@ D. Void Marriage
 - The Supreme Court of India has recognised legal protections for women in certain qualifying live-in relationships.
 - The Protection of Women from Domestic Violence Act, 2005, includes relationships in the nature of marriage within its scope.
 
-## **30. Under Muslim divorce law, what does Mubarat mean?**
+### **30. Under Muslim divorce law, what does Mubarat mean?**
 
 A. Divorce given only by the husband\
 B. Divorce given only by the wife\
@@ -1092,7 +1101,7 @@ D. Divorce through a religious leader
 - Both husband and wife mutually agree to dissolve their marriage.
 - It differs from Khula, which is initiated by the wife.
 
-## **31. In which year did the Indian Parliament enact the Dowry Prohibition Act?**
+### **31. In which year did the Indian Parliament enact the Dowry Prohibition Act?**
 
 A. 1955\
 B. 1961\
@@ -1107,7 +1116,7 @@ D. 1986
 - It prohibits giving, taking and demanding dowry.
 - It is an important law aimed at preventing dowry-related exploitation.
 
-## **32. What is the tribal marriage practice in which a groom and bride elope with the bride's consent, generally to avoid the burden of bride price, called?**
+### **32. What is the tribal marriage practice in which a groom and bride elope with the bride's consent, generally to avoid the burden of bride price, called?**
 
 A. Marriage by Capture\
 B. Marriage by Exchange\
@@ -1122,7 +1131,7 @@ D. Marriage by Service
 - It is sometimes practised to avoid difficulties associated with traditional marriage negotiations.
 - The lecture connects this practice with avoiding the payment of Oli (bride price).
 
-## **33. What is Sororal Polygyny?**
+### **33. What is Sororal Polygyny?**
 
 A. One man marries several sisters\
 B. One woman marries several brothers\
@@ -1138,7 +1147,7 @@ D. Marriage with women belonging to different tribes
 - **Sororal = Sisters.**
 - **Polygyny = One man with multiple wives.**
 
-## **34. What is Parallel-Cousin Marriage?**
+### **34. What is Parallel-Cousin Marriage?**
 
 A. Marriage with the father's sister's daughter\
 B. Marriage with the mother's brother's daughter\
@@ -1157,7 +1166,7 @@ D. Marriage between distant relatives
   - Cross-cousins: Children of opposite-sex siblings.
   - Parallel cousins: Children of same-sex siblings.
 
-## **35. In which type of tribal marriage is a mock fight organised between the groom's party and the bride's party?**
+### **35. In which type of tribal marriage is a mock fight organised between the groom's party and the bride's party?**
 
 A. Marriage by Purchase\
 B. Marriage by Capture\
@@ -1173,7 +1182,7 @@ D. Marriage by Trial
 - It symbolically represents the capture of the bride.
 - This is a traditional description of the custom, not a justification of forced marriage.
 
-## **36. In the Lata Singh v. State of Uttar Pradesh case, what important judgment did the Supreme Court give?**
+### **36. In the Lata Singh v. State of Uttar Pradesh case, what important judgment did the Supreme Court give?**
 
 A. Ban on triple talaq\
 B. Right to inter-caste marriage\
@@ -1188,7 +1197,7 @@ D. Women's property rights
 - It recognised the right to inter-caste marriage.
 - The judgment emphasised individual liberty and freedom of choice in marriage.
 
-## **37. What is the form of divorce under Muslim law when a wife accuses her husband of adultery and cannot prove the allegation?**
+### **37. What is the form of divorce under Muslim law when a wife accuses her husband of adultery and cannot prove the allegation?**
 
 A. Mubarat\
 B. Khula\
@@ -1203,7 +1212,7 @@ D. Iddat
 - It involves a formal accusation and the prescribed legal process.
 - It is different from Khula and Mubarat.
 
-## **38. What is the maximum punishment for taking or abetting dowry under the Dowry Prohibition Act, 1961?**
+### **38. What is the maximum punishment for taking or abetting dowry under the Dowry Prohibition Act, 1961?**
 
 A. One year imprisonment and a fine\
 B. Minimum five years' imprisonment and a fine of ₹15,000 or the value of the dowry, whichever is greater\
@@ -1220,7 +1229,7 @@ D. Death penalty
   - Fine of not less than ₹15,000 or the value of the dowry, whichever is greater.
 - The Act provides limited statutory exceptions for presents given without demand, subject to prescribed conditions.
 
-## **39. A Hindu marriage can be declared voidable under Section 12 of the Hindu Marriage Act if:**
+### **39. A Hindu marriage can be declared voidable under Section 12 of the Hindu Marriage Act if:**
 
 A. The marriage was not registered\
 B. Consent was obtained by force or fraud\
@@ -1235,7 +1244,7 @@ D. The wife cannot cook
 - A marriage may be annulled if consent was obtained by force or fraud concerning the nature of the ceremony or a material fact or circumstance concerning the respondent.
 - Non-registration alone does not make a Hindu marriage voidable.
 
-## **40. In Namboodiri Brahmin families, what was the practice in which only the eldest son married within his own community, while younger sons sought relationships outside the community called?**
+### **40. In Namboodiri Brahmin families, what was the practice in which only the eldest son married within his own community, while younger sons sought relationships outside the community called?**
 
 A. Endogamy\
 B. Anuloma Marriage\
@@ -1252,7 +1261,7 @@ D. Group Marriage
 - One traditional objective was to prevent division of family property.
 - **Primogeniture:** A system in which inheritance or family privileges are concentrated in the eldest child, traditionally the eldest son in this context.
 
-## **41. Which section of the Criminal Procedure Code provides the right to maintenance for a wife who is unable to maintain herself?**
+### **41. Which section of the Criminal Procedure Code provides the right to maintenance for a wife who is unable to maintain herself?**
 
 A. Section 498A\
 B. Section 125\
@@ -1267,7 +1276,7 @@ D. Section 376
 - It provided a legal remedy against neglect or refusal to maintain eligible dependants.
 - The corresponding maintenance provision under the Bharatiya Nagarik Suraksha Sanhita, 2023, is **Section 144**, effective from 1 July 2024.
 
-## **42. In which year was a bill proposed to include irretrievable breakdown of marriage as a ground for divorce in India?**
+### **42. In which year was a bill proposed to include irretrievable breakdown of marriage as a ground for divorce in India?**
 
 A. 1955\
 B. 1976\
@@ -1282,7 +1291,7 @@ D. 2021
 - Irretrievable breakdown means the marriage has broken down beyond the possibility of reconciliation.
 - The bill was not enacted into law.
 
-## **43. Bigamy is a punishable offence under which section of the Indian Penal Code?**
+### **43. Bigamy is a punishable offence under which section of the Indian Penal Code?**
 
 A. Section 494\
 B. Section 497\
@@ -1297,7 +1306,7 @@ D. Section 506
 - It dealt with the offence of bigamy, subject to legal exceptions.
 - The corresponding provision under the Bharatiya Nyaya Sanhita, 2023, is **Section 82**.
 
-## **44. What is the significance of the Sarla Mudgal v. Union of India case?**
+### **44. What is the significance of the Sarla Mudgal v. Union of India case?**
 
 A. Property rights of daughters\
 B. Validity of a second marriage after conversion to Islam\
@@ -1312,7 +1321,7 @@ D. Same-sex marriage
 - The Court held that conversion alone does not dissolve the first marriage.
 - A second marriage during the subsistence of the first marriage can amount to bigamy and attract legal consequences.
 
-## **45. Under the Protection of Women from Domestic Violence Act, 2005, in which type of relationship can a woman seek protection?**
+### **45. Under the Protection of Women from Domestic Violence Act, 2005, in which type of relationship can a woman seek protection?**
 
 A. Only a legally registered marriage\
 B. Only a blood relationship\
@@ -1328,7 +1337,7 @@ D. Only a business relationship
 - Its scope includes domestic relationships and qualifying live-in relationships in the nature of marriage.
 - It provides remedies such as protection orders, residence orders and monetary relief.
 
-## **46. Which of the following is a characteristic of modern marriage in India?**
+### **46. Which of the following is a characteristic of modern marriage in India?**
 
 A. Increase in age at marriage\
 B. Shift from sacred to contractual understanding\
@@ -1344,7 +1353,7 @@ Modern marriage in India is undergoing several changes:
 - **Sacred to contractual understanding:** Marriage is increasingly viewed through legal rights and obligations, alongside its religious and social significance.
 - **Individual choice:** Personal preference and partner choice are gaining importance over family pressure.
 
-## **47. Which case led the Supreme Court to decriminalise adultery in 2018?**
+### **47. Which case led the Supreme Court to decriminalise adultery in 2018?**
 
 A. Joseph Shine v. Union of India\
 B. Navtej Singh Johar v. Union of India\
@@ -1360,7 +1369,7 @@ D. Maneka Gandhi case
 - The Court held that the provision violated constitutional principles of equality and individual autonomy.
 - Adultery is no longer a criminal offence, although it can remain a ground for divorce under applicable matrimonial laws.
 
-## **48. The traditional Illarikam system in tribal marriages is equivalent to which type of marriage?**
+### **48. The traditional Illarikam system in tribal marriages is equivalent to which type of marriage?**
 
 A. Marriage by Capture\
 B. Marriage by Service\
@@ -1375,7 +1384,7 @@ D. Marriage by Trial
 - It is associated with the groom serving or supporting the bride's family.
 - Therefore, the lecture connects it with marriage by service.
 
-## **49. Why are cousin marriages generally prohibited in North India but traditionally practised in parts of South India?**
+### **49. Why are cousin marriages generally prohibited in North India but traditionally practised in parts of South India?**
 
 A. Gotra Exogamy\
 B. Village Exogamy\
@@ -1391,7 +1400,7 @@ D. Clan Endogamy
 - Certain South Indian communities traditionally permit cross-cousin marriages through recognised customs.
 - Under the Hindu Marriage Act, a recognised custom can provide an exception to the prohibited relationship rules.
 
-## **50. Which Indian state was the first to implement the Uniform Civil Code (UCC), which standardises marriage and divorce laws across religions?**
+### **50. Which Indian state was the first to implement the Uniform Civil Code (UCC), which standardises marriage and divorce laws across religions?**
 
 A. Goa\
 B. Uttarakhand\
@@ -1406,7 +1415,7 @@ D. Andhra Pradesh
 - The Uniform Civil Code, 2024, came into force in Uttarakhand on **27 January 2025**.
 - It provides common legal provisions concerning matters including marriage, divorce, succession and live-in relationships, subject to its scope and exceptions.
 
-## **Important source-related corrections**
+### **Important source-related corrections**
 
 A few points in the lecture need attention before memorising them for APPSC:
 
