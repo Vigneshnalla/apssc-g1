@@ -31,16 +31,14 @@
 
 ## **3. Varna and Jati**
 
-| Basis       | Varna                                       | Jati                                              |
-| ----------- | ------------------------------------------- | ------------------------------------------------- |
-| Meaning     | Four broad social categories                | Numerous birth-based social groups                |
-| Number      | Four                                        | Thousands                                         |
-| Nature      | Normative and pan-Indian model              | Local and regional social reality                 |
-| Membership  | Linked to traditional social classification | Generally determined by birth                     |
-| Marriage    | Broad ideological framework                 | Endogamy is a key feature                         |
-| Occupation  | Traditional division of social functions    | Customary occupations linked to particular groups |
-| Social rank | Broad hierarchical model                    | Local rank varies by region                       |
-| Example     | Brahmana, Kshatriya, Vaishya, Shudra        | Reddy, Kamma, Mala, Madiga, etc.                  |
+### PYQ & Exam Quick Bits (Varna vs. Jati)
+
+* **Etymology:** *Varna* = Sanskrit root **Vri** (color/choice/function); *Jati* = Sanskrit root **Jan** (birth).
+* **M.N. Srinivas's View:** Varna is the textual **"Book-View"**; Jati is the actual operational **"Field-View"**.
+* **Mobility:** Varna hierarchy is fixed; Jati permits **middle-level mobility** via **Sanskritization** (M.N. Srinivas).
+* **Marriage Rule:** Jati is **endogamous** (marry within Jati), while its internal clans (*Gotra* / *Intiperu*) are **exogamous** (marry outside).
+* **First Scriptural Mention:** Four Varnas appear in the **Purusha Sukta** (Rig Veda, 10th Mandala).
+               |
 
 - **Varna = four-fold classification.**
 - **Jati = actual local caste group.**
@@ -49,21 +47,14 @@
 
 ## **4. Caste and Class**
 
-| Basis           | Caste                     | Class                                        |
-| --------------- | ------------------------- | -------------------------------------------- |
-| Membership      | Generally by birth        | Based mainly on economic and social position |
-| Nature          | Ascriptive                | More achievement-oriented                    |
-| Social mobility | Traditionally restricted  | Relatively open                              |
-| Marriage        | Endogamy is common        | No general rule of endogamy                  |
-| Occupation      | Traditionally hereditary  | Comparatively flexible                       |
-| Hierarchy       | Ritual and social ranking | Economic and status ranking                  |
-| Boundaries      | Relatively closed         | Relatively open                              |
+- **Core distinction:** **Caste** is a **closed, ascriptive** system (status fixed by birth and ritual purity), whereas **Class** is an **open, achievement-oriented** system (status based on wealth, education, and occupation).
 
 **Thinkers**
 
-- **MacIver and Page:** Distinguished caste and class through the nature of social stratification and social mobility.
-- **Andre Beteille:** *Caste, Class and Power* (1965) — village study of Sripuram, Tamil Nadu.
-- Beteille examined the relationship between ritual status, economic position and political power.
+- **MacIver and Page:** Distinguished caste and class through social stratification and mobility (*"When status is wholly predetermined... class takes the extreme form of caste"*).
+- **Max Weber:** Defined caste as a **"closed status group"** with restricted social mobility.
+- **B.R. Ambedkar:** Defined caste as an **"enclosed class"** (*Castes in India*, 1916).
+- **André Béteille:** *Caste, Class and Power* (1965) — village study of **Sripuram, Tamil Nadu**; showed that ritual status (caste), economic position (class), and political power are no longer strictly tied together in modern India.
 
 ## **5. Important Sociological Concepts and Thinkers**
 
