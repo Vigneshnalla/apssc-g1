@@ -4,6 +4,7 @@
 
 - [Chapter 1: Family](#chapter-1-family)
 - [Chapter 2: Marriage](#chapter-2-marriage)
+- [Chapter 3: Kinship](#chapter-3-kinship)
 
 ## Chapter 1: Family
 
@@ -707,20 +708,21 @@ D. Brahma Marriage
 - It is considered a religiously approved form of marriage.
 
 
-6. What is the practice of bride price commonly found in many tribal societies?
+### **6. What is the practice of bride price commonly found in many tribal societies?**
 
-A. Payment made by the bride's family to the groom
-B. Payment made by the groom's family to the bride's family
-C. A tax paid to the tribal chief
+A. Payment made by the bride's family to the groom\
+B. Payment made by the groom's family to the bride's family\
+C. A tax paid to the tribal chief\
 D. A religious fee paid to the priest
-Answer: B. Payment made by the groom's family to the bride's family
-Explanation:
-• Bride price is an amount of money or goods given by the groom or his family to the bride's family.
-• It is traditionally considered compensation for the bride leaving her parental household.
-• In the lecture, this practice is referred to as Oli.
-• Bride price and dowry are different:
-	• Bride price: Groom's family pays the bride's family.
-  
+
+**Answer: B. Payment made by the groom's family to the bride's family**
+
+**Explanation:**
+
+- Bride price is money or goods given by the groom or his family to the bride's family.
+- In the lecture, this practice is called *Oli*.
+- Bride price is paid by the groom's family; dowry is conventionally transferred from the bride's family to the groom or his family.
+
 ### **7. Anuloma marriage refers to a union between:**
 
 A. High-caste woman and low-caste man\
@@ -1423,3 +1425,595 @@ A few points in the lecture need attention before memorising them for APPSC:
 5. **Question 28:** The original lecture does not provide the marriage-age options completely. Remember the current statutory ages: male 21 years and female 18 years.
 
 **Completed: All 50 Marriage MCQs in the original lecture order.**
+
+
+## Chapter 3: Kinship
+
+**MCQs with Answers and Explanations**
+
+The questions are arranged in the **same order as the lecture**. I have retained the original options and answers wherever they are present in the transcript. Where the lecture does not provide the options or complete answer, I have marked that clearly instead of inventing them.
+
+## **Questions 1–10**
+
+**1. Who defined kinship as a system of socially recognised relationships based on biological ties (descent) and marriage?**
+
+A. Radcliffe-Brown\
+B. A. R. Radcliffe-Brown\
+C. W. H. R. Rivers\
+D. G. P. Murdock
+
+**Answer: C. W. H. R. Rivers**
+
+**Explanation:** According to the lecture, W. H. R. Rivers defined kinship in terms of relationships based on descent and marriage.
+
+**2. According to G. P. Murdock, how many types of primary kin are there in a kinship system?**
+
+A. 8\
+B. 33\
+C. 151\
+D. 7
+
+**Answer: A. 8**
+
+**Explanation:** Murdock identified eight types of primary kin:
+
+- Seven are blood relatives.
+- One is a spouse, related through marriage.
+
+**3. What is the kinship custom in which a husband follows strict rules along with his pregnant wife or during childbirth?**
+
+A. Teknonymy\
+B. Couvade\
+C. Avoidance\
+D. Avunculate
+
+**Answer: B. Couvade**
+
+**Explanation:** Couvade is a custom in which the husband symbolically shares the experience of childbirth by following certain restrictions and practices when his wife gives birth.
+
+**4. How can a secondary kin be defined?**
+
+A. A relative connected only through marriage\
+B. A primary relative of one of our primary relatives\
+C. A distant relative within the tribe\
+D. A relative connected only through blood
+
+**Answer: B. A primary relative of one of our primary relatives**
+
+**Explanation:** A secondary kin is the primary relative of our primary relative.
+
+Example: Your father's father (grandfather) is your secondary kin.
+
+**5. In which book did Irawati Karve classify India's kinship system into four cultural zones?**
+
+A. Social Structure\
+B. Kinship and Marriage\
+C. Kinship Organization in India\
+D. Elementary Structures of Kinship
+
+**Answer: C. Kinship Organization in India**
+
+**Explanation:** Irawati Karve discussed Indian kinship systems in *Kinship Organization in India*, published in 1953.
+
+**6. What is the practice of addressing a person by their child's name instead of their own name called?**
+
+A. Amitate\
+B. Teknonymy\
+C. Joking Relationship\
+D. Lineage
+
+**Answer: B. Teknonymy**
+
+**Explanation:** Teknonymy means addressing parents through the name of their child.
+
+Example: Calling a person “Ravi's father” instead of using their personal name.
+
+**7. According to Irawati Karve's classification, which zone follows Sapinda and Gotra exogamy rules and prohibits cross-cousin marriage?**
+
+A. South Zone\
+B. West Zone\
+C. East Zone\
+D. North Zone
+
+**Answer: D. North Zone**
+
+**Explanation:** The North Indian kinship zone generally follows strict Gotra and Sapinda exogamy rules. Marriage between certain close blood relatives is prohibited.
+
+**8. What is descent traced only through the mother's side called?**
+
+A. Patrilineal Descent\
+B. Matrilineal Descent\
+C. Bilateral Descent\
+D. Double Descent
+
+**Answer: B. Matrilineal Descent**
+
+**Explanation:** In matrilineal descent, lineage and inheritance are traced through the mother's side. Descent may pass through daughters or a woman's sister's children, depending on the society.
+
+**9. Which of the following is an example of a joking relationship in kinship?**
+
+A. Mother-in-law and son-in-law\
+B. Father and daughter\
+C. Brother-in-law and sister-in-law\
+D. Maternal uncle and daughter-in-law
+
+**Answer: C. Brother-in-law and sister-in-law**
+
+**Explanation:** A joking relationship permits humour and friendly teasing between particular relatives. The lecture also mentions relationships such as grandfather and grandchild.
+
+**10. Amitate refers to the special social status and role given to which relative?**
+
+A. Maternal uncle\
+B. Father's sister\
+C. Paternal aunt or elder paternal aunt\
+D. Father's brother or elder paternal uncle
+
+**Answer: B. Father's sister**
+
+**Explanation:** Amitate refers to the special position and importance given to the father's sister in certain family or ritual contexts.
+
+## **Questions 11–20**
+
+**11. Which of the following is an example of an affinal kin?**
+
+A. Father\
+B. Sister\
+C. Brother-in-law\
+D. Son
+
+**Answer: C. Brother-in-law**
+
+**Explanation:** Affinal kin are relatives connected through marriage rather than through blood.
+
+Examples include:
+
+- Brother-in-law
+- Mother-in-law
+- Father-in-law
+
+**12. The kinship custom called Avunculate gives special importance to which relative?**
+
+A. Father's sister\
+B. Mother's brother\
+C. Father's brother\
+D. Father's younger sister
+
+**Answer: B. Mother's brother**
+
+**Explanation:** Avunculate refers to the special role and authority given to the maternal uncle in certain societies, particularly matrilineal societies.
+
+**13. In which type of descent do property and family lineage pass from father to son?**
+
+A. Matrilineal\
+B. Patrilineal\
+C. Bilineal\
+D. Ambilineal
+
+**Answer: B. Patrilineal**
+
+**Explanation:** Patrilineal descent traces family lineage through the father's side. In this system, property and family identity commonly pass through the male line.
+
+**14. According to G. P. Murdock, how many types of tertiary kin are there?**
+
+A. 33\
+B. 151\
+C. 8\
+D. 116
+
+**Answer: B. 151**
+
+**Explanation:** Tertiary kin are the primary relatives of our secondary relatives. Murdock identified 151 types of tertiary kin.
+
+**15. According to Irawati Karve, which zone gives the greatest importance to cross-cousin marriage?**
+
+A. North Zone\
+B. South Zone\
+C. West Zone\
+D. East Zone
+
+**Answer: B. South Zone**
+
+**Explanation:** Cross-cousin marriage is commonly found in South Indian kinship systems.
+
+Examples include marriage with:
+
+- Mother's brother's daughter.
+- Father's sister's son.
+
+**16. What is the custom in which a woman maintains social distance from relatives such as her father-in-law or brother-in-law called?**
+
+A. Joking Relationship\
+B. Paternal Naming\
+C. Avoidance Relationship\
+D. Couvade
+
+**Answer: C. Avoidance Relationship**
+
+**Explanation:** Avoidance refers to a customary social distance maintained between particular relatives due to respect, tradition or social restrictions.
+
+**17. Which of the following is NOT a primary kin?**
+
+A. Husband\
+B. Father's brother or paternal uncle\
+C. Mother\
+D. Daughter
+
+**Answer: B. Father's brother or paternal uncle**
+
+**Explanation:** A primary kin is directly related to a person, such as a parent, child or spouse.
+
+Your father's brother is your father's primary relative. Therefore, he is your secondary kin.
+
+**18. The Khasi and Garo tribes of Meghalaya follow which type of kinship system?**
+
+A. Patrilineal\
+B. Matrilineal\
+C. Neolocal\
+D. Avunculocal
+
+**Answer: B. Matrilineal**
+
+**Explanation:** Khasi and Garo societies are known for matrilineal descent, in which lineage is traced through the mother's side.
+
+**19. In kinship terminology, what does lineage refer to?**
+
+A. Only relatives connected through marriage\
+B. A group of people descended from a known common ancestor\
+C. A group of friends\
+D. People living in the same village
+
+**Answer: B. A group of people descended from a known common ancestor**
+
+**Explanation:** A lineage is a descent group whose members trace their ancestry to a known common ancestor.
+
+**20. According to Irawati Karve, what is the main difference between North Indian and South Indian kinship systems?**
+
+**Options:** Not provided in the transcript.
+
+**Answer: C.** The lecture gives option C as the answer, but it does not provide the wording of the options or the complete explanation.
+
+**Explanation:** The transcript does not contain enough information to reproduce the exact option or explanation. I have retained the answer letter without guessing its wording.
+
+## **Questions 21–30**
+
+**21. How is Gotra different from lineage?**
+
+A. The ancestor cannot be identified exactly\
+B. It is based only on marriage\
+C. Its members do not have blood relationships\
+D. It is smaller than a lineage
+
+**Answer: A. The ancestor cannot be identified exactly**
+
+**Explanation:** According to the lecture, Gotra is associated with a common ancestral origin, but the exact ancestor is not necessarily identifiable.
+
+**22. Which of the following is an example of a primary affinal kin?**
+
+A. Mother\
+B. Father\
+C. Wife\
+D. Son
+
+**Answer: C. Wife**
+
+**Explanation:** A wife is a primary kin connected through marriage. Affinal relationships are relationships established through marriage.
+
+**23. In South Indian kinship, what is the marriage of a person with his elder sister's daughter called?**
+
+A. Parallel-cousin marriage\
+B. Cross-cousin marriage\
+C. Uncle-niece marriage\
+D. Brother-in-law marriage
+
+**Answer: C. Uncle-niece marriage**
+
+**Explanation:** The lecture identifies the marriage of a man with his sister's daughter as uncle-niece marriage.
+
+**24. Who is the author of the book *Social Structure*, which is important in kinship studies?**
+
+**Options:** The lecture does not provide the complete options.
+
+**Answer: B. G. P. Murdock**
+
+**Explanation:** G. P. Murdock wrote *Social Structure*, an important work in social anthropology and kinship studies.
+
+**25. If a person uses the same term for his father and his father's brother, what type of kinship terminology is used?**
+
+A. Descriptive Terminology\
+B. Classificatory Terminology\
+C. Avoidance Terminology\
+D. Technical Terminology
+
+**Answer: B. Classificatory Terminology**
+
+**Explanation:** Classificatory terminology groups different relatives under the same kinship term.
+
+Example: Using the same word for one's father and father's brother.
+
+**26. What does exogamy mean in kinship?**
+
+A. Marrying within one's own group\
+B. Marrying outside one's own group\
+C. Having more than one marriage\
+D. Remaining unmarried
+
+**Answer: B. Marrying outside one's own group**
+
+**Explanation:** Exogamy is the rule that requires a person to marry outside a particular social group, such as a Gotra or clan.
+
+**27. What is a common characteristic of the East Zone in Irawati Karve's classification?**
+
+A. Strict veiling system\
+B. Only patrilineal descent\
+C. A mixture of patrilineal and matrilineal systems\
+D. Absence of kinship relationships
+
+**Answer: C. A mixture of patrilineal and matrilineal systems**
+
+**Explanation:** According to the lecture, the East Zone shows a mixture of patrilineal and matrilineal descent systems.
+
+**28. What is Sororate marriage?**
+
+A. A man marrying his deceased wife's sister\
+B. A woman marrying her deceased husband's brother\
+C. Marrying a cousin\
+D. Marrying outside one's caste
+
+**Answer: A. A man marrying his deceased wife's sister**
+
+**Explanation:** Sororate is a marriage custom in which a man marries his deceased wife's sister.
+
+**29. Parallel cousins are the children of whom?**
+
+A. Father's brother or mother's sister\
+B. Father's sister or mother's brother\
+C. Friends\
+D. Neighbours
+
+**Answer: A. Father's brother or mother's sister**
+
+**Explanation:** Parallel cousins are the children of:
+
+- Father's brother.
+- Mother's sister.
+
+Children of father's sister or mother's brother are cross-cousins.
+
+**30. Who divided kinship terms into terms of address and terms of reference?**
+
+A. Irawati Karve\
+B. L. H. Morgan\
+C. W. H. R. Rivers\
+D. A. R. Radcliffe-Brown
+
+**Answer: B. L. H. Morgan**
+
+**Explanation:** L. H. Morgan is associated with the study of kinship terminology and the distinction between descriptive and classificatory systems.
+
+## **Questions 31–40**
+
+**31. Which of the following is an example of tertiary kin?**
+
+A. Father's brother\
+B. Wife's brother\
+C. Father's brother's son\
+D. Mother's sister
+
+**Answer: C. Father's brother's son**
+
+**Explanation:** The lecture identifies the father's brother's son (paternal uncle's son) as an example of tertiary kin.
+
+**32. Levirate marriage is a custom in which a woman marries whom?**
+
+A. Her deceased husband's brother\
+B. Her deceased wife's sister\
+C. Her maternal uncle\
+D. Her paternal aunt's son
+
+**Answer: A. Her deceased husband's brother**
+
+**Explanation:** Levirate is a marriage custom in which a widow marries her deceased husband's brother.
+
+**33. Which of the following kinship terms is an example of descriptive terminology?**
+
+A. Uncle\
+B. Father\
+C. Cousin\
+D. Parent
+
+**Answer: B. Father**
+
+**Explanation:** Descriptive terminology identifies a specific relationship. The term “father” refers to a particular relationship, whereas terms such as “uncle” can group several different relatives.
+
+**34. According to Irawati Karve's classification, in which regions are the characteristics of the West Zone found?**
+
+A. Only Punjab and Haryana\
+B. Only Kerala and Tamil Nadu\
+C. Maharashtra and Gujarat\
+D. Odisha and West Bengal
+
+**Answer: C. Maharashtra and Gujarat**
+
+**Explanation:** The Western Zone includes areas such as Maharashtra and Gujarat. According to the lecture, it shows a combination of certain North Indian and South Indian kinship characteristics.
+
+**35. What does a moiety mean in a kinship system?**
+
+A. A group of three Gotras\
+B. Division of society into two equal halves based on descent\
+C. Marriage within the same family\
+D. A small nuclear family
+
+**Answer: B. Division of society into two equal halves based on descent**
+
+**Explanation:** A moiety is one of the two major descent-based divisions of a society.
+
+**36. In uxorilocal residence, where do the married couple live after marriage?**
+
+A. With the husband's parents\
+B. With the wife's parents\
+C. In a completely new place\
+D. In the maternal uncle's house
+
+**Answer: B. With the wife's parents**
+
+**Explanation:** Uxorilocal residence means that the married couple lives with or near the wife's family.
+
+It is also associated with matrilocal residence.
+
+**37. Which kinship scholar is associated with the Alliance Theory?**
+
+**Options:** The lecture does not provide the complete options.
+
+**Answer: A. Claude Lévi-Strauss**
+
+**Explanation:** Claude Lévi-Strauss is associated with Alliance Theory, which explains kinship through marriage exchanges and relationships between groups.
+
+**38. What does neolocal residence refer to?**
+
+A. Living with the groom's family\
+B. Living with the bride's family\
+C. Setting up an independent household\
+D. Living in the village temple
+
+**Answer: C. Setting up an independent household**
+
+**Explanation:** Neolocal residence means that the married couple establishes a new and independent household instead of living with either the husband's or wife's family.
+
+**39. What does Sapinda mean in North Indian kinship?**
+
+A. People belonging to different religions\
+B. Blood relatives who offer Pinda to the same ancestors\
+C. People living in the same house\
+D. Friends who are like brothers
+
+**Answer: B. Blood relatives who offer Pinda to the same ancestors**
+
+**Explanation:** The lecture explains Sapinda relationships through the idea of people connected by common ancestors to whom Pinda offerings are made.
+
+**40. Who are called fictive kin?**
+
+A. Actual blood relatives\
+B. Relatives connected through marriage\
+C. People who are not related by blood or marriage but are treated as kin\
+D. Family enemies
+
+**Answer: C. People who are not related by blood or marriage but are treated as kin**
+
+**Explanation:** Fictive kin are people who do not have a biological or marital relationship but are socially treated like family members.
+
+## **Questions 41–50**
+
+**41. In the context of kinship, moieties are usually found in which type of societies?**
+
+A. Modern urban societies\
+B. Industrial societies\
+C. Tribal societies\
+D. Globalised societies
+
+**Answer: C. Tribal societies**
+
+**Explanation:** Moieties are commonly associated with tribal societies, where communities may be divided into two major descent-based groups.
+
+**42. Which of the following is an example of a maternal kin?**
+
+A. Father's brother\
+B. Mother's brother\
+C. Father's sister\
+D. Father's father
+
+**Answer: B. Mother's brother**
+
+**Explanation:** A maternal uncle is the mother's brother. He belongs to the maternal side of a person's family.
+
+**43. Endogamy means marrying within a particular group. In India, it is commonly associated with which group?**
+
+A. Gotra\
+B. Village\
+C. Caste\
+D. Lineage
+
+**Answer: C. Caste**
+
+**Explanation:** Caste is traditionally an endogamous group. Members are generally expected to marry within their own caste.
+
+**44. Who introduced the concepts of descriptive and classificatory kinship terms?**
+
+**Options:** The lecture does not provide the complete options.
+
+**Answer: A. L. H. Morgan**
+
+**Explanation:** Lewis Henry Morgan studied kinship terminology and explained the distinction between descriptive and classificatory systems.
+
+**45. What does ambilineal descent mean?**
+
+A. Descent only through the father\
+B. Descent only through the mother\
+C. Descent through either the father or the mother\
+D. Descent only through the king
+
+**Answer: C. Descent through either the father or the mother**
+
+**Explanation:** Ambilineal descent allows a person to trace descent through either the paternal or maternal line.
+
+**46. In which kinship custom does the maternal uncle take greater responsibility for his sister's children than their father?**
+
+A. Amitate\
+B. Avunculate\
+C. Couvade\
+D. Teknonymy
+
+**Answer: B. Avunculate**
+
+**Explanation:** Avunculate refers to the special authority and responsibility of the maternal uncle in certain kinship systems.
+
+**47. Incest taboo is a universal rule that prohibits marriage between whom?**
+
+A. Distant relatives\
+B. Close blood relatives, such as parents and children\
+C. People belonging to different castes\
+D. People belonging to different religions
+
+**Answer: B. Close blood relatives, such as parents and children**
+
+**Explanation:** Incest taboo refers to the prohibition of sexual relationships or marriage between certain close biological relatives.
+
+**48. In South Indian kinship, which of the following marriages is technically considered cross-cousin marriage?**
+
+A. Marriage with the father's brother's daughter\
+B. Marriage with the father's brother's daughter\
+C. Marriage with the father's sister's daughter\
+D. Marriage with an unrelated person
+
+**Answer: C. Marriage with the father's sister's daughter**
+
+**Explanation:** The lecture identifies marriage with the father's sister's daughter as cross-cousin marriage.
+
+**Note:** Options A and B are identical in the supplied transcript. I have retained that duplication rather than silently changing it.
+
+**49. What is the term for a man having more than one wife at the same time?**
+
+A. Polyandry\
+B. Polygyny\
+C. Monogamy\
+D. Group Marriage
+
+**Answer: B. Polygyny**
+
+**Explanation:**
+
+- **Polygyny:** One man has multiple wives.
+- **Polyandry:** One woman has multiple husbands.
+- **Monogamy:** One man and one woman are married to each other at a time.
+
+**50. What is the basic unit of any kinship system? What is its smallest unit?**
+
+A. Tribe\
+B. Family\
+C. Gotra\
+D. Country
+
+**Answer:** The lecture transcript ends before the answer is given.
+
+**Explanation:** The question and four options are available, but the lecturer's answer and explanation are missing from the supplied text. I have therefore not added an answer as though it came from the lecture.
+
+**Transcript completeness:** Questions 20, 24, 37 and 44 have incomplete option sets; Question 50 has no recorded answer or explanation. Question 48 contains a duplicated option in the transcript. All other questions have been arranged in the lecture's original sequence.
