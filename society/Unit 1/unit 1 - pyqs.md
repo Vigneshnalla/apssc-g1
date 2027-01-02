@@ -5,6 +5,7 @@
 - [Chapter 1: Family](#chapter-1-family)
 - [Chapter 2: Marriage](#chapter-2-marriage)
 - [Chapter 3: Kinship](#chapter-3-kinship)
+- [Chapter 4: Caste](#chapter-4-caste)
 
 ## Chapter 1: Family
 
@@ -1433,7 +1434,6 @@ A few points in the lecture need attention before memorising them for APPSC:
 
 The questions are arranged in the **same order as the lecture**. I have retained the original options and answers wherever they are present in the transcript. Where the lecture does not provide the options or complete answer, I have marked that clearly instead of inventing them.
 
-## **Questions 1–10**
 
 **1. Who defined kinship as a system of socially recognised relationships based on biological ties (descent) and marriage?**
 
@@ -1552,7 +1552,6 @@ D. Father's brother or elder paternal uncle
 
 **Explanation:** Amitate refers to the special position and importance given to the father's sister in certain family or ritual contexts.
 
-## **Questions 11–20**
 
 **11. Which of the following is an example of an affinal kin?**
 
@@ -1674,7 +1673,6 @@ D. People living in the same village
 
 **Explanation:** The transcript does not contain enough information to reproduce the exact option or explanation. I have retained the answer letter without guessing its wording.
 
-## **Questions 21–30**
 
 **21. How is Gotra different from lineage?**
 
@@ -1790,7 +1788,6 @@ D. A. R. Radcliffe-Brown
 
 **Explanation:** L. H. Morgan is associated with the study of kinship terminology and the distinction between descriptive and classificatory systems.
 
-## **Questions 31–40**
 
 **31. Which of the following is an example of tertiary kin?**
 
@@ -1901,7 +1898,6 @@ D. Family enemies
 
 **Explanation:** Fictive kin are people who do not have a biological or marital relationship but are socially treated like family members.
 
-## **Questions 41–50**
 
 **41. In the context of kinship, moieties are usually found in which type of societies?**
 
@@ -2017,3 +2013,679 @@ D. Country
 **Explanation:** The question and four options are available, but the lecturer's answer and explanation are missing from the supplied text. I have therefore not added an answer as though it came from the lecture.
 
 **Transcript completeness:** Questions 20, 24, 37 and 44 have incomplete option sets; Question 50 has no recorded answer or explanation. Question 48 contains a duplicated option in the transcript. All other questions have been arranged in the lecture's original sequence.
+
+
+
+## Chapter 4: Caste
+
+**MCQs with Answers and Explanations**
+
+The questions are arranged in the **same order as the lecture**, with the original four options, answer and explanation.
+
+I have preserved the lecturer's answers. Where the transcript contains an incomplete question or a doubtful factual statement, I have marked it rather than silently changing the source.
+
+
+**1. The word ‘Caste’ is derived from which language?**
+
+A. Latin\
+B. Spanish\
+C. Portuguese\
+D. French
+
+**Answer: C. Portuguese**
+
+**Explanation:** The word Caste comes from the Portuguese word *Casta*, meaning race, lineage or pure breed.
+
+**2. Who is the author of the book *Caste and Race in India*?**
+
+A. M. N. Srinivas\
+B. G. S. Ghurye\
+C. Louis Dumont\
+D. Herbert Risley
+
+**Answer: B. G. S. Ghurye**
+
+**Explanation:** G. S. Ghurye is regarded as one of the pioneers of Indian sociology. In this book, he discussed the caste system and its major characteristics.
+
+**3. Which of the following is NOT a basic characteristic of the caste system according to G. S. Ghurye?**
+
+A. Segmental division of society\
+B. Hierarchy\
+C. Open status\
+D. Endogamy
+
+**Answer: C. Open status**
+
+**Explanation:** Caste is traditionally a closed social system. A person's caste status is generally determined by birth.
+
+Open status is associated with the class system, where social position can change.
+
+**4. The Purusha Sukta, which explains the origin of the four Varnas, is found in which Veda?**
+
+A. Rigveda\
+B. Samaveda\
+C. Yajurveda\
+D. Atharvaveda
+
+**Answer: A. Rigveda**
+
+**Explanation:** The Purusha Sukta appears in the 10th Mandala of the Rigveda.
+
+It describes the origin of the four Varnas from different parts of the cosmic Purusha:
+
+- Brahmins – Mouth
+- Kshatriyas – Arms
+- Vaishyas – Thighs
+- Shudras – Feet
+
+**5. The concept of Purity and Pollution in the caste system was emphasised by whom?**
+
+A. B. R. Ambedkar\
+B. Louis Dumont\
+C. M. N. Srinivas\
+D. Mahatma Gandhi
+
+**Answer: B. Louis Dumont**
+
+**Explanation:** French sociologist Louis Dumont explained the importance of purity and pollution in the caste hierarchy in his book *Homo Hierarchicus*.
+
+According to him, ritual purity plays a major role in determining caste status.
+
+**6. Which theory states that the caste system was created by Brahmins to maintain their social power?**
+
+A. Occupational Theory\
+B. Racial Theory\
+C. Political Theory\
+D. Evolutionary Theory
+
+**Answer: C. Political Theory**
+
+**Explanation:** According to the Political Theory, the priestly class developed or maintained the caste system to protect its social dominance and authority.
+
+**7. Who described caste as a 'closed class'?**
+
+A. D. N. Majumdar\
+B. C. H. Cooley\
+C. Herbert Risley\
+D. B. R. Ambedkar
+
+**Answer: D. B. R. Ambedkar**
+
+**Explanation:** Dr. B. R. Ambedkar described caste as an enclosed or closed class.
+
+He explained that strict restrictions, especially restrictions on marriage, help maintain caste boundaries.
+
+**8. What is the process by which a lower caste or tribe adopts the customs and practices of higher castes called?**
+
+A. Westernisation\
+B. Modernisation\
+C. Sanskritisation\
+D. Secularisation
+
+**Answer: C. Sanskritisation**
+
+**Explanation:** M. N. Srinivas introduced the concept of Sanskritisation.
+
+It refers to the process by which lower caste groups adopt the customs, rituals and lifestyle of higher castes to improve their social position.
+
+**9. Which sociologist introduced the concept of Dominant Caste?**
+
+A. M. N. Srinivas\
+B. André Béteille\
+C. Yogendra Singh\
+D. S. C. Dube
+
+**Answer: A. M. N. Srinivas**
+
+**Explanation:** M. N. Srinivas introduced the concept of Dominant Caste.
+
+A caste may become dominant in a region due to factors such as:
+
+- Numerical strength
+- Economic power
+- Political influence
+- Social position
+
+**10. The hierarchy in the caste system is primarily based on which of the following?**
+
+A. Income\
+B. Education\
+C. Ritual Status\
+D. Political Power
+
+**Answer: C. Ritual Status**
+
+**Explanation:** Traditional caste hierarchy is primarily based on ritual status, particularly the ideas of purity and pollution.
+
+It is not primarily determined by income or political power.
+
+
+**11. Which Article of the Indian Constitution abolishes untouchability?**
+
+A. Article 15\
+B. Article 16\
+C. Article 17\
+D. Article 18
+
+**Answer: C. Article 17**
+
+**Explanation:** Article 17 abolishes untouchability and prohibits its practice in any form.
+
+The Protection of Civil Rights Act, 1955, provides legal measures against the practice of untouchability.
+
+**12. In which year was the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act passed?**
+
+A. 1955\
+B. 1976\
+C. 1989\
+D. 1995
+
+**Answer: C. 1989**
+
+**Explanation:** The SC/ST (Prevention of Atrocities) Act was enacted in 1989 to prevent atrocities and discrimination against Scheduled Castes and Scheduled Tribes.
+
+It is commonly called the SC/ST PoA Act.
+
+**13. Who was the chairman of the first Backward Classes Commission appointed in 1953?**
+
+A. B. P. Mandal\
+B. Kaka Kalelkar\
+C. M. N. Srinivas\
+D. Jagjivan Ram
+
+**Answer: B. Kaka Kalelkar**
+
+**Explanation:** The Government of India appointed the First Backward Classes Commission in 1953 under the chairmanship of Kaka Kalelkar.
+
+It is also known as the First Backward Classes Commission.
+
+**14. What percentage of reservation did the Mandal Commission recommend for OBCs in Central Government employment?**
+
+A. 15%\
+B. 22.5%\
+C. 27%\
+D. 33%
+
+**Answer: C. 27%**
+
+**Explanation:** The Mandal Commission, headed by B. P. Mandal, recommended 27% reservation for Other Backward Classes.
+
+It estimated that OBCs constituted approximately 52% of India's population.
+
+**15. Which famous Supreme Court judgment upheld 27% OBC reservation and introduced the concept of the Creamy Layer?**
+
+A. Kesavananda Bharati Case\
+B. Indra Sawhney Case\
+C. Minerva Mills Case\
+D. Golaknath Case
+
+**Answer: B. Indra Sawhney Case**
+
+**Explanation:** The Indra Sawhney judgment of 1992 upheld 27% reservation for OBCs and recognised the exclusion of the Creamy Layer from OBC reservation benefits.
+
+**16. Who founded the Satyashodhak Samaj to fight against caste discrimination?**
+
+A. Dr. B. R. Ambedkar\
+B. Jyotirao Phule\
+C. Periyar E. V. R.\
+D. Narayana Guru
+
+**Answer: B. Jyotirao Phule**
+
+**Explanation:** Jyotirao Phule founded the Satyashodhak Samaj in Maharashtra in 1873.
+
+Its objectives included:
+
+- Fighting caste discrimination.
+- Promoting equality.
+- Supporting education for women and oppressed communities.
+
+**17. Who started the Self-Respect Movement in South India?**
+
+A. C. N. Annadurai\
+B. E. V. Ramasamy Naicker\
+C. P. Thyagaraya Chetty\
+D. Raja Ram Mohan Roy
+
+**Answer: B. E. V. Ramasamy Naicker**
+
+**Explanation:** E. V. Ramasamy Naicker, popularly known as Periyar, started the Self-Respect Movement in Tamil Nadu.
+
+The movement opposed caste discrimination and Brahminical dominance and promoted social equality.
+
+**18. Through which Constitutional Amendment was the National Commission for Backward Classes given constitutional status?**
+
+A. 101st Amendment\
+B. 102nd Amendment\
+C. 103rd Amendment\
+D. 104th Amendment
+
+**Answer: B. 102nd Amendment**
+
+**Explanation:** The 102nd Constitutional Amendment Act, 2018, gave constitutional status to the National Commission for Backward Classes (NCBC).
+
+Important provision: Article 338B deals with the NCBC.
+
+**19. In traditional Indian villages, what does the Jajmani system refer to?**
+
+A. Religious system\
+B. Political system\
+C. Inter-caste economic exchange\
+D. Military system
+
+**Answer: C. Inter-caste economic exchange**
+
+**Explanation:** The Jajmani system was a traditional system of economic and service relationships between different caste groups in villages.
+
+Certain occupational groups provided services to other families in return for payment or traditional benefits.
+
+**20. Who presented the paper titled *Castes in India: Their Mechanism, Genesis and Development*?**
+
+A. G. S. Ghurye\
+B. Herbert Risley\
+C. Dr. B. R. Ambedkar\
+D. M. N. Srinivas
+
+**Answer: C. Dr. B. R. Ambedkar**
+
+**Explanation:** Dr. B. R. Ambedkar presented this paper in 1916 at Columbia University.
+
+It examined the origin, development and mechanisms of the caste system.
+
+
+**21. Who first used the term 'Dalit' to refer to oppressed communities?**
+
+A. Dr. B. R. Ambedkar\
+B. Jyotirao Phule\
+C. Kanshi Ram\
+D. Jagjivan Ram
+
+**Answer: B. Jyotirao Phule**
+
+**Explanation:** The lecture attributes the early use of the term Dalit to Jyotirao Phule. The term means oppressed or broken and is associated with communities historically subjected to caste discrimination.
+
+**22. In the context of Andhra Pradesh, which of the following are considered examples of Dominant Castes according to M. N. Srinivas's criteria?**
+
+A. Reddys and Kammas\
+B. Brahmins and Vaishyas\
+C. Scheduled Castes\
+D. Backward Classes
+
+**Answer: A. Reddys and Kammas**
+
+**Explanation:** The lecture identifies Reddys and Kammas as examples of dominant caste groups in Andhra Pradesh.
+
+Dominance is associated with numerical strength, landholding, economic resources and political influence.
+
+**23. Which state became the first in India to conduct a comprehensive caste-based census in the post-independence era?**
+
+A. Andhra Pradesh\
+B. Bihar\
+C. Karnataka\
+D. Tamil Nadu
+
+**Answer: B. Bihar**
+
+**Explanation:** Bihar conducted its caste-based survey in 2023 and released the results.
+
+The lecture identifies Bihar as the first state to conduct such a comprehensive caste-based exercise in the post-independence period.
+
+**24. How many special BC Welfare Corporations did the Andhra Pradesh Government establish for different sub-castes?**
+
+A. 25\
+B. 56\
+C. 139\
+D. 75
+
+**Answer: B. 56**
+
+**Explanation:** According to the lecture, Andhra Pradesh established 56 special BC corporations for the social and economic development of different Backward Class communities.
+
+**25. Which Article empowers the President to appoint a commission to investigate the conditions of Backward Classes?**
+
+A. Article 338\
+B. Article 340\
+C. Article 341\
+D. Article 342
+
+**Answer: B. Article 340**
+
+**Explanation:** Article 340 empowers the President to appoint a commission to investigate the conditions of socially and educationally backward classes and recommend measures for their advancement.
+
+**26. Who is known as the Father of the Backward Classes Movement in South India?**
+
+A. Periyar E. V. R.\
+B. P. Thyagaraya Chetty\
+C. Narayana Guru\
+D. Dr. B. R. Ambedkar
+
+**Answer: B. P. Thyagaraya Chetty**
+
+**Explanation:** The lecture identifies P. Thyagaraya Chetty as the Father of the Backward Classes Movement in South India.
+
+**27. The 103rd Constitutional Amendment provides reservation to which category?**
+
+A. Other Backward Classes\
+B. Scheduled Tribes\
+C. Economically Weaker Sections\
+D. Transgender Persons
+
+**Answer: C. Economically Weaker Sections**
+
+**Explanation:** The 103rd Constitutional Amendment Act, 2019, introduced reservation for Economically Weaker Sections (EWS).
+
+It provides up to 10% reservation under Articles 15(6) and 16(6).
+
+**28. Who stated that caste is not a physical object like a brick wall, but an idea and a state of mind?**
+
+A. Mahatma Gandhi\
+B. M. N. Srinivas\
+C. Dr. B. R. Ambedkar\
+D. G. S. Ghurye
+
+**Answer: C. Dr. B. R. Ambedkar**
+
+**Explanation:** Dr. B. R. Ambedkar explained that caste is maintained through social beliefs, customs and restrictions. It is not simply a physical structure.
+
+**29. What was the main demand of the Justice Party, formed in the Madras Presidency in 1916?**
+
+A. Independence from British rule\
+B. Representation of non-Brahmins in government\
+C. Total abolition of religion\
+D. Formation of a separate state
+
+**Answer: B. Representation of non-Brahmins in government**
+
+**Explanation:** The Justice Party worked for greater political and administrative representation of non-Brahmin communities in the Madras Presidency.
+
+**30. Which of the following is an example of casteism?**
+
+A. Practising one's own rituals\
+B. Believing in the superiority of one's own caste\
+C. Helping a poor person of the same caste\
+D. Studying about different castes
+
+**Answer: B. Believing in the superiority of one's own caste**
+
+**Explanation:** Casteism means showing excessive loyalty to one's own caste and considering it superior to other castes.
+
+It can lead to discrimination and social inequality.
+
+
+**31. Which of the following is considered a closed system in social stratification?**
+
+A. Class\
+B. Caste\
+C. Party\
+D. Status
+
+**Answer: B. Caste**
+
+**Explanation:** Caste is traditionally considered a closed system because social position is determined by birth.
+
+Class is comparatively open because individuals can change their class position through education, occupation and economic progress.
+
+**32. Under which Article of the Constitution was the Kaka Kalelkar Commission appointed?**
+
+A. Article 338\
+B. Article 341\
+C. Article 340\
+D. Article 154
+
+**Answer: C. Article 340**
+
+**Explanation:** The First Backward Classes Commission, headed by Kaka Kalelkar, was appointed under Article 340.
+
+**33. Who wrote the famous book *Homo Hierarchicus*, which deals with the Indian caste system?**
+
+A. Max Weber\
+B. Louis Dumont\
+C. André Béteille\
+D. Kingsley Davis
+
+**Answer: B. Louis Dumont**
+
+**Explanation:** Louis Dumont wrote *Homo Hierarchicus*.
+
+The book examines the caste system, particularly its hierarchy and the concepts of purity and pollution.
+
+**34. Which Constitutional Article prohibits discrimination on the grounds of religion, race, caste, sex or place of birth?**
+
+A. Article 14\
+B. Article 15\
+C. Article 16\
+D. Article 17
+
+**Answer: B. Article 15**
+
+**Explanation:** Article 15 prohibits discrimination by the State on the grounds of religion, race, caste, sex or place of birth.
+
+**35. Westernisation, as a concept explaining changes in Indian society, was introduced by M. N. Srinivas. What does it primarily refer to?**
+
+A. Adopting Christianity\
+B. Changes in technology, institutions and values due to British rule\
+C. Moving to Western countries\
+D. Learning English only
+
+**Answer: B. Changes in technology, institutions and values due to British rule**
+
+**Explanation:** Westernisation refers to changes in Indian society resulting from British rule and contact with Western culture.
+
+Examples include changes in:
+
+- Education
+- Technology
+- Law
+- Administration
+- Social values
+
+**36. Who popularised the term 'Harijan' to refer to untouchable castes?**
+
+A. Dr. B. R. Ambedkar\
+B. Jyotirao Phule\
+C. Mahatma Gandhi\
+D. Jagjivan Ram
+
+**Answer: C. Mahatma Gandhi**
+
+**Explanation:** Mahatma Gandhi popularised the term Harijan to refer to communities historically treated as untouchables.
+
+**37. Which of the following is a major reason for the weakening of the caste system in modern India?**
+
+A. Industrialisation\
+B. Urbanisation\
+C. Universal education\
+D. All of the above
+
+**Answer: D. All of the above**
+
+**Explanation:** Several modern developments have weakened traditional caste restrictions:
+
+- Industrialisation creates new occupations.
+- Urbanisation brings different communities into contact.
+- Universal education promotes equality and awareness.
+
+**38. In which year was the National Commission for Scheduled Castes separated from the combined commission?**
+
+A. 1990\
+B. 2003\
+C. 2004\
+D. 1992
+
+**Answer: C. 2004**
+
+**Explanation:** The 89th Constitutional Amendment Act, 2003, separated the National Commission for Scheduled Castes from the combined SC/ST Commission.
+
+The separate National Commission for Scheduled Castes came into existence in 2004.
+
+**39. What is the main objective of the Antyodaya concept in the context of social hierarchy?**
+
+A. Development of the elite\
+B. Upliftment of the last person in society\
+C. Religious conversion\
+D. Reservation for all
+
+**Answer: B. Upliftment of the last person in society**
+
+**Explanation:** Antyodaya means the upliftment of the poorest and most disadvantaged person in society.
+
+It focuses on improving the condition of the weakest sections.
+
+**40. The Bakshi Commission was associated with which state for identifying Backward Classes?**
+
+A. Andhra Pradesh\
+B. Gujarat\
+C. Maharashtra\
+D. Tamil Nadu
+
+**Answer: B. Gujarat**
+
+**Explanation:** The lecture identifies the Bakshi Commission with Gujarat and its work relating to the identification of Backward Classes.
+
+
+**41. In 2024, the Supreme Court of India gave an important judgment on which reservation-related issue?**
+
+A. Scrapping of all reservations\
+B. Sub-classification within SC/ST categories\
+C. Increasing the EWS quota to 20%\
+D. Removal of the Creamy Layer from OBCs
+
+**Answer: B. Sub-classification within SC/ST categories**
+
+**Explanation:** In its 2024 judgment in *State of Punjab v. Davinder Singh*, the Supreme Court held that sub-classification within Scheduled Caste and Scheduled Tribe categories is constitutionally permissible, subject to conditions and supporting evidence.
+
+**42. Which Constitutional Article ensures the promotion of the educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections?**
+
+A. Article 44\
+B. Article 45\
+C. Article 46\
+D. Article 47
+
+**Answer: C. Article 46**
+
+**Explanation:** Article 46 is a Directive Principle of State Policy.
+
+It directs the State to promote the educational and economic interests of weaker sections, particularly Scheduled Castes and Scheduled Tribes.
+
+**43. In the ancient Varna system, what is Anuloma marriage?**
+
+A. Marriage within the same caste\
+B. A higher-caste man marrying a lower-caste woman\
+C. A higher-caste woman marrying a lower-caste man\
+D. Marriage within the family
+
+**Answer: B. A higher-caste man marrying a lower-caste woman**
+
+**Explanation:** Anuloma marriage refers to a marriage between a man belonging to a higher Varna and a woman belonging to a lower Varna.
+
+Pratiloma is the reverse arrangement.
+
+**44. Which of the following is an example of Sanskritisation as explained by M. N. Srinivas?**
+
+A. A lower-caste person learning English\
+B. A lower-caste group giving up meat and adopting vegetarianism\
+C. Migrating to a city for employment\
+D. Voting for a person from one's own caste
+
+**Answer: B. A lower-caste group giving up meat and adopting vegetarianism**
+
+**Explanation:** Sanskritisation involves adopting the customs and practices of higher castes.
+
+Examples may include:
+
+- Giving up meat.
+- Adopting vegetarianism.
+- Following higher-caste rituals.
+- Changing traditional social practices.
+
+**45. On what basis is the Creamy Layer limit for OBC reservation determined?**
+
+A. Educational qualification\
+B. Annual family income\
+C. Land ownership\
+D. Job position only
+
+**Answer: B. Annual family income**
+
+**Explanation:** The Creamy Layer concept excludes relatively advanced sections of OBCs from reservation benefits.
+
+Income is an important criterion, but the actual determination also considers specified parental service and other status-related criteria. It is not based only on annual family income.
+
+**46. The statement “Caste is a social hierarchy based on birth” indicates which characteristic of caste?**
+
+A. Ascribed Status\
+B. Achieved Status\
+C. Secular Status\
+D. Occupational Status
+
+**Answer: A. Ascribed Status**
+
+**Explanation:** Ascribed status is a social position assigned to an individual by birth.
+
+Traditional caste status is an example of ascribed status.
+
+Achieved status, in contrast, is acquired through an individual's efforts or accomplishments.
+
+**47. Which commission was appointed to examine the inclusion of the Kapu community in the BC list in Andhra Pradesh?**
+
+A. Punnayya Commission\
+B. Manjunath Commission\
+C. Ranganath Misra Commission\
+D. Sachar Committee
+
+**Answer: B. Manjunath Commission**
+
+**Explanation:** The lecture identifies the Manjunath Commission in connection with the examination of the Kapu community's demand for inclusion in the Backward Classes list in Andhra Pradesh.
+
+**48. Which movement was started by Narayana Guru in Kerala against caste discrimination?**
+
+A. Self-Respect Movement\
+B. Temple Entry Movement\
+C. Aravippuram Movement\
+D. Dalit Panthers
+
+**Answer: C. Aravippuram Movement**
+
+**Explanation:** The Aruvippuram movement is associated with Sree Narayana Guru's challenge to caste-based restrictions in Kerala.
+
+The movement is remembered for its role in promoting social equality and challenging caste discrimination.
+
+**49. What does endogamy mean in the caste system?**
+
+A. Marrying outside one's caste\
+B. Marrying within one's own caste\
+C. Marrying within the same village\
+D. Not getting married
+
+**Answer: B. Marrying within one's own caste**
+
+**Explanation:** Endogamy is the practice of marrying within one's own social group.
+
+In India, caste has traditionally functioned as an endogamous group.
+
+**50. What is the main reason for caste identity becoming stronger in modern democratic politics?**
+
+A. Lack of education\
+B. Mobilisation for political power and benefits\
+C. Religious teachings\
+D. Influence of foreign countries
+
+**Answer: B. Mobilisation for political power and benefits**
+
+**Explanation:** In democratic politics, caste groups may organise to gain political representation, influence government decisions and secure welfare or reservation benefits.
+
+Numerical strength and collective political mobilisation can strengthen caste identity.
+
+
+These points are worth keeping separate from the lecture's original explanations:
+
+| Topic                    | Correct point to remember                                                                                     |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| Q18 – NCBC               | 102nd Constitutional Amendment, 2018; Article 338B                                                            |
+| Q23 – Bihar caste survey | Bihar conducted its caste-based survey in 2023; distinguish a state survey from the national Census.          |
+| Q38 – NCSC               | 89th Amendment Act, 2003; separate Commission operational from 2004.                                          |
+| Q41 – 2024 judgment      | *State of Punjab v. Davinder Singh*; SC/ST sub-classification permitted subject to constitutional conditions. |
+| Q45 – Creamy Layer       | Income is not the only criterion; specified service/status criteria also matter.                              |
+| Q48 – Narayana Guru      | The movement is commonly called the Aruvippuram Movement.                                                     |
+
+**Revision priority:** G. S. Ghurye's six characteristics, M. N. Srinivas's concepts, Louis Dumont, Articles 15/17/340/338B/46, Kaka Kalelkar and Mandal Commissions, and major anti-caste movements.

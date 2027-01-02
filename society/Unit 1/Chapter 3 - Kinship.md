@@ -79,15 +79,6 @@ Morgan classified it into **descriptive** and **classificatory** systems.
 
 ### **4.2 Classificatory terminology**
 
-- One term may cover several relatives belonging to a socially recognised category.
-- Commonly associated with **South Indian kinship terminology**.
-- Example: A term used for father may also be used for father's brother in a classificatory system.
-
-| Descriptive                               | Classificatory                         |
-| ----------------------------------------- | -------------------------------------- |
-| Separate term for a specific relationship | One term covers multiple relationships |
-| Exact genealogical position               | Broader kinship category               |
-| Northern Indian association               | Southern Indian association            |
 
 ## **5. Descent, Lineage and Clan**
 

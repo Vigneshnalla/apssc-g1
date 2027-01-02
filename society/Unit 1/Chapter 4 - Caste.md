@@ -1,27 +1,18 @@
-﻿# Chapter 4: Caste (Varna vs. Jati, features, Sanskritization, Dominant Caste, thinkers like Ghurye, Srinivas, Dumont)
-# **Chapter 4: Caste — APPSC Group 2 Indian Society**
+# Chapter 4: Caste — APPSC Group 2 Indian Society
 
 ## **1. Origin Theories of Caste**
 
 | Theory                             | Main idea                                                                              | Thinker / source                                        |
 | ---------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------- |
 | **Traditional / Divine theory**    | Four Varṇas originated from different parts of cosmic Purusha                          | *Purusha Sukta*, Rig Veda, 10th Mandala                 |
-| **Racial theory**                  | Caste developed through racial differences and separation between groups               | **Herbert Risley**; G.S. Ghurye examined race and caste |
-| **Occupational theory**            | Occupational groups gradually became hereditary and exclusive                          | **J.C. Nesfield**, **Denzil Ibbetson**                  |
+| **Racial theory**                  | Caste developed through racial differences and separation between groups; Risley used anthropometric measurements to study racial elements in caste               | **Herbert Risley**; G.S. Ghurye examined race and caste |
+| **Occupational theory**            | Occupational groups gradually became hereditary and exclusive; Nesfield emphasised occupation as the basis of caste formation                          | **J.C. Nesfield**, **Denzil Ibbetson**                  |
 | **Political / Brahmanical theory** | Caste was created and maintained by Brahmins to preserve social superiority            | **Abbé Dubois**                                         |
 | **Religious theory**               | Caste hierarchy developed from religious ideas, ritual status and ceremonial functions | **A.M. Hocart**, **Émile Senart**                       |
-| **Evolutionary theory**            | Caste evolved gradually from tribal, occupational and social divisions                 | **Denzil Ibbetson**                                     |
+| **Evolutionary theory**            | Caste evolved gradually from tribal, occupational and social divisions; Ibbetson emphasised the gradual development of occupational and tribal groups                 | **Denzil Ibbetson**                                     |
 
-**Important source facts**
 
-- **Rig Veda, Purusha Sukta:** Brahmana — mouth; Kshatriya — arms; Vaishya — thighs; Shudra — feet.
-- **Risley:** Used anthropometric measurements to study racial elements in caste.
-- **Nesfield:** Emphasised occupation as the basis of caste formation.
-- **Ibbetson:** Explained caste through the gradual development of occupational and tribal groups.
 
-[image](https://www.google.com/s2/favicons?domain=https://sahitya-akademi.gov.in\&sz=32)
-
-sahitya-akademi.gov.in
 
 ## **2. G.S. Ghurye — Six Features of Caste**
 
@@ -37,7 +28,6 @@ sahitya-akademi.gov.in
 | 5   | **Lack of unrestricted choice of occupation**       | Occupation traditionally linked to caste by birth       |
 | 6   | **Restrictions on marriage**                        | Endogamy within the caste group                         |
 
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
 
 ## **3. Varna and Jati**
 
@@ -56,7 +46,6 @@ MedhaPrep-Indian-Society-Ch1-Ch5.pdf+1
 - **Jati = actual local caste group.**
 - The English word *caste* is commonly used for both concepts.
 
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf
 
 ## **4. Caste and Class**
 
@@ -155,32 +144,26 @@ MedhaPrep-Indian-Society-Ch1-Ch5.pdf
 - **Jotirao Phule:** Wrote *Gulamgiri* (1873), criticising caste oppression and Brahmanical domination.
 - **Gail Omvedt:** Studied anti-caste movements, Dalit politics, women's movements and social transformation in India.
 
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf+2
+
+
+### **5.7 Additional PYQ Facts**
+
+- **Max Weber:** Described caste as a **closed status group**.
+- **Irawati Karve:** Described caste as an **extended kin group**.
 
 ## **6. Anti-Caste Reform Movements**
 
 | Movement / organisation                             | Year | Leader                                               | Main objective                                                 |
 | --------------------------------------------------- | ---- | ---------------------------------------------------- | -------------------------------------------------------------- |
-| **Satyashodhak Samaj**                              | 1873 | Jotirao Phule                                        | Opposed caste domination and Brahmanical control               |
-| **SNDP Yogam**                                      | 1903 | Sree Narayana Guru and associates                    | Social and educational uplift of Ezhavas in Kerala             |
+| **Satyashodhak Samaj**                              | 1873 | Jotirao Phule                                        | Opposed caste domination and Brahmanical control; founded at Pune               |
+| **SNDP Yogam**                                      | 1903 | Sree Narayana Guru and associates                    | Social and educational uplift of Ezhavas in Kerala; full name: Sree Narayana Dharma Paripalana Yogam; motto: "One caste, one religion, one God for man."             |
 | **Justice Party / South Indian Liberal Federation** | 1916 | T.M. Nair, P. Theagaraya Chetty, C. Natesa Mudaliar  | Non-Brahmin representation in education, services and politics |
-| **Self-Respect Movement**                           | 1925 | E.V. Ramasamy (Periyar)                              | Caste equality, rationalism and self-respect marriages         |
-| **Mahad Satyagraha**                                | 1927 | B.R. Ambedkar                                        | Equal access to public water at Chavdar Tank                   |
-| **Temple Entry Proclamation**                       | 1936 | Travancore Maharaja Chithira Thirunal Balarama Varma | Opened Travancore state temples to avarna Hindus               |
+| **Self-Respect Movement**                           | 1925 | E.V. Ramasamy (Periyar)                              | Caste equality, rationalism and self-respect marriages without Brahmin priests         |
+| **Mahad Satyagraha**                                | 1927 | B.R. Ambedkar                                        | Challenged caste-based denial of access to public water at Chavdar Tank                   |
+| **Temple Entry Proclamation**                       | 1936 | Travancore Maharaja Chithira Thirunal Balarama Varma | Opened Travancore state temples to avarna Hindus on 12 November 1936               |
 
-**Important movement facts**
 
-- **Satyashodhak Samaj:** Founded at Pune.
-- **SNDP:** Full form — Sree Narayana Dharma Paripalana Yogam.
-- **SNDP motto:** “One caste, one religion, one God for man.”
-- **Justice Party:** Associated with the non-Brahmin movement in the Madras Presidency.
-- **Self-Respect Movement:** Promoted marriages without Brahmin priests.
-- **Mahad Satyagraha:** Challenged caste-based denial of access to a public water source.
-- **Temple Entry Proclamation:** Issued on **12 November 1936** in Travancore.
 
-[image](https://www.google.com/s2/favicons?domain=https://pragnyaias.com\&sz=32)
-
-Pragnya IAS+2
 
 ## **7. Andhra Pradesh and South Indian Social Reformers**
 
@@ -197,13 +180,6 @@ Pragnya IAS+2
 - Established **Jagan Mitra Mandali (1906)**.
 - Worked against untouchability and caste discrimination.
 - Promoted education and social dignity among Dalits.
-
-**Andhra Pradesh caste-politics example**
-
-\- **Reddys and Kammas** are cited as examples of dominant castes in Andhra Pradesh in studies of caste, land and political power.&#x20;
-
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf
-
 
 
 ## **8. Constitutional Provisions Related to Caste**
@@ -262,31 +238,22 @@ MedhaPrep-Indian-Society-Ch1-Ch5.pdf
 - **89th Amendment Act, 2003:** Created a separate National Commission for Scheduled Tribes under Article 338A.
 - **102nd Amendment Act, 2018:** Constitutional status to NCBC; inserted Article 338B.
 - **103rd Amendment Act, 2019:** Added EWS reservation provisions under Articles 15(6) and 16(6).
+- **104th Amendment Act, 2019:** Extended SC/ST legislative reservation to 2030 under Article 334.
 - **105th Amendment Act, 2021:** Restored States' power to identify and maintain their own SEBC lists for State purposes.
 
-MedhaPrep-Indian-Society-Ch1-Ch5.pdf+2
 
 ## **9. Important Acts Related to Caste Discrimination**
 
 | Act                                                                             | Year | Main provision                                                                                    |
 | ------------------------------------------------------------------------------- | ---- | ------------------------------------------------------------------------------------------------- |
-| **Protection of Civil Rights Act**                                              | 1955 | Punishes the practice of untouchability and enforcement of disabilities arising from it           |
+| **Protection of Civil Rights Act**                                              | 1955 | Punishes the practice of untouchability and enforcement of disabilities arising from it; the Untouchability (Offences) Act, 1955 was renamed through the 1976 amendment           |
 | **SC/ST (Prevention of Atrocities) Act**                                        | 1989 | Prevents atrocities against SCs and STs; provides Special Courts and relief measures              |
-| **SC/ST (Prevention of Atrocities) Amendment Act**                              | 2015 | Added offences, strengthened victim and witness rights, and provided for Exclusive Special Courts |
-| **SC/ST (Prevention of Atrocities) Amendment Act**                              | 2018 | Inserted Section 18A concerning arrest and preliminary enquiry provisions                         |
+| **SC/ST (Prevention of Atrocities) Amendment Act**                              | 2015 | Added offences, strengthened victim and witness rights, and provided for Exclusive Special Courts; came into force on 26 January 2016 |
+| **SC/ST (Prevention of Atrocities) Amendment Act**                              | 2018 | Inserted Section 18A concerning arrest and preliminary enquiry provisions; the Act provides for Special Courts and Exclusive Special Courts                         |
 | **Prohibition of Employment as Manual Scavengers and their Rehabilitation Act** | 2013 | Prohibits employment as manual scavengers and provides for rehabilitation                         |
 
-**Important legal facts**
 
-- The **Untouchability (Offences) Act, 1955** was renamed the **Protection of Civil Rights Act, 1955** through the 1976 amendment.
-- The 2015 amendment to the SC/ST PoA Act came into force on **26 January 2016**.
-- The 2018 amendment inserted **Section 18A**.
-- The PoA Act provides for **Special Courts / Exclusive Special Courts**.
-- Article 17 is the constitutional basis for abolition of untouchability.
 
-[image](https://www.google.com/s2/favicons?domain=https://www.pib.gov.in\&sz=32)
-
-Press Information Bureau+1
 
 ## **10. Backward Classes Commissions**
 
@@ -315,9 +282,7 @@ Press Information Bureau+1
 | Group III | 29               | 7.5%              |
 | **Total** | **59**           | **15%**           |
 
-[image](https://www.google.com/s2/favicons?domain=https://prsindia.org\&sz=32)
 
-PRS Legislative Research+2
 
 ## **High-Probability APPSC Conceptual Distinctions**
 
