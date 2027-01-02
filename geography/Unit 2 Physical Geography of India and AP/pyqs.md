@@ -100,12 +100,12 @@ D) Assam Himalayas
 
 According to the regional division of the Himalayas based on rivers:
 
-| Rivers          | Himalayan Division |
-| --------------- | ------------------ |
-| Indus – Sutlej  | Punjab Himalayas   |
-| Sutlej – Kali   | Kumaon Himalayas   |
-| Kali – Teesta   | Nepal Himalayas    |
-| Teesta – Dihang | Assam Himalayas    |
+| Rivers | Himalayan Division |
+| --- | --- |
+| Indus – Sutlej | Punjab Himalayas |
+| Sutlej – Kali | Kumaon Himalayas |
+| Kali – Teesta | Nepal Himalayas |
+| Teesta – Dihang | Assam Himalayas |
 
 \- This regional classification is associated with **Sidney Burrard**.
 
@@ -157,10 +157,10 @@ D) River Islands
 
 **Explanation:**
 
-- Lakshadweep Islands are **coral islands** located in the Arabian Sea.
-- They are formed by the accumulation of coral deposits produced by coral polyps.
-- Many islands are in the form of **Atolls** (ring-shaped coral reefs).
-- Andaman and Nicobar Islands are associated with submerged mountain ranges.
+• A) Volcanic Islands: Barren Island and Narcondam Island (in the Andaman & Nicobar group).
+• B) Coral Islands: Lakshadweep Islands (entirely built from coral deposits/atolls).
+• C) Continental Islands: Andaman & Nicobar Islands (often classified as elevated peaks of submerged Arakan Yoma fold mountains, alongside Sri Lanka/Pamban).
+• D) River Islands: Majuli (in the Brahmaputra River, Assam).
 
 ### **10. Which mountain range acts as a major watershed between the Indus and Ganga river systems?**
 
@@ -349,7 +349,7 @@ D) Duns
   - **Barkhans:** Crescent-shaped sand dunes.
   - **Playas:** Inland basins or depressions where temporary saline lakes may develop.
 
-### **21. What are the long, flat-floored valleys found between the Lesser Himalayas and the Shiwalik Range called?**
+### **21. The deep gorges and narrow valleys formed by rivers in the outer Himalayas (Shiwaliks) are longitudinal valleys known as:**
 
 A) Duars\
 B) Karewas\
@@ -383,7 +383,7 @@ D) Mount Thullier
 - It is situated within Saddle Peak National Park.
 - **Mount Thullier** is the highest peak of the Nicobar Islands, located in Great Nicobar.
 
-### **23. Which major pass in the Western Ghats connects Palakkad in Kerala with Coimbatore in Tamil Nadu?**
+### **23. The continuous and elevated stretch of the Western Ghats is broken by a major pass in Kerala known as:**
 
 A) Thal Ghat\
 B) Bhor Ghat\
@@ -489,7 +489,7 @@ D) Anakapalli
 
 A) Dendritic drainage\
 B) Radial drainage\
-C) Inland drainage\
+C) Inland drainage | centripetal drainage\
 D) Trellis drainage
 
 **Answer: C) Inland drainage**
@@ -501,12 +501,12 @@ D) Trellis drainage
 - Many rivers disappear into inland depressions or terminate in saline lakes.
 - This is also called **inland or endorheic drainage**.
 
-### **30. What is the name given to the rugged, forested and elevated western part of the Karnataka Plateau?**
+### **30. The elevated highland region of the Karnataka Plateau, which is highly dissected and covered with dense forests, is known as:**
 
 A) Maidan\
 B) Malnad\
-C) Bhabar\
-D) Terai
+C) Rayalaseema\
+D) Telangana
 
 **Answer: B) Malnad**
 
@@ -572,7 +572,7 @@ D) Thal Ghat
 - The Meghalaya Plateau is an extension of the Peninsular Plateau.
 - The Garo, Khasi and Jaintia Hills form important parts of the Meghalaya Plateau.
 
-### **34. Which mountain pass connecting India and Tibet was reopened for border trade in 2006?**
+### **34. Which mountain pass connecting India ( sikkim) and Tibet autonomous region of china and  was reopened for border trade in 2006?**
 
 A) Nathu La\
 B) Shipki La\
@@ -588,14 +588,15 @@ D) Zoji La
 - It was reopened for border trade in **2006**.
 - It was historically part of the ancient Silk Route.
 
-### **35. Which peak marks the eastern syntaxis or sharp bend of the Himalayas?**
+### **35. The easternmost point of the Himalayan Mountain Range, where the mountains take a sharp southward syntaxial bend, is:**
 
-A) Nanga Parbat\
-B) Namcha Barwa\
-C) Mount Everest\
-D) Kanchenjunga
+A) Kanchenjunga (SOJŠňoň)
+B) Namcha Barwa (ow 20)
+C) Nanga Parbat (Šoň čo))
+D) Nokrek (S6155)
 
-**Answer: B) Namcha Barwa**
+
+Answer: B
 
 **Explanation:**
 
@@ -657,7 +658,8 @@ D) Vindhya Hills
 - The Aravalli Range is one of the oldest fold mountain systems in the world.
 - Mount Abu is a famous hill station in Rajasthan.
 
-### **39. The India–Myanmar international boundary passes through which natural geographical features?**
+### **Q39. The land boundary between India and Myanmar runs along which of the
+following natural physiographic features?**
 
 A) Khasi and Jaintia Hills\
 B) Patkai Bum and Naga Hills\
@@ -691,35 +693,3 @@ D) Duns
 - They are formed due to wind action in desert regions.
 - Their horns generally point in the direction of wind movement.
 - They are commonly found in the Thar Desert.
-
-## **Quick Answer Key – 1 to 40**
-
-| Q.No. | Answer                   | Q.No. | Answer                        |
-| ----- | ------------------------ | ----- | ----------------------------- |
-| 1     | B – Anamudi              | 21    | C – Duns                      |
-| 2     | A – Shipki La            | 22    | B – Saddle Peak               |
-| 3     | C – Himadri              | 23    | C – Palghat Gap               |
-| 4     | D – Peninsular Plateau   | 24    | B – Bhangar                   |
-| 5     | A – Kashmir Himalayas    | 25    | A – Kashmir Himalayas         |
-| 6     | C – Nepal Himalayas      | 26    | B – Kayals                    |
-| 7     | B – Konkan Coast         | 27    | B – Odisha, Chhattisgarh, AP  |
-| 8     | B – Bhangar              | 28    | B – Alluri Sitharama Raju     |
-| 9     | B – Coral Islands        | 29    | C – Inland drainage           |
-| 10    | A – Aravalli             | 30    | B – Malnad                    |
-| 11    | C – 10° Channel          | 31    | B – Kashmir Valley            |
-| 12    | C – Nilgiri Hills        | 32    | B – 2,400 km                  |
-| 13    | A – Ladakh               | 33    | B – Malda Gap                 |
-| 14    | B – Pats                 | 34    | A – Nathu La                  |
-| 15    | D – Jaintia Hills        | 35    | B – Namcha Barwa              |
-| 16    | C – Terai                | 36    | B – Rann of Kutch             |
-| 17    | B – Barren Island        | 37    | A – Konkan, Kannad, Malabar   |
-| 18    | B – Aravalli and Vindhya | 38    | B – Mount Abu                 |
-| 19    | A – Dhupgarh             | 39    | B – Patkai Bum and Naga Hills |
-| 20    | C – Dhrians              | 40    | C – Barkhans                  |
-
-**Important corrections for exam preparation:**
-
-- Q13: Zoji La is in **Ladakh UT**.
-- Q21: Duns are valleys between the **Lesser Himalayas and Shiwaliks**.
-- Q28: Jindhagada Peak is in **Alluri Sitharama Raju district**.
-- Q35: Namcha Barwa is the eastern syntaxis; Nanga Parbat is the western syntaxis.
