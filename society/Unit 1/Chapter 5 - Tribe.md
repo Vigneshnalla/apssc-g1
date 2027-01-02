@@ -1,40 +1,26 @@
-﻿# Chapter 5: Tribe (Classification, geographical distribution, PVTGs, tribal problems, Panchsheel, AP tribes)
-
-# **Chapter 5: Tribe — APPSC Group 2 Prelims**
+# Chapter 5: Tribe — APPSC Group 2 Indian Society
 
 ## **1. Meaning, Definitions and Important Thinkers**
 
 ### **Meaning of Tribe**
 
 - A **tribe** is a social group traditionally connected with a common territory, culture, language, kinship and customs.
-- Tribes generally have their own social organisation, leadership and customary practices.
-- Common features include:
-  - Common name and group identity.
-  - Common territory or traditional homeland.
-  - Common language or dialect.
-  - Kinship and clan organisation.
-  - Customary laws and traditions.
-  - Distinct social and religious practices.
 - **Scheduled Tribe (ST)** is a constitutional and legal category.
 - The Constitution does not provide one universal definition of a tribe.
 - Article **366(25)** refers to Scheduled Tribes specified under Article **342**.
 
 ### **Important Thinkers**
 
-| Thinker            | Important contribution                                                                                                                     |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **D.N. Majumdar**  | Defined tribe as a territorial, endogamous social group with a common language/dialect, traditions and political organisation.             |
-| **T.B. Naik**      | Suggested seven criteria for identifying a tribe.                                                                                          |
-| **G.S. Ghurye**    | Described many Indian tribes as **“Backward Hindus”**; supported their integration with wider Hindu society.                               |
-| **Verrier Elwin**  | Associated with the **protective isolation / National Park approach** to tribal policy. His views later became more moderate.              |
-| **N.K. Bose**      | Explained the **Hindu Method of Tribal Absorption**.                                                                                       |
-| **L.P. Vidyarthi** | Developed the **Nature-Man-Spirit Complex** through his study of the Maler tribe.                                                          |
-| **Surajit Sinha**  | Associated with the **Tribe-Caste Continuum**.                                                                                             |
-| **Virginius Xaxa** | Chaired the High Level Committee on the socio-economic, health and educational status of tribal communities; report submitted in **2014**. |
-
-[image](https://www.google.com/s2/favicons?domain=https://ebooks.inflibnet.ac.in\&sz=32)
-
-Tribal cultures of India+3
+| Thinker            | Important contribution |
+| ------------------ | ---------------------- |
+| **D.N. Majumdar**  | Defined tribe as a territorial, endogamous social group with a common language or dialect, traditions and political organisation. |
+| **T.B. Naik**      | Suggested seven criteria for identifying a tribe. |
+| **G.S. Ghurye**    | Described many Indian tribes as **"Backward Hindus"** and supported their integration with wider Hindu society. |
+| **Verrier Elwin**  | Associated with the **protective isolation / National Park approach**, seeking to protect tribal culture from exploitative outside contact; his views later became more moderate. |
+| **N.K. Bose**      | Explained the **Hindu Method of Tribal Absorption**, through which tribal communities and customs were gradually incorporated into Hindu society, including through local deities and religious practices. |
+| **L.P. Vidyarthi** | Developed the **Nature-Man-Spirit Complex** through his study of the Maler (Sauria Paharia) tribe: **Nature** means ecological environment, **Man** means social institutions and relationships, and **Spirit** means religious beliefs and the supernatural world. His 1963 book is *The Maler: A Study in Nature-Man-Spirit Complex of a Hill Tribe in Bihar*. |
+| **Surajit Sinha**  | Associated with the **Tribe-Caste Continuum**: interaction, migration, religion and occupation can create similarities between tribal and caste societies, without implying that every tribe becomes a caste. |
+| **Virginius Xaxa** | Chaired the High Level Committee on the socio-economic, health and educational status of tribal communities. Its report, *Report of the High Level Committee on Socio-Economic, Health and Educational Status of Tribal Communities of India*, was submitted in **May 2014** and examined land alienation, displacement, education, health, livelihoods and tribal rights. |
 
 ### **T.B. Naik — Seven Criteria of a Tribe**
 
@@ -50,51 +36,7 @@ Tribal cultures of India+3
 
 **APPSC trap:** T.B. Naik gave **seven** criteria. Lokur Committee gave **five** criteria for identifying Scheduled Tribes.
 
-[image](https://www.google.com/s2/favicons?domain=https://ebooks.inflibnet.ac.in\&sz=32)
 
-Indian Anthropology
-
-### **Important Concepts of Tribal Studies**
-
-\- **Backward Hindus — G.S. Ghurye**
-
-- Many tribes are connected with wider Hindu society.
-- Favoured their integration into the broader society.
-
-\- **National Park Approach — Verrier Elwin**
-
-- Favoured protecting tribal communities from exploitative outside contact.
-- Emphasised protection of tribal culture and traditions.
-- Do not interpret his early position as permanent, complete isolation.
-
-\- **Hindu Method of Tribal Absorption — N.K. Bose**
-
-- Explained how tribal communities and their customs were gradually incorporated into Hindu society.
-- Religious practices, local deities and social customs played a role in this process.
-
-\- **Nature-Man-Spirit Complex — L.P. Vidyarthi**
-
-- Based on the study of the **Maler (Sauria Paharia)** tribe.
-- Nature = ecological environment.
-- Man = social institutions and relationships.
-- Spirit = religious beliefs and supernatural world.
-- Important book: *The Maler: A Study in Nature-Man-Spirit Complex of a Hill Tribe in Bihar* (1963).
-
-\- **Tribe-Caste Continuum — Surajit Sinha**
-
-- Tribe and caste are not always completely separate social categories.
-- Interaction, migration, religion and occupation can create similarities between tribal and caste societies.
-- It does not mean every tribe must become a caste.
-
-\- **Virginius Xaxa Committee**
-
-- Report: *Report of the High Level Committee on Socio-Economic, Health and Educational Status of Tribal Communities of India*.
-- Submitted in **May 2014**.
-- Examined land alienation, displacement, education, health, livelihoods and tribal rights.
-
-[image](https://www.google.com/s2/favicons?domain=https://ebooks.inflibnet.ac.in\&sz=32)
-
-e-Adhyayan+3
 
 ## **2. Classification of Indian Tribes**
 
@@ -108,22 +50,6 @@ The commonly used four-zone classification is:
 | **Central Zone**       | Madhya Pradesh, Chhattisgarh, Jharkhand, Odisha, parts of Maharashtra, Gujarat and Rajasthan | Gond, Bhil, Santhal, Munda, Oraon, Ho, Baiga, Kharia             |
 | **Southern Zone**      | Andhra Pradesh, Telangana, Karnataka, Kerala and Tamil Nadu                                  | Chenchu, Koya, Toda, Kota, Kurumba, Irula, Paniya, Kattunayakan  |
 | **Island Zone**        | Andaman and Nicobar Islands; Lakshadweep                                                     | Great Andamanese, Jarawa, Onge, Sentinelese, Shompen, Nicobarese |
-
-**Important examples:**
-
-- **Khasi and Garo** — Meghalaya.
-- **Naga** — Nagaland and neighbouring areas.
-- **Munda and Santhal** — Jharkhand and adjoining regions.
-- **Gond** — Central India.
-- **Bhil** — Western and Central India.
-- **Toda and Kota** — Nilgiri Hills.
-- **Chenchu** — Andhra Pradesh and Telangana region.
-- **Jarawa and Onge** — Andaman Islands.
-- **Shompen** — Nicobar Islands.
-
-[image](https://www.google.com/s2/favicons?domain=https://samagra.kite.kerala.gov.in\&sz=32)
-
-Samagra
 
 ### **B. Racial Classification — B.S. Guha**
 
@@ -142,9 +68,7 @@ For tribal classification, the commonly discussed racial elements are:
 - The three groups above are a simplified classification commonly used while discussing tribal populations.
 - Racial classifications are historical anthropological schemes, not modern biological categories.
 
-[image](https://www.google.com/s2/favicons?domain=https://www.egyankosh.ac.in\&sz=32)
 
-eGyankosh+2
 
 ### **C. Linguistic Classification**
 
@@ -193,15 +117,11 @@ Important for Prelims
 
 | Question                                      | Answer                        |
 | --------------------------------------------- | ----------------------------- |
-| Highest ST population in absolute numbers     | **Madhya Pradesh**            |
-| Highest ST percentage among States            | **Mizoram**                   |
-| Highest ST percentage among Union Territories | **Lakshadweep**               |
+| Highest ST population in absolute numbers     | **Madhya Pradesh** (about **1.53 crore**) |
+| Highest ST percentage among States            | **Mizoram** (**94.4%**)       |
+| Highest ST percentage among Union Territories | **Lakshadweep** (**94.8%**)   |
 | State with no notified ST community           | Punjab, Haryana               |
 | UTs with no notified ST community             | Delhi, Chandigarh, Puducherry |
-
-- Madhya Pradesh had approximately **1.53 crore** ST population in Census 2011.
-- Mizoram's ST population was approximately **94.4%** of its total population.
-- Lakshadweep's ST population was approximately **95.3%** of its total population.
 
 ### **Largest Tribal Communities in India**
 
@@ -209,15 +129,6 @@ Important for Prelims
 2. **Gond**
 3. **Santhal**
 
-**Important distinction:**
-
-- **Madhya Pradesh** — highest ST population by number.
-- **Mizoram** — highest ST percentage among States.
-- **Lakshadweep** — highest ST percentage among Union Territories.
-
-[image](https://www.google.com/s2/favicons?domain=https://ncst.gov.in\&sz=32)
-
-NCST+2
 
 ## **4. Particularly Vulnerable Tribal Groups (PVTGs)**
 
@@ -236,9 +147,7 @@ NCST+2
 - They are found in **18 States and one Union Territory**.
 - **Odisha has the highest number — 13 PVTGs**.
 
-[image](https://www.google.com/s2/favicons?domain=https://indica.akshara.ink\&sz=32)
 
-19 Mar 2025+2
 
 ### **Four Criteria for PVTG Identification**
 
@@ -278,9 +187,7 @@ It lists the following 12 communities:
 - Some communities, such as Dongaria Khond, also appear in the list for Odisha.
 - Do not substitute other Scheduled Tribe names for the official PVTG names.
 
-[image](https://www.google.com/s2/favicons?domain=https://tribal.nic.in\&sz=32)
 
-tribal.nic.in+2
 
 ## **5. Tribal Problems**
 
@@ -299,9 +206,7 @@ tribal.nic.in+2
 - Displacement can result in loss of both land and traditional livelihoods.
 - Land alienation and displacement are major issues discussed by the Xaxa Committee.
 
-[image](https://www.google.com/s2/favicons?domain=https://tribal.nic.in\&sz=32)
 
-tribal.nic.in
 
 ## **6. Tribal Rebellions and Uprisings**
 
@@ -310,21 +215,11 @@ tribal.nic.in
 | **Santhal Rebellion (Santhal Hul)** | 1855–1856 | Sidhu and Kanhu Murmu | Rajmahal Hills; present-day Jharkhand region |
 | **Munda Rebellion (Ulgulan)**       | 1899–1900 | Birsa Munda           | Chotanagpur region                           |
 | **Rampa Rebellion**                 | 1922–1924 | Alluri Sitarama Raju  | Godavari Agency, Andhra Pradesh              |
-| **Gond Revolt**                     | 1940      | Komaram Bheem         | Asifabad region, present-day Telangana       |
-
-### **Important Facts**
-
-- **Santhal Hul** — led by Sidhu and Kanhu Murmu.
-- **Munda Ulgulan** — led by Birsa Munda.
-- **Rampa Rebellion (1922–24)** — associated with Alluri Sitarama Raju.
-- **Komaram Bheem** — associated with the Gond resistance in the Asifabad region.
-- Komaram Bheem is associated with the slogan **“Jal, Jangal, Zameen”** (Water, Forest and Land).
+| **Gond Revolt**                     | 1940      | Komaram Bheem         | Asifabad region, present-day Telangana; associated slogan: **"Jal, Jangal, Zameen"** (Water, Forest and Land) |
 
 **APPSC trap:** The Rampa Rebellion led by Alluri Sitarama Raju was **1922–24**. Do not confuse it with the earlier Rampa uprising of 1879–80.
 
-[image](https://www.google.com/s2/favicons?domain=https://www.pyqvault.com\&sz=32)
 
-SSC CGL History Notes+2
 
 ## **7. Tribal Policy — Nehru's Tribal Panchsheel**
 
@@ -344,9 +239,7 @@ SSC CGL History Notes+2
 
 **Key idea:** Tribal development should respect tribal culture, land, forests and self-governing institutions.
 
-[image](https://www.google.com/s2/favicons?domain=https://nehruarchive.in\&sz=32)
 
-The Nehru Archive
 
 ## **8. Constitutional Provisions for Tribal Welfare**
 
@@ -386,9 +279,7 @@ The Nehru Archive
 - Article **46** — Directive Principle, not a Fundamental Right.
 - Article **350A** — mother-tongue instruction for linguistic minorities; it is not an exclusive tribal provision.
 
-[image](https://www.google.com/s2/favicons?domain=https://trti.maharashtra.gov.in\&sz=32)
 
-Government Of Maharashtra, India+2
 
 ## **9. Fifth Schedule vs Sixth Schedule**
 
@@ -452,9 +343,7 @@ Remember **AMTM**:
 
 **APPSC trap:** TAC belongs to the Fifth Schedule; ADCs belong to the Sixth Schedule.
 
-[image](https://www.google.com/s2/favicons?domain=https://trti.maharashtra.gov.in\&sz=32)
 
-Government Of Maharashtra, India+2
 
 ## **10. Important Laws and Committees**
 
@@ -462,50 +351,15 @@ Government Of Maharashtra, India+2
 
 | Law                                                         | Year                                       | Main purpose                                                                                                                      |
 | ----------------------------------------------------------- | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| **Andhra Pradesh Scheduled Areas Land Transfer Regulation** | 1959; strengthened by Regulation 1 of 1970 | Restricts transfer of land in Scheduled Areas to protect tribal land ownership.                                                   |
-| **Panchayats (Extension to Scheduled Areas) Act — PESA**    | 1996                                       | Extends Panchayati Raj provisions to Fifth Schedule areas with special protection for Gram Sabha powers.                          |
-| **Forest Rights Act (FRA)**                                 | 2006                                       | Recognises specified individual and community forest rights of eligible ST forest dwellers and other traditional forest dwellers. |
-
-### **Andhra Pradesh Land Transfer Regulation — 1 of 1970**
-
-- Commonly called **1 of 1970**.
-- Applies to notified Scheduled Areas of Andhra Pradesh.
-- Restricts transfer of immovable property in Scheduled Areas.
-- Aims to prevent alienation of tribal land to non-tribals.
-- Transfers made in violation of the Regulation can be treated as invalid.
-
-### **PESA Act, 1996**
-
-- Full name: **Panchayats (Extension to the Scheduled Areas) Act, 1996**.
-- Based on the recommendations of the **Bhuria Committee**.
-- Applies to **Fifth Schedule Scheduled Areas**.
-- Does not apply to Sixth Schedule areas.
-- Gives importance to the **Gram Sabha**.
-- Recognises the role of Gram Sabha in protecting:
-  - Traditions and customs.
-  - Cultural identity.
-  - Community resources.
-  - Customary methods of dispute resolution.
-- Provides for consultation in matters such as land acquisition and rehabilitation in Scheduled Areas.
-
-### **Forest Rights Act, 2006**
-
-- Full name: **Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006**.
-- Recognises eligible individual and community forest rights.
-- Includes rights over forest land used for habitation and self-cultivation, subject to statutory conditions.
-- Recognises community rights, including rights relating to minor forest produce and customary use.
-- **Gram Sabha** initiates the process of determining rights.
-- The Act protects eligible forest-dwelling communities from historical injustice.
-
-[image](https://www.google.com/s2/favicons?domain=https://trti.maharashtra.gov.in\&sz=32)
-
-Government Of Maharashtra, India+2
+| **Andhra Pradesh Scheduled Areas Land Transfer Regulation** | 1959; strengthened by Regulation 1 of 1970 | Restricts transfer of immovable property in notified Scheduled Areas to protect tribal land ownership; unlawful transfers can be invalidated.                                                   |
+| **Panchayats (Extension to Scheduled Areas) Act — PESA**    | 1996                                       | Extends Panchayati Raj provisions to Fifth Schedule areas (not Sixth Schedule areas); Gram Sabhas safeguard traditions, cultural identity, community resources and customary dispute resolution, and are consulted on land acquisition and rehabilitation.                          |
+| **Forest Rights Act (FRA)**                                 | 2006                                       | Recognises eligible individual and community forest rights, including forest land used for habitation and self-cultivation and community rights over minor forest produce; the Gram Sabha initiates the rights-determination process to address historical injustice. |
 
 ### **B. Important Committees and Commissions**
 
 | Committee / Commission | Year    | Important contribution                                                                                      |
 | ---------------------- | ------- | ----------------------------------------------------------------------------------------------------------- |
-| **Dhebar Commission**  | 1960–61 | Examined tribal conditions; its recommendations contributed to the creation of the PTG category in 1973.    |
+| **Dhebar Commission**  | 1960–61 | Set up under Article 339 and examined tribal conditions; its recommendations contributed to the creation of the PTG category in 1973.    |
 | **Lokur Committee**    | 1965    | Suggested five essential characteristics for identifying Scheduled Tribes.                                  |
 | **Bhuria Committee**   | 1995    | Recommendations formed the basis for PESA, 1996.                                                            |
 | **Xaxa Committee**     | 2013–14 | Examined socio-economic, health and educational conditions of tribal communities; report submitted in 2014. |
@@ -518,16 +372,14 @@ Government Of Maharashtra, India+2
 4. **Shyness of contact** with the wider community
 5. **Backwardness**
 
-**Important distinction:**
 
-- **Lokur Committee** — identification of Scheduled Tribes.
-- **Dhebar Commission** — tribal welfare and the vulnerable tribal population.
-- **Bhuria Committee** — Panchayati Raj and self-governance in Scheduled Areas.
-- **Xaxa Committee** — socio-economic, health and educational status of tribal communities.
+## **11. Andhra Pradesh Tribal Profile and Institutions**
 
-[image](https://www.google.com/s2/favicons?domain=https://ncst.gov.in\&sz=32)
-
-NCST+3
+- **ST population (Census 2011):** About **27.4 lakh**, or **5.53%** of the State population. In the 2011 district map, Visakhapatnam had the highest ST population (**6,18,500**); tribal areas are now largely in **Alluri Sitharama Raju (ASR)** district.
+- **Notified communities:** Andhra Pradesh has **34 Scheduled Tribes**. Major communities include **Yanadi, Sugali (Lambadi), Koya, Kondadora and Yerukula**.
+- **ITDAs:** The State has **eight**: Paderu, Rampachodavaram, Chintoor, Seethampeta, Parvathipuram, K.R. Puram, Srisailam (for Chenchus) and Nellore (for Yanadis).
+- **GCC:** The **Girijan Co-operative Corporation** was established in **1956** and is headquartered in Visakhapatnam.
+- **TRICOR:** The **Andhra Pradesh Scheduled Tribes Co-operative Finance Corporation** supports the economic development of Scheduled Tribes.
 
 ## **High-Probability APPSC Conceptual Distinctions**
 
@@ -537,4 +389,3 @@ NCST+3
 | **Lokur Committee** | **T.B. Naik**             | Lokur gave five ST-identification criteria; Naik gave seven criteria for identifying a tribe.                                    |
 | **Fifth Schedule**  | **Sixth Schedule**        | Fifth Schedule uses TAC and Governor-centred safeguards; Sixth Schedule provides ADCs and greater autonomous powers.             |
 | **PESA, 1996**      | **FRA, 2006**             | PESA focuses on self-governance in Fifth Schedule areas; FRA recognises eligible individual and community forest rights.         |
-| **Madhya Pradesh**  | **Mizoram / Lakshadweep** | MP has the highest ST population by number; Mizoram has the highest State percentage; Lakshadweep has the highest UT percentage. |

@@ -2730,7 +2730,9 @@ B. Oraon\
 C. Munda\
 D. Naga
 
-**Answer: A. Gond**
+**Answer: A. Muria (Gond) - 
+	Chhattisgarh (Bastar)
+**
 
 **Explanation:** The **Ghotul** is a traditional youth institution among the Gond tribes. It provides social and cultural training to young people.
 
@@ -2772,7 +2774,7 @@ D. Odisha
 
 **Exam trap:** Absolute population and percentage of population are different measures.
 
-**7. Who supported the policy of isolation for protecting tribal communities?**
+**7. Who advocated the policy of "Isolation" (National Park Policy) for the protection of tribes?**
 
 A. Verrier Elwin\
 B. Jawaharlal Nehru\
@@ -3385,26 +3387,3 @@ D. Article 340
 **Explanation:** **Article 350B** provides for a Special Officer for Linguistic Minorities.
 
 The officer investigates matters relating to safeguards provided for linguistic minorities and reports to the President.
-
-**Important exam corrections and revision points**
-
-| Question | Important point to remember                                                                             |
-| -------- | ------------------------------------------------------------------------------------------------------- |
-| Q2       | Article 342 concerns STs; Article 341 concerns SCs.                                                     |
-| Q5       | Bhuria Committee recommendations contributed to PESA, enacted in 1996.                                  |
-| Q6       | Madhya Pradesh has the largest ST population by number. Do not confuse this with population percentage. |
-| Q8       | 89th Amendment, 2003 → Article 338A → National Commission for STs.                                      |
-| Q12      | Sixth Schedule covers tribal areas in Assam, Meghalaya, Tripura and Mizoram.                            |
-| Q14      | Khasi, Garo and Jaintia are matrilineal communities.                                                    |
-| Q18      | Forest Rights Act was passed in 2006; Rules were notified in 2008.                                      |
-| Q21      | Criminal Tribes Act repealed in 1952; communities became known as Denotified Tribes.                    |
-| Q26      | 73rd Amendment → Panchayats; Article 243D → reservation for women.                                      |
-| Q27      | 92nd Amendment → Bodo, Dogri, Maithili and Santali.                                                     |
-| Q31      | Odisha has the largest number of PVTG communities.                                                      |
-| Q33      | Article 23 → trafficking and forced labour; Article 24 → child labour in hazardous employment.          |
-| Q40      | Fifth Schedule → Tribal Advisory Council.                                                               |
-| Q43      | Article 330 → Lok Sabha; Article 332 → State Legislative Assemblies.                                    |
-| Q48      | Ol Chiki → Santali; creator: Raghunath Murmu.                                                           |
-| Q50      | Article 350B → Special Officer for Linguistic Minorities.                                               |
-
-**Transcript note:** The lecture contains 50 questions. I have retained their original sequence and the four options. Where the lecture's wording or explanation needed clarification, I have added a short exam-oriented clarification rather than treating every spoken statement as an exact legal or historical fact.
