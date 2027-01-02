@@ -38,11 +38,6 @@
 * **Mobility:** Varna hierarchy is fixed; Jati permits **middle-level mobility** via **Sanskritization** (M.N. Srinivas).
 * **Marriage Rule:** Jati is **endogamous** (marry within Jati), while its internal clans (*Gotra* / *Intiperu*) are **exogamous** (marry outside).
 * **First Scriptural Mention:** Four Varnas appear in the **Purusha Sukta** (Rig Veda, 10th Mandala).
-               |
-
-- **Varna = four-fold classification.**
-- **Jati = actual local caste group.**
-- The English word *caste* is commonly used for both concepts.
 
 
 ## **4. Caste and Class**
@@ -126,21 +121,13 @@
 | *Castes in India: Their Mechanism, Genesis and Development* | 1916 (paper presented); published 1917 | Endogamy as the mechanism maintaining caste          |
 | *Annihilation of Caste*                                     | 1936                                   | Destruction of caste hierarchy and graded inequality |
 
-- Ambedkar described caste as an **enclosed class**.
-- **Endogamy** is central to the reproduction of caste.
-- Marriage restrictions help preserve caste boundaries.
 
-### **5.6 Jotirao Phule and Gail Omvedt**
+### **5.6 Jotirao Phule, Gail Omvedt and Irawati Karve**
 
 - **Jotirao Phule:** Wrote *Gulamgiri* (1873), criticising caste oppression and Brahmanical domination.
 - **Gail Omvedt:** Studied anti-caste movements, Dalit politics, women's movements and social transformation in India.
-
-
-
-### **5.7 Additional PYQ Facts**
-
-- **Max Weber:** Described caste as a **closed status group**.
 - **Irawati Karve:** Described caste as an **extended kin group**.
+
 
 ## **6. Anti-Caste Reform Movements**
 
@@ -240,7 +227,7 @@
 | **Protection of Civil Rights Act**                                              | 1955 | Punishes the practice of untouchability and enforcement of disabilities arising from it; the Untouchability (Offences) Act, 1955 was renamed through the 1976 amendment           |
 | **SC/ST (Prevention of Atrocities) Act**                                        | 1989 | Prevents atrocities against SCs and STs; provides Special Courts and relief measures              |
 | **SC/ST (Prevention of Atrocities) Amendment Act**                              | 2015 | Added offences, strengthened victim and witness rights, and provided for Exclusive Special Courts; came into force on 26 January 2016 |
-| **SC/ST (Prevention of Atrocities) Amendment Act**                              | 2018 | Inserted Section 18A concerning arrest and preliminary enquiry provisions; the Act provides for Special Courts and Exclusive Special Courts                         |
+| **SC/ST (Prevention of Atrocities) Amendment Act**                              | 2018 | Inserted Section 18A concerning arrest and preliminary enquiry provisions                         |
 | **Prohibition of Employment as Manual Scavengers and their Rehabilitation Act** | 2013 | Prohibits employment as manual scavengers and provides for rehabilitation                         |
 
 
@@ -257,7 +244,6 @@
 
 - Appointed under **Article 340**.
 - Identified social and educational backwardness using multiple indicators.
-- Recommended **27% reservation** for OBCs in central government employment.
 - The Union Government decided to implement the recommendation in **1990**.
 - **Indra Sawhney v. Union of India (1992):** Upheld 27% OBC reservation, introduced the creamy-layer exclusion and generally prescribed a 50% ceiling on reservations.
 
