@@ -693,3 +693,5 @@ D) Duns
 - They are formed due to wind action in desert regions.
 - Their horns generally point in the direction of wind movement.
 - They are commonly found in the Thar Desert.
+
+
