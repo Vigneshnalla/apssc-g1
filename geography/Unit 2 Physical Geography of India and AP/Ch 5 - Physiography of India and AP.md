@@ -18,21 +18,20 @@
 
 [Map source: Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:India_location_map.svg)
 
-| Particular                         | Important fact                                                      |
-| ---------------------------------- | ------------------------------------------------------------------- |
-| Latitudinal extent                 | **8°4′ N – 37°6′ N**                                                |
-| Longitudinal extent                | **68°7′ E – 97°25′ E**                                              |
-| North–South extent                 | Approximately **3,214 km**                                          |
-| East–West extent                   | Approximately **2,933 km**                                          |
-| Standard Meridian                  | **82°30′ E**                                                        |
-| Standard Meridian passes through   | Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh |
-| Indian Standard Time               | GMT + **5 hours 30 minutes**                                        |
-| Tropic of Cancer                   | **23°30′ N**                                                        |
-| States crossed by Tropic of Cancer | **8 states**                                                        |
-| Total land boundary                | Approximately **15,200 km**                                         |
-| Mainland coastline                 | Approximately **6,100 km**                                          |
-| Total coastline including islands  | Approximately **7,516.6 km**                                        |
-
+| Particular | Important fact |
+| --- | --- |
+| Latitudinal extent | **8°4′ N – 37°6′ N** |
+| Longitudinal extent | **68°7′ E – 97°25′ E** |
+| North–South extent | Approximately **3,214 km** |
+| East–West extent | Approximately **2,933 km** |
+| Standard Meridian | **82°30′ E** |
+| Standard Meridian passes through | Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh |
+| Indian Standard Time | GMT + **5 hours 30 minutes** |
+| Tropic of Cancer | **23°30′ N** |
+| States crossed by Tropic of Cancer | **8 states** |
+| Total land boundary | Approximately **15,200 km** |
+| Mainland coastline | Approximately **6,100 km** |
+| Total coastline including islands | Approximately **7,516.6 km** |
 #### Tropic of Cancer – West to East
 
 Very important matching question
@@ -579,9 +578,9 @@ Read the wording of the question carefully.
 
 | Hill range             | Region / District association            | Important identification      |
 | ---------------------- | ---------------------------------------- | ----------------------------- |
-| Madugula Konda         | Visakhapatnam region                     | Highest peaks of AP           |
+| Madugula Konda         | Alluri Sitharama Raju district           | Highest peaks of AP           |
 | Araku Hills            | Alluri Sitharama Raju district           | Araku Valley                  |
-| Ananthagiri Hills      | Visakhapatnam region                     | Coffee plantations            |
+| Ananthagiri Hills      | Alluri Sitharama Raju district           | Coffee plantations            |
 | Papi Hills (Papikonda) | Godavari region                          | Godavari gorge                |
 | Kondapalli Hills       | NTR district                            | Kondapalli toys and fort      |
 | Kondaveedu Hills       | Palnadu district                        | Historic hill fort            |
@@ -808,10 +807,13 @@ These are the facts to revise immediately before the examination.
 
 The following references are particularly useful for revising this chapter:
 
-1. [NCERT – Physical Features of India](https://www.ncert.nic.in/textbook/pdf/iess102.pdf?utm_source=chatgpt.com#page=1) – Himalayan divisions and major physiographic divisions.
-2. [NCERT – Structure and Physiography](https://ncert.nic.in/textbook/pdf/kegy102.pdf?utm_source=chatgpt.com#page=5) – Northern Plains and alluvial divisions.
-3. [Telangana SCERT – India Relief Features](https://scert.telangana.gov.in/pdf/publication/ebooks2019/10th%20social%20em.pdf?utm_source=chatgpt.com#page=22) – Western and Eastern Ghats and important peaks.
-4. [Central Ground Water Board – Andhra Pradesh Yearbook](https://gwdata.cgwb.gov.in/download/Yearbook/Andhra%20Pradesh_GWYB%202023-24.pdf?utm_source=chatgpt.com#page=14) – AP physiography and hill ranges.
-5. [Government of India – Revised coastline measurements, 2025](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2198800\&lang=2\&reg=3\&utm_source=chatgpt.com) – Updated AP coastline ranking.
+1. [NCERT – Physical Features of India](https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=1) – Himalayan divisions and major physiographic divisions.
+2. [NCERT – Structure and Physiography](https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=5) – Northern Plains and alluvial divisions.
+3. [Telangana SCERT – India Relief Features](https://scert.telangana.gov.in/pdf/publication/ebooks2019/10th%20social%20em.pdf#page=22) – Western and Eastern Ghats and important peaks.
+4. [Central Ground Water Board – Andhra Pradesh Yearbook](https://gwdata.cgwb.gov.in/download/Yearbook/Andhra%20Pradesh_GWYB%202023-24.pdf#page=14) – AP physiography and hill ranges.
+5. [Government of India – Revised coastline measurements, 2025](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2198800) – Updated AP coastline ranking.
+
+6. [Andhra Pradesh State Action Plan on Climate Change](https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/1.SAPCCHH-VERSION-1-ANDHRA-PRADESH.pdf#page=8) - Post-bifurcation state extent and profile.
+7. [Markapuram District, Government of Andhra Pradesh](https://markapuram.ap.gov.in/) - Current district formation and administration.
 
 **Important exam strategy:** Give extra revision time to (1) Himalayan river boundaries, (2) mountain passes and states, (3) peak–range matching, (4) Bhabar–Terai–Bhangar–Khadar differences, and (5) Andhra Pradesh hill ranges and lakes.
