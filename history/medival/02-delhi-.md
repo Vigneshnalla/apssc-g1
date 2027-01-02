@@ -1,8 +1,8 @@
-﻿# **DELHI SULTANATE (1206â€“1526 AD)**
+﻿# **DELHI SULTANATE (1206–1526 AD)**
 
 APPSC GROUP 2 PRELIMS | INDIAN HISTORY | COMPLETE REVISION NOTES
 
-**Exam focus:** Dynastic chronology, original names and titles, administrative departments, revenue terminology, Alauddin Khalji's reforms, Muhammad bin Tughlaq's experiments, Sufi saints, monuments, and authorâ€“book matching.
+**Exam focus:** Dynastic chronology, original names and titles, administrative departments, revenue terminology, Alauddin Khalji's reforms, Muhammad bin Tughlaq's experiments, Sufi saints, monuments, and author–book matching.
 
 ## **1. Dynastic Chronology & Key Rulers**
 
@@ -10,32 +10,29 @@ APPSC GROUP 2 PRELIMS | INDIAN HISTORY | COMPLETE REVISION NOTES
 
 | Dynasty        | Period    | Founder                 | Last ruler             |
 | -------------- | --------- | ----------------------- | ---------------------- |
-| Slave / Mamluk | 1206â€“1290 | Qutb-ud-din Aibak       | Muizuddin Kaiqubad\*   |
-| Khalji         | 1290â€“1320 | Jalaluddin Firuz Khalji | Khusrau Khan           |
-| Tughlaq        | 1320â€“1414 | Ghiyasuddin Tughlaq     | Nasiruddin Mahmud Shah |
-| Sayyid         | 1414â€“1451 | Khizr Khan              | Alauddin Alam Shah     |
-| Lodi           | 1451â€“1526 | Bahlul Lodi             | Ibrahim Lodi           |
+| Slave / Mamluk | 1206–1290 | Qutb-ud-din Aibak       | Muizuddin Kaiqubad\*   |
+| Khalji         | 1290–1320 | Jalaluddin Firuz Khalji | Khusrau Khan           |
+| Tughlaq        | 1320–1414 | Ghiyasuddin Tughlaq     | Nasiruddin Mahmud Shah |
+| Sayyid         | 1414–1451 | Khizr Khan              | Alauddin Alam Shah     |
+| Lodi           | 1451–1526 | Bahlul Lodi             | Ibrahim Lodi           |
 
 *The Slave dynasty's terminal phase needs a little care: Kaiqubad was the last effective Sultan of the Mamluk line, while his successor Kayumars was briefly proclaimed before Khalji rule began.*
 
 **Important chronology:**
 
 - **1206:** Qutb-ud-din Aibak established independent Turkish rule after Muhammad Ghori's death.
-- **1290:** Jalaluddin Khalji ended Mamluk rule.
-- **1320:** Ghiyasuddin Tughlaq established the Tughlaq dynasty.
-- **1398:** Timur invaded India during the reign of Nasiruddin Mahmud Tughlaq.
-- **1414:** Khizr Khan established Sayyid rule.
-- **1451:** Bahlul Lodi established Lodi rule.
+- **1398:** Timur invaded India during the reign of Nasiruddin Mahmud Tughlaq.: Before leaving, Timur appointed Khizr Khan as his governor of Multan, who later captured Delhi in 1414 to found the Sayyid dynasty,
+
 - **1526:** Babur defeated Ibrahim Lodi in the First Battle of Panipat. Delhi Sultanate rule ended and Mughal rule began.
 
-### **1.2 Slave / Mamluk dynasty (1206â€“1290)**
+### **1.2 Slave / Mamluk dynasty (1206–1290)**
 
-**Founder: Qutb-ud-din Aibak (1206â€“1210)**
+**Founder: Qutb-ud-din Aibak (1206–1210)**
 
 - Originally a Turkish slave of Muhammad Ghori.
 - Received the title **Malik** and later became a commander.
 - Established independent rule in Delhi in 1206.
-- Popularly known as **Lakh Baksh** â€“ giver of lakhs (generous donor).
+- Popularly known as **Lakh Baksh** – giver of lakhs (generous donor).
 - Built:
   - Quwwat-ul-Islam Mosque, Delhi.
   - Adhai Din Ka Jhonpra, Ajmer.
@@ -46,12 +43,12 @@ APPSC GROUP 2 PRELIMS | INDIAN HISTORY | COMPLETE REVISION NOTES
 
 | Ruler        | Period    | Important contributions                                                                |
 | ------------ | --------- | -------------------------------------------------------------------------------------- |
-| Aibak        | 1206â€“1210 | Founded Mamluk rule; began Qutb Minar                                                  |
-| Iltutmish    | 1211â€“1236 | Consolidated Sultanate; completed Qutb Minar; introduced silver Tanka and copper Jital |
-| Razia Sultan | 1236â€“1240 | First and only woman to rule Delhi as Sultan                                           |
-| Balban       | 1266â€“1287 | Strong monarchy; blood and iron policy; court ceremonies                               |
+| Aibak        | 1206–1210 | Founded Mamluk rule; began Qutb Minar                                                  |
+| Iltutmish    | 1211–1236 | Consolidated Sultanate; completed Qutb Minar; introduced silver Tanka and copper Jital |
+| Razia Sultan | 1236–1240 | First and only woman to rule Delhi as Sultan                                           |
+| Balban       | 1266–1287 | Strong monarchy; blood and iron policy; court ceremonies                               |
 
-**Iltutmish â€“ important facts**
+**Iltutmish – important facts**
 
 - Real consolidator of the Delhi Sultanate.
 - Received formal recognition from the Abbasid Caliph in 1229.
@@ -74,31 +71,31 @@ APPSC GROUP 2 PRELIMS | INDIAN HISTORY | COMPLETE REVISION NOTES
 - Her association with Abyssinian noble Jamaluddin Yaqut contributed to opposition among the Turkish aristocracy.
 - Defeated and killed in 1240.
 
-**Balban (1266â€“1287)**
+**Balban (1266–1287)**
 
 - Original name: **Bahauddin**.
-- Also known as Ulugh Khan before becoming Sultan.
+- Before becoming Sultan, he was known as **Ulugh Khan**, a title bestowed during Nasiruddin Mahmud's reign.
 - Followed the policy of **Blood and Iron**.
 - Strengthened monarchy and suppressed rebellious nobles.
 - Broke the power of the Turkan-i-Chahalgani.
 - Introduced strict court practices:
   - **Sijda:** Prostration before the Sultan.
   - **Paibos:** Kissing the Sultan's feet.
-- Claimed the title **Zill-i-Ilahi** â€“ Shadow of God.
+- Claimed the title **Zill-i-Ilahi** – Shadow of God.
 - Emphasised the divine authority of kingship.
 - Maintained a strong intelligence network.
 
 PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalji.
 
-### **1.3 Khalji dynasty (1290â€“1320)**
+### **1.3 Khalji dynasty (1290–1320)**
 
-**Founder: Jalaluddin Firuz Khalji (1290â€“1296)**
+**Founder: Jalaluddin Firuz Khalji (1290–1296)**
 
 - Established Khalji rule in 1290.
 - Adopted a relatively conciliatory approach towards nobles and opponents.
 - Was killed by his nephew Alauddin Khalji in 1296.
 
-**Alauddin Khalji (1296â€“1316)**
+**Alauddin Khalji (1296–1316)**
 
 | Particular                               | Fact                               |
 | ---------------------------------------- | ---------------------------------- |
@@ -124,12 +121,12 @@ PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalj
 
 **Other important Khalji rulers**
 
-- Qutbuddin Mubarak Shah (1316â€“1320): Last effective Khalji Sultan.
+- Qutbuddin Mubarak Shah (1316–1320): Last effective Khalji Sultan.
 - Khusrau Khan: Defeated Mubarak Shah and briefly occupied the throne in 1320; overthrown by Ghiyasuddin Tughlaq.
 
-### **1.4 Tughlaq dynasty (1320â€“1414)**
+### **1.4 Tughlaq dynasty (1320–1414)**
 
-**Founder: Ghiyasuddin Tughlaq (1320â€“1325)**
+**Founder: Ghiyasuddin Tughlaq (1320–1325)**
 
 - Original name: **Ghazi Malik**.
 - Established the Tughlaq dynasty.
@@ -137,7 +134,7 @@ PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalj
 - Followed a comparatively moderate revenue policy compared with Alauddin Khalji.
 - Died in 1325.
 
-**Muhammad bin Tughlaq (1325â€“1351)**
+**Muhammad bin Tughlaq (1325–1351)**
 
 | Particular              | Fact                                 |
 | ----------------------- | ------------------------------------ |
@@ -159,7 +156,7 @@ PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalj
 - Planned expeditions towards Khorasan and Qarachil.
 - His experiments faced serious administrative and financial difficulties.
 
-**Firoz Shah Tughlaq (1351â€“1388)**
+**Firoz Shah Tughlaq (1351–1388)**
 
 - Introduced several public welfare measures.
 - Constructed canals for irrigation.
@@ -175,29 +172,29 @@ PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalj
 - Brought Ashokan pillars from Topra and Meerut to Delhi.
 - Authored **Futuhat-i-Firoz Shahi**, an account of his achievements and policies.
 
-### **1.5 Sayyid dynasty (1414â€“1451)**
+### **1.5 Sayyid dynasty (1414–1451)**
 
 | Sultan             | Period    | Important fact                                   |
 | ------------------ | --------- | ------------------------------------------------ |
-| Khizr Khan         | 1414â€“1421 | Founder; initially ruled under Timurid authority |
-| Mubarak Shah       | 1421â€“1434 | Founded Mubarakabad                              |
-| Muhammad Shah      | 1434â€“1445 | Faced weakening central authority                |
-| Alauddin Alam Shah | 1445â€“1451 | Last Sayyid ruler                                |
+| Khizr Khan         | 1414–1421 | Founder; initially ruled under Timurid authority |
+| Mubarak Shah       | 1421–1434 | Founded Mubarakabad                              |
+| Muhammad Shah      | 1434–1445 | Faced weakening central authority                |
+| Alauddin Alam Shah | 1445–1451 | Last Sayyid ruler                                |
 
 - Founded by Khizr Khan.
 - Khizr Khan did not initially assume the title of Sultan.
 - He acknowledged the authority of Timur's successors.
 - The dynasty remained politically weak.
 
-### **1.6 Lodi dynasty (1451â€“1526)**
+### **1.6 Lodi dynasty (1451–1526)**
 
 [en.wikipedia.org](https://en.wikipedia.org/wiki/Lodi_dynasty?utm_source=chatgpt.com)
 
 | Sultan        | Period    | Important contribution                     |
 | ------------- | --------- | ------------------------------------------ |
-| Bahlul Lodi   | 1451â€“1489 | Founder; consolidated Afghan rule          |
-| Sikandar Lodi | 1489â€“1517 | Founded Agra in 1504; promoted agriculture |
-| Ibrahim Lodi  | 1517â€“1526 | Last Sultan; defeated by Babur in 1526     |
+| Bahlul Lodi   | 1451–1489 | Founder; consolidated Afghan rule          |
+| Sikandar Lodi | 1489–1517 | Founded Agra in 1504; promoted agriculture |
+| Ibrahim Lodi  | 1517–1526 | Last Sultan; defeated by Babur in 1526     |
 
 **Important facts**
 
@@ -205,6 +202,7 @@ PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalj
 - Sikandar Lodi's original name was **Nizam Khan**.
 - Sikandar Lodi founded Agra in 1504.
 - Used the pen name **Gulrukhi** for poetry.
+- Introduced the **Gaz-i-Sikandari**, a land-measurement yard commonly given as about 30 inches; published estimates of its length vary. Akbar later replaced it with the Gaz-i-Ilahi.
 - Ibrahim Lodi was defeated by Babur in the First Battle of Panipat (1526).
 
 ### **1.7 South Indian and Deccan invasions**
@@ -213,9 +211,9 @@ PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalj
 
 | Kingdom          | Dynasty  | Important ruler                | Commander / year     | Result                                   |
 | ---------------- | -------- | ------------------------------ | -------------------- | ---------------------------------------- |
-| Devagiri         | Yadava   | Ramachandra Deva               | Malik Kafur, 1306â€“07 | Accepted Sultanate supremacy and tribute |
-| Warangal         | Kakatiya | Prataparudra II                | Malik Kafur, 1309â€“10 | Accepted tribute                         |
-| Dwarasamudra     | Hoysala  | Veera Ballala III              | Malik Kafur, 1310â€“11 | Submitted and paid tribute               |
+| Devagiri         | Yadava   | Ramachandra Deva               | Malik Kafur, 1306–07 | Accepted Sultanate supremacy and tribute |
+| Warangal         | Kakatiya | Prataparudra II                | Malik Kafur, 1309–10 | Accepted tribute                         |
+| Dwarasamudra     | Hoysala  | Veera Ballala III              | Malik Kafur, 1310–11 | Submitted and paid tribute               |
 | Madurai / Ma'bar | Pandya   | Vira Pandya and Sundara Pandya | Malik Kafur, 1311    | Plundered the Pandya territories         |
 
 **Important distinctions**
@@ -229,10 +227,13 @@ PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalj
 
 - In 1323, Ulugh Khan led the Tughlaq campaign against Warangal.
 - Ulugh Khan later became Muhammad bin Tughlaq.
-- Defeated Kakatiya ruler Prataparudra II.
-- Warangal was annexed to the Delhi Sultanate.
+- Defeated and captured Kakatiya ruler Prataparudra II; Warangal was annexed and renamed **Sultanpur**.
+- Prataparudra died while being taken toward Delhi, on the banks of the Narmada, according to an inscription. The exact circumstances of his death are uncertain.
+- The Musunuri Nayakas continued resistance: Prolaya Nayaka led an early revolt, and his successor Kapaya Nayaka recaptured Warangal around **1336–37** (dates vary in the sources).
 
 Remember: Malik Kafur = Alauddin Khalji's southern campaigns; Ulugh Khan = Muhammad bin Tughlaq's Warangal campaign.
+
+The Warangal conquest is a direct Andhra–Telangana link in Delhi Sultanate history.
 
 ## **2. Administration & Military Reforms**
 
@@ -252,13 +253,15 @@ The Sultan was the supreme authority in the Delhi Sultanate.
 | Diwan-i-Wizarat    | Wazir                          | Finance, revenue and expenditure                                                        | Early Sultanate                            |
 | Diwan-i-Arz        | Ariz-i-Mumalik                 | Military administration                                                                 | Balban reorganised military administration |
 | Diwan-i-Insha      | Dabir-i-Mumalik                | Royal correspondence and official documents                                             | Early Sultanate                            |
-| Diwan-i-Risalat    | Sadr / associated officials    | Religious grants and religious affairs; also associated with petitions in some accounts | Early Sultanate                            |
+| Diwan-i-Risalat    | Dabir-i-Risalat / associated officials | Foreign affairs and diplomatic correspondence; royal appeals or petitions in some accounts | Early Sultanate; functions vary by source |
 | Diwan-i-Qaza       | Qazi-ul-Quzat                  | Judicial administration                                                                 | Early Sultanate                            |
 | Diwan-i-Mustakhraj | Special revenue officials      | Recovery of revenue arrears                                                             | Alauddin Khalji                            |
 | Diwan-i-Riyasat    | Market officials               | Market regulation and price control                                                     | Alauddin Khalji                            |
 | Diwan-i-Kohi       | Agricultural officials         | Agricultural development and cultivation of wasteland                                   | Muhammad bin Tughlaq                       |
 | Diwan-i-Khairat    | Charity officials              | Charitable assistance, including aid to poor people                                     | Firoz Shah Tughlaq                         |
 | Diwan-i-Bandagan   | Slave administration officials | Management of royal slaves                                                              | Firoz Shah Tughlaq                         |
+
+**Note on the Diwan-i-Risalat:** Many standard accounts connect it with diplomacy and foreign affairs, while some descriptions also associate it with petitions or religious matters. The **Sadr-us-Sudur** headed the religious department and supervised religious grants such as *madad-i-maash*.
 
 **Additional departments and institutions**
 
@@ -269,7 +272,7 @@ The Sultan was the supreme authority in the Delhi Sultanate.
 | Diwan-i-Barid            | Intelligence and postal communications                            |
 | Diwan-i-Mazalim          | Hearing complaints against officials and administration           |
 
-**APPSC caution:** Do not assume that every department existed from 1206. Several were introduced or reorganised by individual Sultans. Diwan-i-Risalat is particularly variable in textbook descriptions: it may be described as handling religious matters, grants, or petitions.
+**APPSC caution:** Do not assume that every department existed from 1206. Several were introduced or reorganised by individual Sultans. Diwan-i-Risalat is described as a diplomatic department in many accounts, though some textbooks associate it with religious matters or petitions; the Sadr-us-Sudur headed the religious department.
 
 ### **2.2 Important administrative officials**
 
@@ -429,7 +432,7 @@ The Delhi Sultanate collected revenue through agricultural taxes, religious taxe
 | Ushr         | Tithe, traditionally one-tenth of agricultural produce | Muslim landholders under the classical legal distinction        |
 | Zakat        | Religious tax on qualifying wealth                     | Muslims                                                         |
 | Jizya        | Poll tax on non-Muslim subjects                        | Eligible non-Muslims                                            |
-| Khums        | One-fifth share of war booty                           | State's share of booty                                          |
+| Khums        | Customary one-fifth share of war booty                 | State's share under the customary division                      |
 | Haqq-i-Sharb | Irrigation tax                                         | Associated with irrigation from state-provided water facilities |
 | Ghari        | House tax                                              | Householders                                                    |
 | Charai       | Cattle-grazing tax                                     | Cattle owners                                                   |
@@ -440,7 +443,7 @@ The Delhi Sultanate collected revenue through agricultural taxes, religious taxe
 - Ushr = Traditionally one-tenth of produce.
 - Zakat = Religious wealth tax.
 - Jizya = Poll tax on eligible non-Muslims.
-- Khums = One-fifth of war booty.
+- Khums: under the customary division, one-fifth of booty went to the state and four-fifths to soldiers. Alauddin Khalji reversed this distribution, taking four-fifths for the state and leaving one-fifth for soldiers.
 - Haqq-i-Sharb = Irrigation-related levy.
 
 **Alauddin Khalji's revenue reforms**
@@ -450,8 +453,8 @@ The Delhi Sultanate collected revenue through agricultural taxes, religious taxe
 - Reduced the privileges of village headmen and intermediaries.
 - Collected taxes directly from peasants in assessed territories.
 - Imposed additional taxes:
-  - Ghari â€“ house tax.
-  - Charai â€“ grazing tax.
+  - Ghari – house tax.
+  - Charai – grazing tax.
 - Strengthened revenue administration.
 
 **Important distinction:** The 50% assessment is associated with Alauddin Khalji's agrarian policy, not Muhammad bin Tughlaq's token currency experiment.
@@ -552,7 +555,7 @@ The Delhi Sultanate collected revenue through agricultural taxes, religious taxe
 | Muhammad bin Tughlaq | Used practical statecraft and exercised considerable independence in administration |
 | Firoz Shah Tughlaq   | Followed a more explicitly orthodox Islamic policy and consulted religious scholars |
 
-**Alauddin Khalji â€“ important statement-based fact**
+**Alauddin Khalji – important statement-based fact**
 
 - He did not claim to be a religious lawgiver.
 - He prioritised political stability and the interests of the state.
@@ -608,7 +611,8 @@ The Delhi Sultanate collected revenue through agricultural taxes, religious taxe
 | ----------------------------- | ------------------------------------------------------- |
 | Sheikh Shihabuddin Suhrawardi | Associated with the foundation of the Suhrawardi order  |
 | Bahauddin Zakariya            | Important Indian representative of the Suhrawardi order |
-| Hamiduddin Nagori             | Associated with Sufi traditions in Rajasthan            |
+| Sheikh Hamiduddin Nagauri      | Chishti disciple of Khwaja Moinuddin Chishti             |
+| Qazi Hamiduddin Nagauri        | Associated with the Suhrawardi tradition                  |
 
 **Important distinction**
 
@@ -676,7 +680,7 @@ Indo-Islamic architecture developed through the interaction of Indian building t
 | Tomb of Iltutmish      | Iltutmish                                                                                | Delhi    | Elaborately decorated interior                                        |
 | Balban's Tomb          | Balban                                                                                   | Delhi    | Early surviving example of a true arch in Indian Islamic architecture |
 
-**Qutb Minar â€“ very important**
+**Qutb Minar – very important**
 
 - Construction started by Aibak around 1199.
 - Iltutmish added three further storeys.
@@ -687,17 +691,17 @@ Indo-Islamic architecture developed through the interaction of Indian building t
 
 **Remember the sequence:**
 
-Aibak â†’ Started
+Aibak → Started
 
-Iltutmish â†’ Completed the major original construction
+Iltutmish → Completed the major original construction
 
-Firoz Shah Tughlaq â†’ Repaired and reconstructed the upper portion
+Firoz Shah Tughlaq → Repaired and reconstructed the upper portion
 
 ### **5.3 Khalji dynasty monuments**
 
 | Monument                          | Builder                 | Location          | Important feature                                        |
 | --------------------------------- | ----------------------- | ----------------- | -------------------------------------------------------- |
-| Alai Darwaza                      | Alauddin Khalji         | Delhi             | True arch and dome; red sandstone and white marble       |
+| Alai Darwaza                      | Alauddin Khalji         | Delhi             | Pointed horseshoe arches and a true dome; red sandstone and white marble |
 | Alai Minar                        | Alauddin Khalji         | Delhi             | Unfinished minaret intended to be taller than Qutb Minar |
 | Siri Fort                         | Alauddin Khalji         | Delhi             | Fortified city built to protect against Mongol attacks   |
 | Hauz-i-Alai / Hauz Khas reservoir | Alauddin Khalji         | Delhi             | Water reservoir constructed for Siri                     |
@@ -706,7 +710,7 @@ Firoz Shah Tughlaq â†’ Repaired and reconstructed the upper portion
 **Important facts**
 
 - Alai Darwaza was constructed in 1311.
-- It is an important example of mature Indo-Islamic architecture.
+- It is a major early example of technically developed Indo-Islamic architecture, noted for its true dome and pointed horseshoe arches.
 - Siri was the second major city of Delhi after the earlier fortified urban centres.
 - Alauddin started Alai Minar but did not complete it.
 - Hauz Khas was later renovated and developed by Firoz Shah Tughlaq.
@@ -735,8 +739,8 @@ Firoz Shah Tughlaq â†’ Repaired and reconstructed the upper portion
 
 Firoz Shah Tughlaq brought two famous Ashokan pillars to Delhi:
 
-1. Topra pillar â€“ from present-day Haryana.
-2. Meerut pillar â€“ from the Meerut region of present-day Uttar Pradesh.
+1. Topra pillar – from present-day Haryana.
+2. Meerut pillar – from the Meerut region of present-day Uttar Pradesh.
 
 He erected them in Delhi.
 
@@ -804,15 +808,15 @@ Persian became the principal language of administration and court literature und
 | Ibn Battuta              | Rihla                         | Muhammad bin Tughlaq period                 | Travels and observations of India                |
 | Firoz Shah Tughlaq       | Futuhat-i-Firoz Shahi         | Firoz Shah period                           | Sultan's achievements and policies               |
 
-**Important authorâ€“book associations**
+**Important author–book associations**
 
-- Minhaj-us-Siraj â†’ Tabaqat-i-Nasiri.
-- Amir Khusrau â†’ Khazain-ul-Futuh.
-- Ziauddin Barani â†’ Tarikh-i-Firoz Shahi.
-- Shams-i-Siraj Afif â†’ Tarikh-i-Firoz Shahi.
-- Isami â†’ Futuh-us-Salatin.
-- Ibn Battuta â†’ Rihla.
-- Firoz Shah Tughlaq â†’ Futuhat-i-Firoz Shahi.
+- Minhaj-us-Siraj → Tabaqat-i-Nasiri.
+- Amir Khusrau → Khazain-ul-Futuh.
+- Ziauddin Barani → Tarikh-i-Firoz Shahi.
+- Shams-i-Siraj Afif → Tarikh-i-Firoz Shahi.
+- Isami → Futuh-us-Salatin.
+- Ibn Battuta → Rihla.
+- Firoz Shah Tughlaq → Futuhat-i-Firoz Shahi.
 
 **APPSC trap:** Both Ziauddin Barani and Shams-i-Siraj Afif wrote works titled *Tarikh-i-Firoz Shahi*. They are different authors and different works.
 
@@ -890,7 +894,8 @@ Persian became the principal language of administration and court literature und
 
 - Sanskrit works continued to be studied during the Sultanate period.
 - Firoz Shah Tughlaq encouraged the translation of Sanskrit works into Persian.
-- The medical work *Dalail-i-Firoz Shahi* is associated with translations from Sanskrit medical knowledge.
+- *Dalail-i-Firoz Shahi*, translated from Sanskrit under Firoz Shah by Maulana Izzuddin Khalid Khani, dealt with philosophy, divination and omens; it was not a medical text.
+- *Tibb-i-Sikandari* (also called *Ma'dan al-Shifa-i Sikandar Shahi*) was a Persian medical compendium compiled by Miyan Bhuwa during Sikandar Lodi's reign from Sanskrit and other medical works.
 - Persian became an important medium for transmitting Indian knowledge to the Persian-reading world.
 
 ## **7. Top 15 High-Probability APPSC Trap Facts**
@@ -938,8 +943,8 @@ These are commonly confused facts suitable for chronology, match-the-following a
 
 **7. Ulugh Khan**
 
-- Another name/title of Muhammad bin Tughlaq before accession.
-- Led the 1323 Warangal campaign.
+- Both Balban and Muhammad bin Tughlaq held the title **Ulugh Khan** before accession. Balban received it during Nasiruddin Mahmud's reign; Juna Khan received it from his father, Ghiyasuddin Tughlaq.
+- Juna Khan led the 1323 Warangal campaign.
 
 **8. Dagh and Chehra**
 
@@ -964,7 +969,7 @@ These are commonly confused facts suitable for chronology, match-the-following a
 - Kharaj = Land tax.
 - Zakat = Religious wealth tax.
 - Jizya = Poll tax on eligible non-Muslims.
-- Khums = One-fifth of war booty.
+- Customary Khums: one-fifth of booty went to the state; Alauddin Khalji took four-fifths for the state and left one-fifth to the soldiers.
 
 **12. Jizya on Brahmins**
 
@@ -983,7 +988,7 @@ These are commonly confused facts suitable for chronology, match-the-following a
 - Tughlaqabad = Battered walls.
 - Sikandar Lodi's tomb = Double dome.
 
-**15. Authorâ€“book matching**
+**15. Author–book matching**
 
 - Minhaj-us-Siraj = Tabaqat-i-Nasiri.
 - Amir Khusrau = Khazain-ul-Futuh.
@@ -995,7 +1000,7 @@ These are commonly confused facts suitable for chronology, match-the-following a
 
 ## **8. Final rapid-revision comparison tables**
 
-### **A. Sultan â€“ reform â€“ department**
+### **A. Sultan – reform – department**
 
 | Sultan               | Important reform / association                   |
 | -------------------- | ------------------------------------------------ |
@@ -1036,7 +1041,7 @@ These are commonly confused facts suitable for chronology, match-the-following a
 | 1266                 | Balban became Sultan                            |
 | 1290                 | Khalji dynasty established                      |
 | 1296                 | Alauddin became Sultan; first Devagiri raid     |
-| 1309â€“1311            | Major Malik Kafur southern campaigns            |
+| 1309–1311            | Major Malik Kafur southern campaigns            |
 | 1311                 | Alai Darwaza constructed                        |
 | 1320                 | Tughlaq dynasty established                     |
 | 1323                 | Ulugh Khan's conquest of Warangal               |
