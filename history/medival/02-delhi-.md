@@ -1,912 +1,1049 @@
-Period: 1206–1526 CE (approximately 320 years)
+﻿# **DELHI SULTANATE (1206â€“1526 AD)**
 
-## 1. Foundation of the Delhi Sultanate
+APPSC GROUP 2 PRELIMS | INDIAN HISTORY | COMPLETE REVISION NOTES
 
-- The Delhi Sultanate was an Islamic kingdom established in Delhi in 1206 CE.
-- It was founded by Qutb-ud-din Aibak after the death of Muhammad Ghori.
-- Muhammad Ghori had entrusted the administration of some conquered Indian territories to his general Qutb-ud-din Aibak.
-- After Muhammad Ghori's death, Aibak declared independence and established his rule.
-- The Delhi Sultanate was ruled by five successive dynasties between 1206 and 1526 CE.
+**Exam focus:** Dynastic chronology, original names and titles, administrative departments, revenue terminology, Alauddin Khalji's reforms, Muhammad bin Tughlaq's experiments, Sufi saints, monuments, and authorâ€“book matching.
 
-Important distinction: Muhammad Ghori conquered territories in India, but Qutb-ud-din Aibak established an independent Sultanate in 1206.
+## **1. Dynastic Chronology & Key Rulers**
 
-## 2. Five Dynasties of the Delhi Sultanate
+### **1.1 Five dynasties of the Delhi Sultanate**
 
-## Delhi Sultanate timeline
+| Dynasty        | Period    | Founder                 | Last ruler             |
+| -------------- | --------- | ----------------------- | ---------------------- |
+| Slave / Mamluk | 1206â€“1290 | Qutb-ud-din Aibak       | Muizuddin Kaiqubad\*   |
+| Khalji         | 1290â€“1320 | Jalaluddin Firuz Khalji | Khusrau Khan           |
+| Tughlaq        | 1320â€“1414 | Ghiyasuddin Tughlaq     | Nasiruddin Mahmud Shah |
+| Sayyid         | 1414â€“1451 | Khizr Khan              | Alauddin Alam Shah     |
+| Lodi           | 1451â€“1526 | Bahlul Lodi             | Ibrahim Lodi           |
 
-1. Slave / Mamluk Dynasty
-   # 1206–1290
-   Founder: Qutb-ud-din Aibak
-2. Khalji Dynasty
-   # 1290–1320
-   Founder: Jalaluddin Khalji
-3. Tughlaq Dynasty
-   # 1320–1414
-   Founder: Ghiyasuddin Tughlaq
-4. Sayyid Dynasty
-   # 1414–1451
-   Founder: Khizr Khan
-5. Lodi Dynasty
-   # 1451–1526
-   Founder: Bahlul Lodi
+*The Slave dynasty's terminal phase needs a little care: Kaiqubad was the last effective Sultan of the Mamluk line, while his successor Kayumars was briefly proclaimed before Khalji rule began.*
 
-### A. Slave (Mamluk) Dynasty – 1206–1290
+**Important chronology:**
 
-Meaning of Mamluk: An Arabic word meaning slave. These rulers were originally military slaves who received military training and later rose to positions of power.
+- **1206:** Qutb-ud-din Aibak established independent Turkish rule after Muhammad Ghori's death.
+- **1290:** Jalaluddin Khalji ended Mamluk rule.
+- **1320:** Ghiyasuddin Tughlaq established the Tughlaq dynasty.
+- **1398:** Timur invaded India during the reign of Nasiruddin Mahmud Tughlaq.
+- **1414:** Khizr Khan established Sayyid rule.
+- **1451:** Bahlul Lodi established Lodi rule.
+- **1526:** Babur defeated Ibrahim Lodi in the First Battle of Panipat. Delhi Sultanate rule ended and Mughal rule began.
 
-#### 1. Qutb-ud-din Aibak (1206–1210)
+### **1.2 Slave / Mamluk dynasty (1206â€“1290)**
 
-- Founder of the Slave Dynasty.
-- First independent Muslim ruler of the Delhi Sultanate.
-- Capital: Lahore.
-- Titles:
-  - Lakh Baksh – Giver of lakhs in charity.
-  - Sipahsalar – Military commander.
-- Constructed:
+**Founder: Qutb-ud-din Aibak (1206â€“1210)**
+
+- Originally a Turkish slave of Muhammad Ghori.
+- Received the title **Malik** and later became a commander.
+- Established independent rule in Delhi in 1206.
+- Popularly known as **Lakh Baksh** â€“ giver of lakhs (generous donor).
+- Built:
   - Quwwat-ul-Islam Mosque, Delhi.
   - Adhai Din Ka Jhonpra, Ajmer.
-- Started the construction of Qutub Minar in memory of his Sufi teacher, Qutb-ud-din Bakhtiyar Kaki.
-- Hasan Nizami wrote Taj-ul-Ma'asir during his reign.
-- Died in 1210 after falling from his horse while playing polo.
+- Started the construction of Qutb Minar.
+- Died while playing Chaugan (polo) at Lahore in 1210.
 
-#### 2. Aram Shah
+**Important rulers**
 
-- Succeeded Qutb-ud-din Aibak.
-- Ruled for approximately eight months.
-- Considered a weak ruler.
-- Opposed by the Turkish army.
-- Was replaced by Iltutmish.
+| Ruler        | Period    | Important contributions                                                                |
+| ------------ | --------- | -------------------------------------------------------------------------------------- |
+| Aibak        | 1206â€“1210 | Founded Mamluk rule; began Qutb Minar                                                  |
+| Iltutmish    | 1211â€“1236 | Consolidated Sultanate; completed Qutb Minar; introduced silver Tanka and copper Jital |
+| Razia Sultan | 1236â€“1240 | First and only woman to rule Delhi as Sultan                                           |
+| Balban       | 1266â€“1287 | Strong monarchy; blood and iron policy; court ceremonies                               |
 
-#### 3. Shamsuddin Iltutmish (1210–1236)
+**Iltutmish â€“ important facts**
 
-[السلطان شمس الدين التتمش.. ناصر المظلومين وأول من ضرب نقوداً عربية في الهند  | مصراوى](https://images.openai.com/static-rsc-4/E7yFWiu3KXR7PFuscEDQyHBZ9nCNzrzY6UXxtW94vNVg0OM78joJ1XS5ttAHjb-LMVk2YMRSrCuCHKwEHLBNdXjWidVwF1mGnubCyV5OYQww7p-eQtiqfMdWLjAZF_vF0KqOXl84vh5emVO-pnoXhphEv9vLAuYvJGGGTlN1EcY?purpose=inline)
+- Real consolidator of the Delhi Sultanate.
+- Received formal recognition from the Abbasid Caliph in 1229.
+- Organised the **Turkan-i-Chahalgani (Group of Forty)**.
+  - A group of forty powerful Turkish nobles.
+  - Helped the Sultan initially.
+  - Later became a threat to royal authority.
+- Introduced:
+  - Silver **Tanka**.
+  - Copper **Jital**.
+- Completed Qutb Minar.
+- Shifted the capital's administrative centre firmly to Delhi.
 
-- Belonged to the Ilbari Turkish tribe.
-- Originally sold as a slave and later became Aibak's military commander.
-- Married Qutb-ud-din Aibak's daughter.
-- Known as the real consolidator of the Delhi Sultanate.
-
-Major achievements
-
-1. Defeated Yildiz in the Battle of Tarain (1215 CE).
-2. Defeated Qabacha and removed his control over Punjab.
-3. Established control over Bengal and Bihar.
-4. Extended the Sultanate's boundaries towards the Indus.
-5. Used diplomacy to avoid a direct conflict with Genghis Khan.
-6. Completed the construction of Qutub Minar, which had been started by Aibak.
-
-Coins
-
-- Introduced the silver Tanka.
-- Introduced the copper Jital.
-- Silver Tanka weighed approximately 175 grains according to your source.
-
-Architecture
-
-- Built Sultan Ghari, a tomb in Delhi, in memory of his son Nasiruddin Mahmud.
-- Hence, associated with the title Father of Tombs in your material.
-
-Literature
-
-\- Minhaj-us-Siraj wrote Tabaqat-i-Nasiri during his reign.
-
-Important: Iltutmish is considered the real consolidator of the Delhi Sultanate, whereas Aibak was its founder.
-
-#### 4. Razia Sultan (1236–1240)
-
-[RAZIA – DAUGHTER OF A KIPCHAK, WOMAN-SULTAN:  — Qalam](https://images.openai.com/static-rsc-4/ciFhR_IzKogRw1X2g8Q1OsU_af4BWsXKiDVN6DGAkH7uElJ3RRlO0FT2Bu4wx0y-ASH4av4-Wma48o7KCcrIJIr6EypReAOH4z_W9XDjnuYGysBuejzCJboaqlR4FIs7G4uo5-6mCBiXzs5i2DXGxV8CQli_VnU1o-_M93ZieE4?purpose=inline)
+**Razia Sultan**
 
 - Daughter of Iltutmish.
-- First woman ruler of the Delhi Sultanate.
-- Succeeded her brother Ruknuddin.
-- Faced opposition from powerful Turkish nobles known as the Chahalgani (Group of Forty).
-- Appointed Malik Yakut, an Abyssinian slave, as the master of the royal horses.
-- Her appointment of Yakut angered the Turkish nobles.
-- Governor Altunia of Bhatinda rebelled against her.
-- Yakut was killed and Razia was imprisoned.
-- Razia later married Altunia but was defeated by Bahram Shah and died in 1240.
+- Ruled from 1236 to 1240.
+- Preferred the title **Sultan**, rather than Sultana.
+- Faced opposition from Turkish nobles.
+- Her association with Abyssinian noble Jamaluddin Yaqut contributed to opposition among the Turkish aristocracy.
+- Defeated and killed in 1240.
 
-Exam point: Razia Sultan was the first woman to rule the Delhi Sultanate.
+**Balban (1266â€“1287)**
 
-#### 5. Other rulers before Balban
+- Original name: **Bahauddin**.
+- Also known as Ulugh Khan before becoming Sultan.
+- Followed the policy of **Blood and Iron**.
+- Strengthened monarchy and suppressed rebellious nobles.
+- Broke the power of the Turkan-i-Chahalgani.
+- Introduced strict court practices:
+  - **Sijda:** Prostration before the Sultan.
+  - **Paibos:** Kissing the Sultan's feet.
+- Claimed the title **Zill-i-Ilahi** â€“ Shadow of God.
+- Emphasised the divine authority of kingship.
+- Maintained a strong intelligence network.
 
-| Ruler               | Reign     |
-| ------------------- | --------- |
-| Ruknuddin Firuz     | 1236      |
-| Razia Sultan        | 1236–1240 |
-| Bahram Shah         | 1240–1242 |
-| Alauddin Masud Shah | 1242–1246 |
-| Nasiruddin Mahmud   | 1246–1265 |
+PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalji.
 
-#### 6. Ghiyasuddin Balban (1266–1286)
+### **1.3 Khalji dynasty (1290â€“1320)**
 
-[Ghiyas ud din Balban and his Kingship - Brain Bhujia (podcast) | Listen Notes](https://images.openai.com/static-rsc-4/AckryUjvwpSKjyS-S_59nmR__qwZ_IUpSDlXiGy31c_OHY6jb-YPRZGiN6IeUXI1ETDqKViZI29fL9etpRCLyjTVkghthW1JDVdWIcTfhf99CIrZTspwAq_KmwDb_i23oY2oVMeti78xYJasHhyHG3f2DU_o3bsSPnGcLd0WvHY?purpose=inline)
+**Founder: Jalaluddin Firuz Khalji (1290â€“1296)**
 
-- Originally one of the powerful Turkish nobles of the Chahalgani.
-- Served as the deputy (Naib) under Nasiruddin Mahmud.
-- Became Sultan in 1266.
-- Title: Zille-i-Ilahi (Shadow of God).
+- Established Khalji rule in 1290.
+- Adopted a relatively conciliatory approach towards nobles and opponents.
+- Was killed by his nephew Alauddin Khalji in 1296.
 
-Major administrative and political measures
+**Alauddin Khalji (1296â€“1316)**
 
-1. Followed the policy of Blood and Iron.
-2. Suppressed rebellions and maintained strict law and order.
-3. Destroyed the power of the Chahalgani nobles.
-4. Strengthened the north-western frontier against Mongol invasions.
-5. Established/strengthened the military department called Diwan-i-Arz.
-6. Maintained a strong intelligence and spy system.
-7. Maintained strict discipline in the royal court.
+| Particular                               | Fact                               |
+| ---------------------------------------- | ---------------------------------- |
+| Original name                            | Ali Gurshasp                       |
+| Other title                              | Sikandar-i-Sani (Second Alexander) |
+| Uncle and predecessor                    | Jalaluddin Khalji                  |
+| Military commander in southern campaigns | Malik Kafur                        |
+| Capital city established                 | Siri                               |
+| Famous market policy                     | Price-control system               |
+| Military reforms                         | Dagh and Chehra                    |
+| Famous monument                          | Alai Darwaza                       |
 
-Court practices
+**Major contributions**
 
-- Sijda: Prostration before the Sultan.
-- Paibos: Kissing the Sultan's feet.
-- Maintained royal dignity and a strict court atmosphere.
+- Expanded the Sultanate into Gujarat, Rajasthan, the Deccan and South India.
+- Defeated repeated Mongol invasions.
+- Established a large standing army.
+- Introduced strict market regulations.
+- Introduced Dagh and Chehra military systems.
+- Established Siri as a fortified capital.
+- Started Alai Minar, which remained unfinished.
+- Built Alai Darwaza.
 
-Mongol invasion: His son Prince Muhammad died while fighting the Mongols.
+**Other important Khalji rulers**
 
-End of the dynasty: After Balban's death, Kaiqubad became Sultan. Jalaluddin Khalji overthrew the last Mamluk rulers and established the Khalji Dynasty in 1290. This change is known as the Khalji Revolution.
+- Qutbuddin Mubarak Shah (1316â€“1320): Last effective Khalji Sultan.
+- Khusrau Khan: Defeated Mubarak Shah and briefly occupied the throne in 1320; overthrown by Ghiyasuddin Tughlaq.
 
-### B. Khalji Dynasty – 1290–1320
+### **1.4 Tughlaq dynasty (1320â€“1414)**
 
-The Khalji Dynasty ended the Turkish monopoly over the highest positions in the Delhi Sultanate.
+**Founder: Ghiyasuddin Tughlaq (1320â€“1325)**
 
-#### 1. Jalaluddin Khalji (1290–1296)
-
-- Founder of the Khalji Dynasty.
-- Original name: Malik Firuz Khalji.
-- Ascended the throne at approximately 70 years of age.
-- Followed a lenient and peaceful policy.
-- Forgave many rebels instead of punishing them.
-- Defeated the Mongols who reached Sunam in 1292.
-- Appointed his nephew and son-in-law Alauddin Khalji as governor of Kara.
-- Murdered by Alauddin Khalji in 1296.
-
-Title: Sometimes called the Clement (lenient) Jalaluddin because of his forgiving nature.
-
-#### 2. Alauddin Khalji (1296–1316)
-
-[Which Indian King is Known as Alexander of India?](https://images.openai.com/static-rsc-4/g8W2qGFChtKPcfZk-8cO2PoC6nbb5sw-OJWIQKhWxNSWdsjDJ_pHJQW52TiyCAPjaiKp7ahT11yYiQzmPI8pVqJW-Dhymf2HF0xXb6zRaRvmgs_XF-02ba0leNwRaBSFr0vtnvmhcsIgj5g7G7XWJDsRjDmqUarIcB8tPO48IKo?purpose=inline)
-
-One of the most powerful rulers of the Delhi Sultanate.
-
-Titles
-
-- Sikandar-i-Sani – Second Alexander.
-- Wanted to conquer the world like Alexander.
-- His military achievements were recorded by Amir Khusrau.
-
-Military achievements
-
-North Indian conquests
-
-- Gujarat – conquered by his generals Ulugh Khan and Nusrat Khan.
-- Malwa.
-- Chittor.
-- Ranthambore.
-- Mandu.
-- Ujjain.
-- Marwar.
-- Chanderi.
-
-South Indian campaigns
-
-- Sent his general Malik Kafur to conquer territories in South India.
-- Defeated or brought under his influence:
-  - Ramachandra Deva – Yadava ruler of Devagiri.
-  - Prataparudra II – Kakatiya ruler of Warangal.
-  - Veera Ballala III – Hoysala ruler.
-
-Mongol invasions
-
-- Successfully resisted repeated Mongol invasions.
-- Your source mentions that he faced more than 12 Mongol invasions.
-- Important invasion: 1303, when Mongol forces besieged Delhi.
-- Strengthened the military to protect the Sultanate.
-
-Administrative reforms
-
-1. Confiscated free grants of land to strengthen the royal treasury.
-2. Reorganised the intelligence system.
-3. Prohibited drinking alcohol and intoxicating substances.
-4. Restricted the activities of nobles to prevent rebellions.
-5. Maintained a large standing army.
-
-Market reforms
-
-- Introduced price control measures.
-- Fixed prices of essential commodities below ordinary market prices.
-- Regulated the prices of goods sold by merchants.
-- Merchants had to register their goods and obtain permission to trade.
-- Officials supervised markets to ensure compliance.
-
-Architecture
-
-[The Alai Darwaza in Qutub Minar complex Delhi India](https://images.openai.com/static-rsc-4/wm4gPoVnzKzKtMk2miCZ620bYIhQ14jmLU56NhqdWfrCS1EM-GB1FWRy_RyyNIvdIGb6Ynag0W3tQon-MTyyBt39TneEEPqih2nUS253GvtOGpckEYWFg8gaBNs2HXoC0rPmjm-GuCTzdmrOqVMcbpe5JQrZm16KguDggMXG1oOv0ejglFd9aKd2wai9vURT?purpose=inline)
-
-Alai Darwaza
-
-Built by Alauddin Khalji in Delhi. Constructed using red sandstone and marble.
-
-[Ruins of Siri Fort](https://images.openai.com/static-rsc-4/62fhKP35sPjz2-c6S7ZhKKDtGBf2uta81_v4nhMjAm7BSqm058E5_FLIus-YDg0eIetqIGb3GZlAjObl9Qk8URk4hp1OFiLkeinNArUnqAZaoDkbj60_W7o-1bIOFXNG7S8PvUyWSZMYpeqvtoAHd3aO8HOkwqt84rXGP02E7x6DCs5v6uhWvRgeIdzC5w_H?purpose=inline)
-
-Siri Fort / Siri City
-
-Established as a new fortified city near Delhi.
-
-[Alai Minar: The Incomplete ‘Tower of Victory’](https://images.openai.com/static-rsc-4/DnVIDv79NV_AZ3fEc8SapVbLwiwKN_bOQPb8afpxeD_Vm1QWqvZN7iBnbILwAnvrgdFHRttkf6x4ztUn3FWDW4PfG-DZnEmLwOmz7gFg-GMivPMHMicW8o7EQE-miuIXikdGvuoT6-51odmqoVHn06iLIMnmXGqT9MW_NDPPRs8?purpose=inline)
-
-Alai Minar
-
-He planned to construct it at twice the height of Qutub Minar. Only the first storey was completed.
-
-Other structures mentioned in your material:
-
-- Qasr-i-Hazar-Sutun (Palace of a Thousand Pillars).
-- A mosque at Rameswaram, as stated in your source.
-- Jamait Khana Mosque, built by his son.
-
-Religion and literature
-
-- Considered introducing a new religion but abandoned the idea after advice from Ala-ul-Mulk.
-- Persian was the official language of the Khalji administration.
-- Amir Khusrau wrote Futuh-us-Salatin according to your material.
-
-Revenue and taxation
-
-Your material lists five taxes:
-
-| Tax    | Meaning                                  |
-| ------ | ---------------------------------------- |
-| Zakat  | Tax/charitable contribution from Muslims |
-| Kharaj | Land revenue                             |
-| Khums  | One-fifth share of war booty             |
-| Jizya  | Tax on non-Muslims                       |
-| Ushr   | Agricultural tax                         |
-
-Important correction: Your source incorrectly describes Ushr as a tax collected only from Muslim farmers. Remember the standard distinction: Ushr was an Islamic agricultural levy, while Kharaj was land revenue.
-
-#### 3. Later Khalji rulers
-
-| Ruler                  | Reign     |
-| ---------------------- | --------- |
-| Shihabuddin Umar       | 1316      |
-| Qutbuddin Mubarak Shah | 1316–1320 |
-
-- After Alauddin Khalji's death, Malik Kafur placed Shihabuddin Umar on the throne.
-- Later, Qutbuddin Mubarak Shah became Sultan.
-- The Khalji dynasty weakened due to succession struggles.
-- Ghazi Malik defeated Mubarak Shah in 1320 and founded the Tughlaq Dynasty.
-
-### C. Tughlaq Dynasty – 1320–1414
-
-#### 1. Ghiyasuddin Tughlaq (1320–1325)
-
-[Mausoleum of Ghiyas ud-Din Tughluq, Tughlaqabad | Mausoleum, Delhi sultanate, Taj mahal](https://images.openai.com/static-rsc-4/_NdXfKHUxPuGHkBFxSbPbBoz-TALcy5irKlsHVe0lrxQCvOvlE_vavgjMlsKE5uSwSg7sm5tLNr3Hpm3l8XwfG-952R2YjggOWrK2utdmcrCuLjuNdyFkJjMQ6k8uY2O_ALn_uqRnbsdrSQxuYcn27DUhM8nQ3w3e-3ZvBO3-SI?purpose=inline)
-
-- Original name: Ghazi Malik.
-- Founder of the Tughlaq Dynasty.
-- Defeated Qutbuddin Mubarak Shah in 1320.
+- Original name: **Ghazi Malik**.
+- Established the Tughlaq dynasty.
 - Built Tughlaqabad Fort.
-- Conquered Bengal, Odisha and Warangal.
-- Gave importance to:
-  - Postal arrangements.
-  - Judicial administration.
-  - Irrigation.
-  - Agriculture.
-  - Police administration.
-- Introduced irrigation taxes according to your study material.
+- Followed a comparatively moderate revenue policy compared with Alauddin Khalji.
 - Died in 1325.
 
-#### 2. Muhammad bin Tughlaq (1325–1351)
+**Muhammad bin Tughlaq (1325â€“1351)**
+
+| Particular              | Fact                                 |
+| ----------------------- | ------------------------------------ |
+| Original name           | Juna Khan                            |
+| Other title             | Ulugh Khan                           |
+| Father                  | Ghiyasuddin Tughlaq                  |
+| Famous for              | Ambitious administrative experiments |
+| Capital transfer        | Delhi to Daulatabad                  |
+| Token currency          | Copper and brass token money         |
+| Agricultural department | Diwan-i-Kohi                         |
+| Famous traveller        | Ibn Battuta                          |
+
+**Important contributions**
+
+- Attempted to shift the capital from Delhi to Daulatabad.
+- Introduced token currency.
+- Increased taxation in the Doab region.
+- Established Diwan-i-Kohi for agricultural development.
+- Planned expeditions towards Khorasan and Qarachil.
+- His experiments faced serious administrative and financial difficulties.
+
+**Firoz Shah Tughlaq (1351â€“1388)**
+
+- Introduced several public welfare measures.
+- Constructed canals for irrigation.
+- Established **Diwan-i-Khairat** for charity.
+- Established **Diwan-i-Bandagan** for slaves.
+- Founded new towns, including:
+  - Firozabad.
+  - Hisar.
+  - Jaunpur (traditionally associated with his period and named after Muhammad bin Tughlaq).
+- Repaired Qutb Minar after lightning damage.
+- Built Firoz Shah Kotla.
+- Constructed a madrasa and royal tomb complex at Hauz Khas.
+- Brought Ashokan pillars from Topra and Meerut to Delhi.
+- Authored **Futuhat-i-Firoz Shahi**, an account of his achievements and policies.
+
+### **1.5 Sayyid dynasty (1414â€“1451)**
+
+| Sultan             | Period    | Important fact                                   |
+| ------------------ | --------- | ------------------------------------------------ |
+| Khizr Khan         | 1414â€“1421 | Founder; initially ruled under Timurid authority |
+| Mubarak Shah       | 1421â€“1434 | Founded Mubarakabad                              |
+| Muhammad Shah      | 1434â€“1445 | Faced weakening central authority                |
+| Alauddin Alam Shah | 1445â€“1451 | Last Sayyid ruler                                |
+
+- Founded by Khizr Khan.
+- Khizr Khan did not initially assume the title of Sultan.
+- He acknowledged the authority of Timur's successors.
+- The dynasty remained politically weak.
+
+### **1.6 Lodi dynasty (1451â€“1526)**
+
+[en.wikipedia.org](https://en.wikipedia.org/wiki/Lodi_dynasty?utm_source=chatgpt.com)
+
+| Sultan        | Period    | Important contribution                     |
+| ------------- | --------- | ------------------------------------------ |
+| Bahlul Lodi   | 1451â€“1489 | Founder; consolidated Afghan rule          |
+| Sikandar Lodi | 1489â€“1517 | Founded Agra in 1504; promoted agriculture |
+| Ibrahim Lodi  | 1517â€“1526 | Last Sultan; defeated by Babur in 1526     |
+
+**Important facts**
+
+- First Afghan dynasty of the Delhi Sultanate.
+- Sikandar Lodi's original name was **Nizam Khan**.
+- Sikandar Lodi founded Agra in 1504.
+- Used the pen name **Gulrukhi** for poetry.
+- Ibrahim Lodi was defeated by Babur in the First Battle of Panipat (1526).
+
+### **1.7 South Indian and Deccan invasions**
+
+**Alauddin Khalji's southern expansion**
+
+| Kingdom          | Dynasty  | Important ruler                | Commander / year     | Result                                   |
+| ---------------- | -------- | ------------------------------ | -------------------- | ---------------------------------------- |
+| Devagiri         | Yadava   | Ramachandra Deva               | Malik Kafur, 1306â€“07 | Accepted Sultanate supremacy and tribute |
+| Warangal         | Kakatiya | Prataparudra II                | Malik Kafur, 1309â€“10 | Accepted tribute                         |
+| Dwarasamudra     | Hoysala  | Veera Ballala III              | Malik Kafur, 1310â€“11 | Submitted and paid tribute               |
+| Madurai / Ma'bar | Pandya   | Vira Pandya and Sundara Pandya | Malik Kafur, 1311    | Plundered the Pandya territories         |
+
+**Important distinctions**
+
+- Alauddin's first raid on Devagiri took place in **1296**, when he was still governor of Kara.
+- Malik Kafur led the major southern campaigns after Alauddin became Sultan.
+- The main objective was wealth, tribute and recognition of Delhi's supremacy, rather than complete annexation of every southern kingdom.
+- The campaigns brought enormous wealth to Delhi.
 
-[Detail from a 19th Century water color on paper depicting the court of Muhammad bin Tughluq. Accession Number XXIII-239 Salar Jung Museum, Hyderabad Gallery. Image public domain.](https://images.openai.com/static-rsc-4/5dWRHufqi3j7_F8fA2iaGQwBLufH4zVDtzUuGG4Jh-0szRddU2Qz1N9EAXvyHtg9PqEaxHqABtcdq6s4SWZAmSbE5Jw7vVp3tZzStGS6DfPKgB2Mns6O_Vc4NGjmR3GmmAd2JDWR8qKBmFEmNoBe4oBmzge0BCCW2dU-XSF1e1A?purpose=inline)
+**Warangal under the Tughlaqs**
 
-Original name: Jauna Khan.
+- In 1323, Ulugh Khan led the Tughlaq campaign against Warangal.
+- Ulugh Khan later became Muhammad bin Tughlaq.
+- Defeated Kakatiya ruler Prataparudra II.
+- Warangal was annexed to the Delhi Sultanate.
 
-He was known for introducing several ambitious administrative experiments. Some of these failed because of poor implementation.
+Remember: Malik Kafur = Alauddin Khalji's southern campaigns; Ulugh Khan = Muhammad bin Tughlaq's Warangal campaign.
 
-Five important experiments
+## **2. Administration & Military Reforms**
+
+### **2.1 Central administration**
+
+The Sultan was the supreme authority in the Delhi Sultanate.
 
-1\. Transfer of Capital
+- Head of administration.
+- Supreme military commander.
+- Highest authority in judicial and executive matters.
+- Appointed ministers and provincial governors.
 
-- Shifted the capital from Delhi to Devagiri in the Deccan.
-- Renamed Devagiri as Daulatabad.
-- Wanted to control the Deccan more effectively and strengthen the administration.
-- Ordered officials, religious leaders and artisans to move to the new capital.
-- The long journey and difficulties caused great suffering.
-- Eventually shifted the capital back to Delhi.
+**Important central departments (Diwans)**
 
-[Девагири - неприступный оплот безумного султана | STENA.ee](https://images.openai.com/static-rsc-4/qIi0k5JiV_vvncpgPvJF1M1EDnBsXsRR9ZG14ZhEL4Uj4qQuK2mpmdQdK0XzFhjl_nxafnH7gvL6S1gv1jWAmjT2u-_mX-FyYvsW_2JSJ-0haAcYktWgwYd8jmd1WS9rroyDNWTcape4qK13kuoFFrs6oD98dsIidIio5mn6etI?purpose=inline)
+| Department         | Head / Officer                 | Function                                                                                | Important association                      |
+| ------------------ | ------------------------------ | --------------------------------------------------------------------------------------- | ------------------------------------------ |
+| Diwan-i-Wizarat    | Wazir                          | Finance, revenue and expenditure                                                        | Early Sultanate                            |
+| Diwan-i-Arz        | Ariz-i-Mumalik                 | Military administration                                                                 | Balban reorganised military administration |
+| Diwan-i-Insha      | Dabir-i-Mumalik                | Royal correspondence and official documents                                             | Early Sultanate                            |
+| Diwan-i-Risalat    | Sadr / associated officials    | Religious grants and religious affairs; also associated with petitions in some accounts | Early Sultanate                            |
+| Diwan-i-Qaza       | Qazi-ul-Quzat                  | Judicial administration                                                                 | Early Sultanate                            |
+| Diwan-i-Mustakhraj | Special revenue officials      | Recovery of revenue arrears                                                             | Alauddin Khalji                            |
+| Diwan-i-Riyasat    | Market officials               | Market regulation and price control                                                     | Alauddin Khalji                            |
+| Diwan-i-Kohi       | Agricultural officials         | Agricultural development and cultivation of wasteland                                   | Muhammad bin Tughlaq                       |
+| Diwan-i-Khairat    | Charity officials              | Charitable assistance, including aid to poor people                                     | Firoz Shah Tughlaq                         |
+| Diwan-i-Bandagan   | Slave administration officials | Management of royal slaves                                                              | Firoz Shah Tughlaq                         |
 
-2\. Token Currency
+**Additional departments and institutions**
 
-- Introduced copper token currency.
-- Introduced it because of the shortage of gold and silver.
-- People began producing counterfeit copper coins.
-- The Sultanate suffered financial losses.
-- He withdrew the token currency and returned to gold and silver coins.
+| Department / Institution | Function                                                          |
+| ------------------------ | ----------------------------------------------------------------- |
+| Diwan-i-Waquf            | Accounts of expenditure; associated with financial administration |
+| Diwan-i-Imarat           | Construction and public works in some administrative descriptions |
+| Diwan-i-Barid            | Intelligence and postal communications                            |
+| Diwan-i-Mazalim          | Hearing complaints against officials and administration           |
 
-3\. Increase in Taxation in the Doab
+**APPSC caution:** Do not assume that every department existed from 1206. Several were introduced or reorganised by individual Sultans. Diwan-i-Risalat is particularly variable in textbook descriptions: it may be described as handling religious matters, grants, or petitions.
 
-- Increased land revenue in the Ganga-Yamuna Doab region.
-- The heavy taxation burden affected farmers.
-- Many farmers rebelled.
-- Agricultural production declined and famine conditions worsened.
+### **2.2 Important administrative officials**
 
-4\. Agricultural Department – Diwan-i-Kohi
+| Official           | Function                                                             |
+| ------------------ | -------------------------------------------------------------------- |
+| Ariz-i-Mumalik     | Head of military department                                          |
+| Mushrif-i-Mumalik  | Chief accountant; maintained accounts                                |
+| Mustaufi-i-Mumalik | Auditor of state accounts                                            |
+| Dabir-i-Mumalik    | Head of royal correspondence                                         |
+| Barid              | Intelligence and information officer                                 |
+| Munhiyan           | Secret spies who reported directly to the Sultan                     |
+| Shahna-i-Mandi     | Superintendent of markets                                            |
+| Qazi-ul-Quzat      | Chief judicial officer                                               |
+| Sadr-us-Sudur      | Head of religious grants and religious affairs                       |
+| Wazir              | Chief minister; head of finance                                      |
+| Amir-i-Hajib       | Managed royal court and access to the Sultan                         |
+| Kotwal             | Police and city administration                                       |
+| Muhtasib           | Supervised public morality and compliance with religious regulations |
 
-- Established a separate agricultural department.
-- Its purpose was to promote agriculture and improve cultivation.
-- Appointed officials to supervise agricultural activities.
+**Frequently tested distinctions**
 
-5\. Military expenditure
+- Barid = Intelligence and communication.
+- Munhiyan = Secret intelligence network.
+- Shahna-i-Mandi = Market superintendent.
+- Ariz-i-Mumalik = Military administration.
+- Mushrif = Accounts.
+- Mustaufi = Audit.
 
-- Spent heavily on military activities and proposed campaigns.
-- His ambitious plans placed pressure on the royal treasury.
+### **2.3 Provincial and local administration**
 
-Other important points
+The Sultanate was divided into administrative units for efficient governance.
 
-- Captured Warangal in 1327 according to your source.
-- Faced several rebellions across the Sultanate.
-- His policies were often ambitious but difficult to implement.
+**Administrative hierarchy**
 
-#### 3. Firoz Shah Tughlaq (1351–1388)
+**Sultan / Central Government**
 
-[El palacio olvidado y la muralla fantasma de Delhi](https://images.openai.com/static-rsc-4/XoPSkfFX_TQ8i5vpQP8BqJklfiMV7_tmDmZxVBfb_B_mM_SeG9Q2dQQ1nObihZIvLfL47sfkfYbn-j1qOgQKCIN3tl0dD2Vb70aVq2ID3i2-5b_k_7bEuZbulChpNrxi7pWckyjxzdQ-MDFZUWbTWOyrSKDDAFrvWNDONI4jR7s?purpose=inline)
+**Iqta / Province**
 
-- Succeeded Muhammad bin Tughlaq.
-- Received support from nobles.
-- Removed many illegal and unjust taxes imposed earlier.
-- Increased salaries of revenue officials.
+Muqti / Iqtadar
 
-Four important taxes
+**Shiq**
 
-1. Kharaj – Land tax.
-2. Khums – Tax/share of war booty.
-3. Jizya – Tax on non-Muslims.
-4. Zakat – Religious contribution from Muslims.
+Shiqdar
 
-Irrigation and public works
+**Pargana**
 
-- Constructed approximately 150 wells.
-- Constructed 100 bridges and 50 dams according to your source.
-- Built irrigation canals.
-- Promoted agricultural development.
+Local revenue and administrative officials
 
-Cities established
+**Village (Gram)**
 
-- Firozabad.
-- Hisar.
-- Jaunpur.
-- Fatehabad.
+Village headman / Muqaddam
 
-\- Approximately 300 new towns were constructed during his reign according to your material.
+*This is a simplified exam-oriented hierarchy; arrangements varied across regions and periods.*
 
-Social and religious policies
+**Important terms**
 
-- Introduced Jizya on Brahmins.
-- Established hospitals.
-- Established marriage and employment bureaus.
-- Several Hindu temples and idols were destroyed during his reign, including the Jagannath Temple at Puri according to your source.
+| Term            | Meaning                                                                            |
+| --------------- | ---------------------------------------------------------------------------------- |
+| Iqta            | Revenue assignment over a particular territory                                     |
+| Iqtadar / Muqti | Holder or governor of an Iqta                                                      |
+| Wali            | Governor or provincial administrator                                               |
+| Shiq            | Administrative division                                                            |
+| Shiqdar         | Officer responsible for administration and security of a Shiq                      |
+| Pargana         | Subdivision of a Shiq                                                              |
+| Muqaddam        | Village headman                                                                    |
+| Patwari         | Village-level land and revenue record keeper                                       |
+| Fawazil         | Surplus revenue remaining after meeting the authorised expenses of the Iqta holder |
 
-Literature
+**Iqta system**
 
-\- Sanskrit books relating to medicine, science and other subjects were translated into Persian.
+- Originated in the Islamic administrative tradition.
+- Developed under the early Delhi Sultans.
+- Iltutmish organised and consolidated the Iqta system.
+- Land revenue was assigned to officials instead of giving them outright ownership of land.
+- The Iqtadar maintained troops and performed administrative duties.
+- The Iqtadar was expected to remit the surplus revenue (**Fawazil**) to the central treasury.
+- The Sultan could transfer an Iqta holder from one assignment to another.
+- Balban and Alauddin Khalji strengthened central control over Iqtadars.
 
-Architecture
+**Important distinction:** Iqta was a revenue assignment, not private ownership of land.
 
-[Feroz Shah Kotla – Kevin Standage](https://images.openai.com/static-rsc-4/IYkLnSInUNWAr-Voaj3C_87AYPf5M8XXXuI5iC2hpX8E2OOHhvQGBPYPfL1pDFa6T8hJqmayJAYn8h8j8bbBMcgdI7R8dS91NBTKarmhFQ6RQ_IKm8QsNGqzmjYmAF11U4i93jwdqREVgwNEzLfBFxHa1UgPS-oMQSqlXyR3GMQ?purpose=inline)
+### **2.4 Alauddin Khalji's military reforms**
 
-[Hauz Khas Fort & Lake (New Delhi)         |          My Travelogue - Indian Travel Blogger, Heritage enthusiast & UNESCO hunter!](https://images.openai.com/static-rsc-4/_lWx1V0p7H89Q9QIsWnsvsUwMEy5tvb6dZC5lp0kTkN2dcBdXu6KnDV4IgLM37vdLFjSvIF0O5rH_N8mR1wBLTc_q1-rF-4xgGRq2Ghel8LKjQOGGvtqsa6QBwYuQMPJYtkmXY_etGzNLbj-7hHYjPEuFktbCg9vv0Ong8R1U5o?purpose=inline)
+Alauddin Khalji needed a large standing army to:
 
-[Madrasa of Firoz Shah Tuglaq, Hauz Khas, Delhi](https://images.openai.com/static-rsc-4/rZ5Jopqa3gQqXdTWHtnWcWhMAIPnmNbHZOOZ2cXbnx2Qtf2bNBOQHWhrideZcjftE8NiwRpINnMURFSBLoZzlamtSrlqkhWQrhspD29dz3WuSogigd3VVMjPOHIJstypj2ZAKZyxo65Wce6qpBjfX7mETxaAM-3WpLL32H8p8lzf6xKaogOvuSgBXa1y1cn9?purpose=inline)
+- Protect the Sultanate against Mongol invasions.
+- Maintain control over conquered territories.
+- Expand into Rajasthan and the Deccan.
 
-7
+| Reform        | Meaning                           | Purpose                                      |
+| ------------- | --------------------------------- | -------------------------------------------- |
+| Dagh          | Branding of horses                | Prevented substitution of inferior horses    |
+| Chehra        | Descriptive roll of soldiers      | Prevented fake soldiers and impersonation    |
+| Cash salaries | Payment of soldiers in cash       | Improved military discipline and reliability |
+| Muster system | Inspection of soldiers and horses | Ensured actual military strength             |
 
-- Firoz Shah Kotla, Delhi.
-- Hauz Khas complex and related structures.
-- Associated with the preservation and relocation of Ashokan pillars.
+**Remember:**
 
-#### 4. Later Tughlaq rulers
+- Dagh = Horse branding.
+- Chehra = Soldier identification.
+- Alauddin maintained a large standing army.
+- Cash salaries were supported by his market price-control policy.
 
-- Ghiyasuddin Tughlaq II.
-- Abu Bakr Tughlaq.
-- Nasiruddin Muhammad Tughlaq.
+Exam trap: Chehra is not horse branding; Dagh is not a soldier's descriptive roll.
 
-Decline
+## **3. Socio-Economic Conditions & Revenue Reforms**
 
-- Weak successors.
-- Provincial governors and local rulers declared independence.
-- The Sultanate gradually lost control over distant territories.
-- By the end, Delhi and Punjab were among the remaining areas under Tughlaq control.
+### **3.1 Alauddin Khalji's Market Control Policy**
 
-Timur's invasion (1398)
+**Objective**
 
-- Timur invaded India during the reign of Nasiruddin Mahmud Tughlaq.
-- Plundered Delhi and took enormous wealth.
-- Appointed Khizr Khan to govern territories in India.
-- Khizr Khan later established the Sayyid Dynasty in 1414.
+- Maintain a large army at a lower cost.
+- Keep prices of essential commodities low.
+- Prevent hoarding and black marketing.
+- Ensure regular supplies to Delhi.
 
-### D. Sayyid Dynasty – 1414–1451
+**Three specialised markets**
 
-[Tomb of Mubarak Shah Sayyid – Delhi – Kevin Standage](https://images.openai.com/static-rsc-4/fZDgxYeuH5X9SaK_Tnn5dAWNGL8W3_ccwqQUVeVS14-JBos1GUtOGwb6pcn-Coa_Xc1uIa-caBvJaOMhfbJW7qLlX6eSkW3mKHKoU6yQ5D-JwfiFt_KHO1-ee8aSGv9lqX3oL-zmHfktZruoPvkhN9_JO3_weoZkhZtSa0O_Jeg?purpose=inline)
+| Market                               | Commodities sold                               | Important facts                                 |
+| ------------------------------------ | ---------------------------------------------- | ----------------------------------------------- |
+| Grain market / Mandi                 | Wheat, rice, barley and other food grains      | Government controlled grain prices and supply   |
+| Sarai-i-Adl                          | Cloth and other manufactured and luxury goods  | Special market for textiles and costly articles |
+| Market for horses, slaves and cattle | Horses, slaves, cattle and related commodities | Important for military supplies                 |
 
-Founder: Khizr Khan (1414–1421)
+**Important administrative measures**
 
-- Established the Sayyid Dynasty in 1414.
-- Took advantage of the political instability after Timur's invasion.
-- Captured Delhi and ended Tughlaq rule.
-- Did not assume the title of Sultan.
-- Used the titles:
-  - Rayat-i-Ala.
-  - Masnad-i-Ali.
-- Controlled areas including Punjab and Dipalpur.
+1. Fixed prices for essential commodities.
+2. Established government granaries to maintain food supplies.
+3. Registered merchants and monitored their activities.
+4. Prevented hoarding and speculative trading.
+5. Used strict weights and measures.
+6. Appointed market inspectors.
+7. Punished merchants who violated official prices.
+8. Used intelligence officers to monitor the markets.
 
-Other rulers
+**Important officers**
 
-| Ruler              | Reign     | Important points                           |
-| ------------------ | --------- | ------------------------------------------ |
-| Khizr Khan         | 1414–1421 | Founder                                    |
-| Mubarak Shah       | 1421–1434 | Built Mubarakabad on the Yamuna            |
-| Muhammad Shah      | 1434–1445 | Faced political instability and rebellions |
-| Alauddin Alam Shah | 1445–1451 | Last Sayyid ruler                          |
+- **Shahna-i-Mandi:** Superintendent of the market.
+- **Barids:** Intelligence officials who reported market conditions.
+- **Munhiyans:** Secret spies who monitored traders and officials.
+- **Diwan-i-Riyasat:** Department associated with market regulation.
 
-Mubarak Shah
+**Important terms**
 
-- Second ruler of the dynasty.
-- Constructed Mubarakabad on the banks of the Yamuna.
-- Faced opposition from nobles.
+- **Sarai-i-Adl:** Market for cloth and other manufactured goods.
+- **Mandi:** Grain market.
+- **Shahna-i-Mandi:** Market superintendent.
+- **Hoarding:** Storing goods to create artificial scarcity and raise prices.
 
-Muhammad Shah
+### **3.2 Land revenue and taxation**
 
-- Third ruler.
-- Faced political disturbances and attacks from neighbouring rulers.
-- Received assistance from Bahlul Lodi, governor of Lahore.
-- Gave Bahlul Lodi the title Khan-i-Khanan.
+The Delhi Sultanate collected revenue through agricultural taxes, religious taxes, and other levies.
 
-Alauddin Alam Shah
+| Tax          | Meaning                                                | Who paid / source                                               |
+| ------------ | ------------------------------------------------------ | --------------------------------------------------------------- |
+| Kharaj       | Land revenue / agricultural tax                        | Landholders and cultivators of taxable land                     |
+| Ushr         | Tithe, traditionally one-tenth of agricultural produce | Muslim landholders under the classical legal distinction        |
+| Zakat        | Religious tax on qualifying wealth                     | Muslims                                                         |
+| Jizya        | Poll tax on non-Muslim subjects                        | Eligible non-Muslims                                            |
+| Khums        | One-fifth share of war booty                           | State's share of booty                                          |
+| Haqq-i-Sharb | Irrigation tax                                         | Associated with irrigation from state-provided water facilities |
+| Ghari        | House tax                                              | Householders                                                    |
+| Charai       | Cattle-grazing tax                                     | Cattle owners                                                   |
 
-- Last ruler of the Sayyid Dynasty.
-- Abdicated the throne in 1451.
-- Bahlul Lodi established the Lodi Dynasty.
+**Important conceptual distinctions**
 
-Architecture
+- Kharaj = Land revenue.
+- Ushr = Traditionally one-tenth of produce.
+- Zakat = Religious wealth tax.
+- Jizya = Poll tax on eligible non-Muslims.
+- Khums = One-fifth of war booty.
+- Haqq-i-Sharb = Irrigation-related levy.
 
-[Discover Delhi: The world inside Mubarak Shah Sayyid’s elusive tomb | Latest News Delhi](https://images.openai.com/static-rsc-4/WUI9ZTiX-GTc2n60Pk92U3NN4Yqza4oEKPBJLqUPZ0tV28Z2ZIo5CEeRgrNhTYG0j0XsQItchEjz__bfimS7S621j__ainDdgUNfIN-0PDHBsb-YLrqNJ01-8rK7Rm0LQXmAuKPyr2u7z9a0XJopx6rAlRt61CFpkYLHgg-jCd0?purpose=inline)
+**Alauddin Khalji's revenue reforms**
 
-[A History of Delhi’s Favourite Park—the Lodi Gardens | Asia Research News](https://images.openai.com/static-rsc-4/3hw5q7psX3A3WNAQqmGBcHsjGJLtFvp05pepc0P-SPLmxl83gmYAL80QtiOXElDFuTt0CmRnypf_fFHqZui4yRTIOn2feXnFXGGsOiShuM5tHDtg4JoujUWh8v6HuxXEntrnn26eqYNApXc00ZkdrXX2Av0cIn8_12I_HbEQr0Y?purpose=inline)
+- Introduced systematic land measurement (**Masahat**).
+- Fixed land revenue at approximately **50% of agricultural produce** in important directly assessed territories.
+- Reduced the privileges of village headmen and intermediaries.
+- Collected taxes directly from peasants in assessed territories.
+- Imposed additional taxes:
+  - Ghari â€“ house tax.
+  - Charai â€“ grazing tax.
+- Strengthened revenue administration.
 
-- Mubarak Shah's tomb.
-- Muhammad Shah's tomb, constructed in 1444 according to your source.
-- Khizrabad was associated with Khizr Khan.
+**Important distinction:** The 50% assessment is associated with Alauddin Khalji's agrarian policy, not Muhammad bin Tughlaq's token currency experiment.
 
-### E. Lodi Dynasty – 1451–1526
+### **3.3 Muhammad bin Tughlaq's five famous experiments**
 
-[Lodi Dynasty: Founder, Religion, Emergence and Time Period](https://images.openai.com/static-rsc-4/bdg8rD-NtvB3NaxPpfj1sKbcmnHIZyRDmgnOvLRi-oL6XTG3kj9LyPc-JM-TMST1e9gPtrzd8i0M0HJBREzgUIgefECiP71SFdrFSvDajIXTdAoJa1_9feINv_HD8erDW3nvc2HxTkiyDwZWBO1LNtCZskoHWLGL9D55FpTwr10?purpose=inline)
+| Experiment             | What he attempted                                                                     | Why it failed / outcome                                        |
+| ---------------------- | ------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| 1. Doab taxation       | Increased taxation in the fertile Ganga-Yamuna Doab                                   | Poor harvests, famine and harsh collection aggravated distress |
+| 2. Transfer of capital | Shifted administrative capital from Delhi to Daulatabad                               | Forced migration and logistical difficulties; later reversed   |
+| 3. Token currency      | Introduced copper and brass token coins with nominal value similar to silver currency | Counterfeiting and lack of effective control led to withdrawal |
+| 4. Khorasan expedition | Planned a major expedition towards Khorasan                                           | Large expenditure; expedition was abandoned                    |
+| 5. Qarachil expedition | Sent an expedition towards the Himalayan region                                       | Difficult terrain and severe losses                            |
 
-Important: The Lodi Dynasty was the last dynasty of the Delhi Sultanate and was of Afghan origin.
+**1. Doab taxation**
 
-#### 1. Bahlul Lodi (1451–1489)
+- Doab = Land between two rivers.
+- The Ganga-Yamuna Doab was fertile and agriculturally productive.
+- Increased taxation created hardship.
+- Famine and crop failure made collection difficult.
+- Rebellions and agricultural decline followed.
 
-- Founder of the Lodi Dynasty.
-- Captured Delhi in 1451.
-- Conquered several territories.
-- Defeated the Sultan of Jaunpur in 1476 and annexed Jaunpur.
-- Also conquered Gwalior and other neighbouring territories.
+**2. Transfer of capital**
 
-#### 2. Sikandar Lodi (1489–1517)
+- Attempted to shift the capital from Delhi to Daulatabad (Devagiri).
+- Daulatabad was strategically located in the Deccan.
+- It was intended to provide better control over northern and southern territories.
+- The movement caused considerable hardship.
+- The Sultan eventually permitted the return to Delhi.
 
-- Son of Bahlul Lodi.
-- Expanded the kingdom.
-- Founded the city of Agra in 1504.
-- Introduced administrative and agricultural measures.
-- Imposed strict restrictions on Hindus according to your source.
+**3. Token currency**
 
-#### 3. Ibrahim Lodi (1517–1526)
+- Introduced copper and brass token coins.
+- These were intended to circulate at the value of silver coins.
+- The state could not prevent widespread counterfeiting.
+- The experiment was withdrawn.
+- The government later exchanged token coins for precious-metal currency.
 
-- Last ruler of the Delhi Sultanate.
-- Faced opposition from powerful nobles.
-- His harsh treatment of nobles created dissatisfaction.
-- His rule was challenged by Daulat Khan Lodi and other opponents.
+**4. Khorasan expedition**
 
-First Battle of Panipat – 1526
+- Planned an expedition towards Khorasan in Central Asia.
+- Raised a large army.
+- The proposed campaign was abandoned.
 
-[9 epic battles that built the Mughal Empire: In Pics](https://images.openai.com/static-rsc-4/XLm4LHI1h3Y7UAV8F_wbu6vrjcutT-mk11y5EoMjcoWFnVSTUM_a1BfmmOWOl3lgxr8eku4I-yGRIDcrw0ZZpejrE5J9A2VfgdHd8FERUk-BhIcd0fuI1pYCTaS9E0vKr62m2agPS6X5Rnrc2VU-hUnZXzOOwCD5Qntl1G-ArYM?purpose=inline)
+**5. Qarachil expedition**
 
-- Fought in 1526.
-- Between Babur and Ibrahim Lodi.
-- Babur defeated Ibrahim Lodi.
-- Ibrahim Lodi was killed.
-- Ended the Delhi Sultanate.
-- Marked the beginning of Mughal rule in India.
+- Directed towards the Himalayan region.
+- Faced severe geographical and logistical challenges.
+- Failed to achieve its intended objectives.
 
-## 3. Central Administration
+### **3.4 Coinage under the Delhi Sultanate**
 
-Supplementary syllabus coverage: Your uploaded materials mention individual administrative reforms but do not provide a complete list of central departments. The following is a standard exam-oriented framework.
+| Coin           | Metal                        | Associated ruler / period |
+| -------------- | ---------------------------- | ------------------------- |
+| Tanka          | Silver                       | Iltutmish                 |
+| Jital          | Copper                       | Iltutmish                 |
+| Token currency | Copper and brass             | Muhammad bin Tughlaq      |
+| Adali          | Billon / mixed-metal coinage | Alauddin Khalji           |
+| Bahloli        | Copper or billon coin        | Bahlul Lodi               |
 
-The Sultan was the supreme authority of the Delhi Sultanate.
+**Important facts**
 
-| Department / Officer | Main responsibility                                |
-| -------------------- | -------------------------------------------------- |
-| Sultan               | Head of the state, administration and military     |
-| Wazir                | Head of finance and revenue administration         |
-| Diwan-i-Wizarat      | Finance and revenue department                     |
-| Diwan-i-Arz          | Military administration                            |
-| Ariz-i-Mumalik       | Head of the military department                    |
-| Diwan-i-Insha        | Royal correspondence                               |
-| Diwan-i-Risalat      | Religious matters and certain diplomatic functions |
-| Sadr-us-Sudur        | Religious grants and charitable matters            |
-| Qazi-ul-Quzat        | Chief judicial officer                             |
-| Barid-i-Mumalik      | Intelligence and information system                |
+- Iltutmish standardised the silver Tanka and copper Jital.
+- Muhammad bin Tughlaq experimented with token currency.
+- Alauddin Khalji's Adali is associated with his monetary reforms.
+- Bahlul Lodi's name is associated with the Bahloli coin.
 
-Important points
+### **3.5 Technological and economic developments**
 
-- The Sultan held supreme political and military authority.
-- The Wazir supervised financial administration.
-- The Ariz-i-Mumalik supervised military organisation.
-- Balban strengthened military and intelligence arrangements.
-- Alauddin Khalji strengthened central control over nobles and the army.
+| Development                   | Importance                                                      |
+| ----------------------------- | --------------------------------------------------------------- |
+| Charkha                       | Spinning wheel; improved textile production                     |
+| Persian wheel (Saqiya)        | Water-lifting device; supported irrigation                      |
+| Paper-making                  | Facilitated administration, education and manuscript production |
+| Improved spinning and weaving | Supported textile production and trade                          |
+| Canals                        | Expanded irrigation, especially under Firoz Shah Tughlaq        |
 
-## 4. Provincial Administration
+**Important caution:** The exact date of introduction of technologies such as the spinning wheel and Persian wheel into India is debated. The Sultanate period saw their wider adoption and diffusion; do not treat their invention as a single securely dated event.
 
-The Sultanate was divided into provinces and smaller administrative units.
+## **4. Religious Conditions & Bhakti-Sufi Movements**
 
-| Administrative unit | Meaning                                               |
-| ------------------- | ----------------------------------------------------- |
-| Iqta                | Revenue assignment or territorial administrative unit |
-| Muqti / Iqtadar     | Officer responsible for an Iqta                       |
-| Shiq                | Subdivision of a province                             |
-| Pargana             | Smaller revenue and administrative unit               |
-| Village             | Basic local administrative unit                       |
+### **4.1 Sultan and Ulema**
 
-Iqta System
+**Ulema:** Islamic religious scholars and legal experts.
 
-- Land revenue from particular territories was assigned to military and administrative officers.
-- The officer responsible was called the Muqti or Iqtadar.
-- They maintained troops and performed administrative duties.
-- They collected revenue and maintained law and order.
-- The Sultan controlled and supervised these officers.
+- Interpreted Islamic law.
+- Advised rulers on religious matters.
+- Influenced religious institutions and grants.
+- Sometimes supported the political authority of Sultans.
 
-Important: Iqta was primarily a revenue assignment, not private ownership of land.
+**Relationship between monarchy and religion**
 
-## 5. Military Administration
+| Sultan               | Approach                                                                            |
+| -------------------- | ----------------------------------------------------------------------------------- |
+| Iltutmish            | Sought recognition from the Abbasid Caliph                                          |
+| Balban               | Emphasised divine kingship and royal authority                                      |
+| Alauddin Khalji      | Asserted political authority independently of direct Ulema control                  |
+| Muhammad bin Tughlaq | Used practical statecraft and exercised considerable independence in administration |
+| Firoz Shah Tughlaq   | Followed a more explicitly orthodox Islamic policy and consulted religious scholars |
 
-The Delhi Sultans maintained a powerful army to expand and protect their territories.
+**Alauddin Khalji â€“ important statement-based fact**
 
-Main components
+- He did not claim to be a religious lawgiver.
+- He prioritised political stability and the interests of the state.
+- He maintained that administrative decisions were based on political necessity.
+- His policies were not always determined by the Ulema.
 
-- Infantry – Foot soldiers.
-- Cavalry – Horse-mounted soldiers.
-- Elephants – Used in warfare.
-- Artillery – Became increasingly important in later military developments.
+**Muhammad bin Tughlaq**
 
-Important military reforms by rulers
+- Was highly educated.
+- Had knowledge of philosophy, mathematics and religion.
+- Exercised considerable independent political judgement.
+- His policies sometimes differed from orthodox religious expectations.
 
-| Ruler                | Military contribution                                        |
-| -------------------- | ------------------------------------------------------------ |
-| Iltutmish            | Strengthened the Sultanate against internal enemies          |
-| Balban               | Established/strengthened Diwan-i-Arz and frontier defence    |
-| Alauddin Khalji      | Maintained a large standing army                             |
-| Muhammad bin Tughlaq | Undertook ambitious military plans                           |
-| Firoz Shah Tughlaq   | Maintained the military system while supporting the nobility |
+### **4.2 Sufi movement**
 
-Alauddin Khalji's military reforms
+**Sufism:** A mystical tradition within Islam that emphasised spiritual development, devotion, discipline and closeness to God.
 
-- Maintained a large standing army.
-- Introduced Dagh – Branding of horses.
-- Introduced Chehra – Descriptive identification or record of soldiers.
-- Fixed salaries for soldiers.
-- Introduced market price controls to make military maintenance less expensive.
+**Major Sufi orders**
 
-Dagh and Chehra are important additional exam facts; they are not explained in detail in your uploaded transcripts.
+| Order      | Important characteristics                                                                                           |
+| ---------- | ------------------------------------------------------------------------------------------------------------------- |
+| Chishti    | Love, devotion, service, simplicity and relative distance from royal power                                          |
+| Suhrawardi | More organised institutional structure; comparatively greater acceptance of contact with rulers and state patronage |
 
-## 6. Revenue Administration
+### **4.3 Important Chishti Sufi saints**
 
-Land revenue was one of the major sources of income for the Delhi Sultanate.
+| Saint                                 | Important fact                                                               |
+| ------------------------------------- | ---------------------------------------------------------------------------- |
+| Khwaja Muinuddin Chishti              | Founder of the Chishti order's major Indian tradition; associated with Ajmer |
+| Qutbuddin Bakhtiyar Kaki              | Important Chishti saint of Delhi                                             |
+| Baba Farid / Fariduddin Ganj-i-Shakar | Associated with Pakpattan                                                    |
+| Nizamuddin Auliya                     | Famous Chishti saint of Delhi                                                |
+| Nasiruddin Mahmud Chiragh-i-Dehlavi   | Disciple and successor of Nizamuddin Auliya                                  |
 
-Major taxes
+**Nizamuddin Auliya**
 
-| Tax    | Meaning                             |
-| ------ | ----------------------------------- |
-| Kharaj | Land revenue                        |
-| Zakat  | Religious contribution from Muslims |
-| Jizya  | Tax imposed on non-Muslims          |
-| Khums  | One-fifth share of war booty        |
-| Ushr   | Islamic agricultural levy           |
+- Belonged to the Chishti order.
+- Lived in Delhi.
+- Emphasised love, humanity and spiritual devotion.
+- Avoided close association with royal courts.
+- Associated with the famous expression **Hunuz Dilli Dur Ast** (Delhi is still far away), traditionally connected with his encounter with Ghiyasuddin Tughlaq.
 
-Important rulers and revenue measures
+**Nasiruddin Chiragh-i-Dehlavi**
 
-- Iltutmish: Granted land assignments to military officers instead of regular salaries.
-- Alauddin Khalji: Confiscated certain land grants and strengthened state revenue collection.
-- Muhammad bin Tughlaq: Increased land revenue in the Doab, leading to farmer dissatisfaction.
-- Firoz Shah Tughlaq: Removed several illegal taxes and retained four major taxes.
+- Original name: Nasiruddin Mahmud.
+- Known as Chiragh-i-Delhi (Lamp of Delhi).
+- Successor of Nizamuddin Auliya in Delhi.
+- Important Chishti saint of the 14th century.
 
-Alauddin Khalji's revenue policy
+### **4.4 Suhrawardi order**
 
-- Increased state control over agricultural revenue.
-- Focused on direct collection and supervision.
-- Took measures to increase the royal treasury.
-- Used revenue resources to maintain his large army.
+| Saint                         | Association                                             |
+| ----------------------------- | ------------------------------------------------------- |
+| Sheikh Shihabuddin Suhrawardi | Associated with the foundation of the Suhrawardi order  |
+| Bahauddin Zakariya            | Important Indian representative of the Suhrawardi order |
+| Hamiduddin Nagori             | Associated with Sufi traditions in Rajasthan            |
 
-## 7. Socio-Economic Conditions
+**Important distinction**
 
-The uploaded materials discuss agricultural policies, taxation, trade regulation and public facilities, but do not contain a complete description of society and economy.
+- Chishti = Generally avoided close political association.
+- Suhrawardi = More willing to accept royal patronage and maintain institutional relations with rulers.
 
-### A. Social conditions
+### **4.5 Bhakti movement**
 
-- Society consisted of different religious and social communities.
-- Turkish nobles and military elites occupied important political positions.
-- The position of the Sultan and the nobility was powerful.
-- Balban maintained a strict distinction between the ruling elite and ordinary people.
-- Razia Sultan's rule demonstrated the difficulties faced by a woman ruler in a male-dominated political environment.
+- Emphasised personal devotion to God.
+- Challenged excessive ritualism and social inequalities.
+- Used regional languages to communicate spiritual ideas.
+- Helped promote cultural interaction.
 
-### B. Economic conditions
+**Important saints**
 
-Agriculture
+| Saint                | Main association                                         |
+| -------------------- | -------------------------------------------------------- |
+| Ramananda            | Vaishnava Bhakti tradition; North India                  |
+| Kabir                | Nirguna Bhakti; criticised religious orthodoxy           |
+| Ravidas              | Devotion and social equality                             |
+| Namdev               | Maharashtra Bhakti tradition                             |
+| Chaitanya Mahaprabhu | Krishna Bhakti; Bengal                                   |
+| Guru Nanak           | Founded Sikh tradition; emphasised devotion and equality |
 
-- Agriculture was a major economic activity.
-- Land revenue was an important source of state income.
-- Muhammad bin Tughlaq's increased taxation in the Doab affected farmers.
-- Firoz Shah Tughlaq promoted irrigation through wells, dams and canals.
+**APPSC distinction:** Nizamuddin Auliya was a Sufi saint, not a Bhakti saint. Kabir and Ramananda belonged to the Bhakti tradition.
 
-Trade and markets
+## **5. Art and Architecture**
 
-- Alauddin Khalji introduced price-control measures.
-- Merchants were required to register goods.
-- Market officials supervised prices and trade.
-- Urban centres such as Delhi and Siri developed as important political and commercial centres.
+### **5.1 Indo-Islamic architectural features**
 
-Public welfare
+Indo-Islamic architecture developed through the interaction of Indian building traditions and Islamic architectural forms.
 
-- Firoz Shah Tughlaq established hospitals.
-- He introduced marriage and employment bureaus.
-- Irrigation facilities supported agricultural development.
+9
 
-## 8. Religious Conditions
+| Feature        | Meaning                                                           | Important example                |
+| -------------- | ----------------------------------------------------------------- | -------------------------------- |
+| True arch      | Arch constructed using wedge-shaped stones (voussoirs)            | Balban's tomb                    |
+| Corbelled arch | Horizontal stones projecting inward until they meet               | Early Quwwat-ul-Islam structures |
+| Dome           | Hemispherical or curved roof structure                            | Alai Darwaza                     |
+| Arabesque      | Decorative designs of interlacing plants and geometrical patterns | Alai Darwaza                     |
+| Calligraphy    | Decorative inscriptions using Arabic or Persian script            | Qutb Minar                       |
+| Batter walls   | Walls inclined inward towards the top                             | Tughlaqabad Fort                 |
+| Double dome    | Two separate dome shells, inner and outer                         | Sikandar Lodi's tomb             |
+| Jali           | Perforated stone screen                                           | Sultanate monuments              |
+| Mihrab         | Niche indicating the direction of prayer                          | Mosques                          |
+| Minaret        | Tower associated with a mosque                                    | Qutb Minar                       |
 
-- Islam became an important political and religious influence during the Sultanate.
-- Sufi teachers and religious institutions played an important role.
-- Qutb-ud-din Aibak was associated with the Sufi teacher Qutb-ud-din Bakhtiyar Kaki.
-- Razia Sultan's reign witnessed opposition from Turkish nobles, partly over the appointment of a non-Turkish official.
-- Alauddin Khalji prohibited alcohol and intoxicating substances.
-- Firoz Shah Tughlaq imposed Jizya on Brahmins and followed strict religious policies.
-- Hindu temples and religious structures were destroyed during certain military campaigns and reigns.
+**Important architectural developments**
 
-Important distinction: The religious policies of the Delhi Sultans were not identical. They differed from ruler to ruler.
+- Early Sultanate buildings used many materials taken from earlier Indian religious structures.
+- Indian craftsmen initially used corbelled construction.
+- True arches and domes developed more systematically.
+- Khalji architecture displayed greater technical refinement.
+- Tughlaq architecture was generally massive, austere and functional.
+- Lodi architecture developed garden tombs and double-domed structures.
 
-## 9. Art and Architecture
+### **5.2 Slave / Mamluk dynasty monuments**
 
-The Delhi Sultanate introduced and developed Indo-Islamic architectural traditions.
+| Monument               | Builder                                                                                  | Location | Important feature                                                     |
+| ---------------------- | ---------------------------------------------------------------------------------------- | -------- | --------------------------------------------------------------------- |
+| Quwwat-ul-Islam Mosque | Qutb-ud-din Aibak                                                                        | Delhi    | Among the earliest surviving mosques of Delhi                         |
+| Qutb Minar             | Aibak started; Iltutmish completed major construction; Firoz Shah repaired upper portion | Delhi    | Five storeys; approximately 72.5 metres                               |
+| Adhai Din Ka Jhonpra   | Aibak; additions by Iltutmish                                                            | Ajmer    | Early Indo-Islamic mosque                                             |
+| Sultan Ghari           | Iltutmish                                                                                | Delhi    | Commonly regarded as the first Islamic royal tomb in India            |
+| Tomb of Iltutmish      | Iltutmish                                                                                | Delhi    | Elaborately decorated interior                                        |
+| Balban's Tomb          | Balban                                                                                   | Delhi    | Early surviving example of a true arch in Indian Islamic architecture |
 
-Important monuments for identification and revision
+**Qutb Minar â€“ very important**
 
-[Qutub Minar | State Council of Educational Research & Training, Haryana | India](https://images.openai.com/static-rsc-4/32OljAcXQ75x4_GHdVgSC0BYBwWPdES5JMvZ0m3O38NEsY9g6bWQVi5SnrZvu-_MrdyT4fHNXAs3CgCrpZlrnsc4Agey8cjCM58yL6gvUj-wzJEh4LfI_yZMoAqoVmWQfC6lV4o8277Xhxg5E-KtXuYH_cQxz_ovet1iN9LV1p0?purpose=inline)
+- Construction started by Aibak around 1199.
+- Iltutmish added three further storeys.
+- Firoz Shah Tughlaq repaired and reconstructed the upper portion after lightning damage.
+- Sikandar Lodi also undertook repairs.
+- It has five storeys.
+- Located in the Qutb complex, Mehrauli, Delhi.
 
-Qutub Minar – Delhi
+**Remember the sequence:**
 
-Started by Qutb-ud-din Aibak and completed by Iltutmish, with later additions.
+Aibak â†’ Started
 
-[The Qutb Minar](https://images.openai.com/static-rsc-4/p3AnOPcLM8hwTsuNfqSjm5-U52IE9xGYwa93SHGVmnOwvuyzV7fu2u5bTHL6LUPPHbHfpcAM7-SJTEr-PuE2MpVZCBuuK9AKdG5lVB-JyOPd-X43ejO3Ad43vuLA6C8kXvpQCFkAg-GGri5uUS5Nfb84Qajx6EtFC8pCyD7_BlZCk8TL6Q06VQyK0hazLnBp?purpose=inline)
+Iltutmish â†’ Completed the major original construction
 
-Quwwat-ul-Islam Mosque
+Firoz Shah Tughlaq â†’ Repaired and reconstructed the upper portion
 
-Built by Qutb-ud-din Aibak in Delhi.
+### **5.3 Khalji dynasty monuments**
 
-[File:The grandeur of an Islamic monument is often matched by the scale of the poverty around it (8130125576).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/yywKcOUsF6HRtbOuiUQ_PKi4kjxWAWNk3BiWiYt2WTLzxDg-r7NI5vwiGPMNAqEBbuOvVB_Fbe9ICPC38bA-QgKVi3kWyLTF253tgSbeakK9MdMky_Z5h7nD7gm_zE2ziNJwiOJN1PcdXZORAxyF5S_r2oEQYULlxc01ca2qmWc?purpose=inline)
+| Monument                          | Builder                 | Location          | Important feature                                        |
+| --------------------------------- | ----------------------- | ----------------- | -------------------------------------------------------- |
+| Alai Darwaza                      | Alauddin Khalji         | Delhi             | True arch and dome; red sandstone and white marble       |
+| Alai Minar                        | Alauddin Khalji         | Delhi             | Unfinished minaret intended to be taller than Qutb Minar |
+| Siri Fort                         | Alauddin Khalji         | Delhi             | Fortified city built to protect against Mongol attacks   |
+| Hauz-i-Alai / Hauz Khas reservoir | Alauddin Khalji         | Delhi             | Water reservoir constructed for Siri                     |
+| Jamaat Khana Mosque               | Khalji-period patronage | Nizamuddin, Delhi | Early Indo-Islamic mosque architecture                   |
 
-Adhai Din Ka Jhonpra
+**Important facts**
 
-Mosque at Ajmer associated with Qutb-ud-din Aibak.
+- Alai Darwaza was constructed in 1311.
+- It is an important example of mature Indo-Islamic architecture.
+- Siri was the second major city of Delhi after the earlier fortified urban centres.
+- Alauddin started Alai Minar but did not complete it.
+- Hauz Khas was later renovated and developed by Firoz Shah Tughlaq.
 
-[Smarthistory  –  The Qutb complex and early Sultanate architecture](https://images.openai.com/static-rsc-4/zfBYy2A6oiAWhszDtEloNoc_vVXqrcc59QUxXKPX4lYTFD9QRmLskfYCZZSRLNFk-xMhkxARzXDjK9Mss_GHRIQZRW584QZecsmDN6x76pPY-niU0TKsgJ2GxbvWEtZF3fl31524RIv_-LzHr5YicCjXPBgfSbirWE5FOyeXjp8?purpose=inline)
+### **5.4 Tughlaq dynasty monuments**
 
-Alai Darwaza
+| Monument                    | Builder                                       | Location         | Important feature                         |
+| --------------------------- | --------------------------------------------- | ---------------- | ----------------------------------------- |
+| Tughlaqabad Fort            | Ghiyasuddin Tughlaq                           | Delhi            | Massive fort with battered walls          |
+| Tomb of Ghiyasuddin Tughlaq | Ghiyasuddin Tughlaq                           | Delhi            | Fortified tomb structure                  |
+| Jahanpanah                  | Muhammad bin Tughlaq                          | Delhi            | Fortified urban settlement                |
+| Firoz Shah Kotla            | Firoz Shah Tughlaq                            | Delhi            | Palace-fort complex                       |
+| Hauz Khas Madrasa           | Firoz Shah Tughlaq                            | Delhi            | Educational institution                   |
+| Firoz Shah's Tomb           | Firoz Shah Tughlaq                            | Hauz Khas, Delhi | Part of the madrasa and reservoir complex |
+| Begumpuri Mosque            | Associated with Muhammad bin Tughlaq's period | Delhi            | Large congregational mosque               |
 
-Built by Alauddin Khalji.
+**Important architectural characteristics**
 
-[Tughlaqabad Fort (2026) – Best of TikTok, Instagram & Reddit Travel Guide](https://images.openai.com/static-rsc-4/PA53FV_I0fZvvqdZ_Saq6ELzev-6cp7KFP4MbX_kfOdP5hSB0qcYUwLlWlw1oPvAojI65DSPW5fZCGuEgcGhPYzVkJVETjEyJTxQXyPNGFLwfGVpsoUWSn2_VY2Gs9l1X30YWebDUAQDs-tCfAMGHdfyLv78N8UBoHZ2-mTCAcc?purpose=inline)
+- Sloping or battered walls.
+- Massive defensive structures.
+- Simplicity and functional design.
+- Extensive use of rubble masonry.
+- Less elaborate surface decoration compared with Khalji architecture.
 
-Tughlaqabad Fort
+**Ashokan pillars under Firoz Shah**
 
-Built by Ghiyasuddin Tughlaq.
+Firoz Shah Tughlaq brought two famous Ashokan pillars to Delhi:
 
-[Feroz Shah Kotla – Kevin Standage](https://images.openai.com/static-rsc-4/IYkLnSInUNWAr-Voaj3C_87AYPf5M8XXXuI5iC2hpX8E2OOHhvQGBPYPfL1pDFa6T8hJqmayJAYn8h8j8bbBMcgdI7R8dS91NBTKarmhFQ6RQ_IKm8QsNGqzmjYmAF11U4i93jwdqREVgwNEzLfBFxHa1UgPS-oMQSqlXyR3GMQ?purpose=inline)
+1. Topra pillar â€“ from present-day Haryana.
+2. Meerut pillar â€“ from the Meerut region of present-day Uttar Pradesh.
 
-Firoz Shah Kotla
+He erected them in Delhi.
 
-Associated with Firoz Shah Tughlaq.
+### **5.5 Sayyid and Lodi dynasty monuments**
 
-[Archnet > Site > Tomb of Mubarak Shah Sayid](https://images.openai.com/static-rsc-4/oQd6jBRmBA_04pvesFY92FYRBgE6WdIqSKvL61jJD4KQFvDqgHxo6QbfsetfaAKH35KdLiba454HU_GZVeQcy0vFfLU9AluwOwSTK4RhforptufBxZCcPJuG5veFqGbpHwrMBmTefK0drU9qvvt_6YlEJMZ0Be_f0Fz_H2EytlQ?purpose=inline)
+| Monument             | Builder / Patron                           | Location | Important feature                       |
+| -------------------- | ------------------------------------------ | -------- | --------------------------------------- |
+| Mubarak Shah's Tomb  | Sayyid period                              | Delhi    | Octagonal tomb                          |
+| Muhammad Shah's Tomb | Sayyid period                              | Delhi    | Octagonal tomb with decorative elements |
+| Bara Gumbad          | Lodi period                                | Delhi    | Large domed structure                   |
+| Shish Gumbad         | Lodi period                                | Delhi    | Glazed tile decoration                  |
+| Sikandar Lodi's Tomb | Ibrahim Lodi                               | Delhi    | Double dome; enclosed garden            |
+| Moth Ki Masjid       | Sikandar Lodi period; built by Miyan Bhuwa | Delhi    | Lodi mosque architecture                |
 
-Mubarak Shah's Tomb
+**Important Lodi architectural characteristics**
 
-Sayyid Dynasty architecture.
+- Octagonal tombs became prominent.
+- Garden tombs developed.
+- Double-domed construction became important.
+- Decorative glazed tiles were used.
+- Buildings showed a transition towards later Mughal architecture.
 
-[Tomb of Sikandar Lodhi, Lodhi Garden, Delhi](https://images.openai.com/static-rsc-4/WgAJSF-_S-FncrrwvBpP6bTEmi1bG1Q0Z6Xt1IPVs5mGN1hiXFLXAw7JhQxbygEX2oQgPeczVFYNUub9Gj_e7Cdu1Rsyt0xT_UeoVh_wuJTjSOMAazKONGP6IDJFBwjE07Fd7FXWAtmyVpu32ieNJXfQC7K58xrN-qSoXqdm5q-IkzcqPYmVC-4nSWuoV15V?purpose=inline)
+**Important caution:** Sikandar Lodi's tomb was built during the Lodi period and is traditionally associated with Ibrahim Lodi as its builder/patron.
 
-Lodi Tombs
+### **5.6 Monument-builder quick revision**
 
-Important examples of the architectural developments of the Lodi period.
+| Monument             | Correct association                                   |
+| -------------------- | ----------------------------------------------------- |
+| Quwwat-ul-Islam      | Aibak                                                 |
+| Qutb Minar           | Aibak started; Iltutmish completed major construction |
+| Adhai Din Ka Jhonpra | Aibak; Iltutmish additions                            |
+| Sultan Ghari         | Iltutmish                                             |
+| Balban's Tomb        | Balban                                                |
+| Alai Darwaza         | Alauddin Khalji                                       |
+| Siri Fort            | Alauddin Khalji                                       |
+| Tughlaqabad          | Ghiyasuddin Tughlaq                                   |
+| Jahanpanah           | Muhammad bin Tughlaq                                  |
+| Firoz Shah Kotla     | Firoz Shah Tughlaq                                    |
+| Hauz Khas Madrasa    | Firoz Shah Tughlaq                                    |
+| Lodi tombs           | Sayyid and Lodi periods                               |
 
-Important architectural developments
+## **6. Language, Literature & Foreign Travellers**
 
-- Use of arches and domes.
-- Use of red sandstone and marble.
-- Development of mosques, tombs, forts and gateways.
-- Combination of Indian and Islamic architectural elements.
-- Development of Indo-Islamic architecture.
+### **6.1 Persian and Arabic literature**
 
-## 10. Language and Literature
+Persian became the principal language of administration and court literature under the Delhi Sultanate.
 
-Persian was the principal language of administration and court culture during much of the Delhi Sultanate.
+**Important authors and books**
 
-| Author             | Work / Contribution                |
-| ------------------ | ---------------------------------- |
-| Hasan Nizami       | Taj-ul-Ma'asir                     |
-| Minhaj-us-Siraj    | Tabaqat-i-Nasiri                   |
-| Amir Khusrau       | Important Persian poet and scholar |
-| Ziauddin Barani    | Tarikh-i-Firoz Shahi               |
-| Shams-i-Siraj Afif | Tarikh-i-Firoz Shahi               |
+| Author                   | Work                          | Patron / Period                             | Subject                                          |
+| ------------------------ | ----------------------------- | ------------------------------------------- | ------------------------------------------------ |
+| Al-Biruni                | Kitab-ul-Hind (Tarikh-i-Hind) | Ghaznavid period; before Delhi Sultanate    | Indian religion, philosophy, science and society |
+| Hasan Nizami             | Taj-ul-Maasir                 | Aibak and early Iltutmish period            | Early Turkish conquests and Sultanate history    |
+| Minhaj-us-Siraj          | Tabaqat-i-Nasiri              | Dedicated to Nasiruddin Mahmud              | History of Muslim dynasties and early Sultanate  |
+| Amir Khusrau             | Qiran-us-Sa'dain              | Jalaluddin Khalji period                    | Meeting of Kaiqubad and Bughra Khan              |
+| Amir Khusrau             | Miftah-ul-Futuh               | Jalaluddin Khalji period                    | Military victories                               |
+| Amir Khusrau             | Khazain-ul-Futuh              | Alauddin Khalji                             | Alauddin's conquests and achievements            |
+| Amir Khusrau             | Tughlaqnama                   | Ghiyasuddin Tughlaq period                  | Establishment of Tughlaq rule                    |
+| Amir Khusrau             | Nuh Sipihr                    | Qutbuddin Mubarak Shah period               | Contemporary society and culture                 |
+| Ziauddin Barani          | Tarikh-i-Firoz Shahi          | Muhammad bin Tughlaq and Firoz Shah periods | Political history of the Sultanate               |
+| Ziauddin Barani          | Fatawa-i-Jahandari            | Tughlaq period                              | Political theory and ideal kingship              |
+| Shams-i-Siraj Afif       | Tarikh-i-Firoz Shahi          | Firoz Shah Tughlaq period                   | Reign and administration of Firoz Shah           |
+| Isami                    | Futuh-us-Salatin              | Muhammad bin Tughlaq period                 | History of Muslim rule in India                  |
+| Yahya bin Ahmad Sirhindi | Tarikh-i-Mubarak Shahi        | Sayyid period                               | History of the Sayyid dynasty                    |
+| Ibn Battuta              | Rihla                         | Muhammad bin Tughlaq period                 | Travels and observations of India                |
+| Firoz Shah Tughlaq       | Futuhat-i-Firoz Shahi         | Firoz Shah period                           | Sultan's achievements and policies               |
 
-Important literary personalities
+**Important authorâ€“book associations**
 
-- Amir Khusrau: Known for his contributions to Persian literature and poetry; associated with the courts of several Delhi Sultans.
-- Ziauddin Barani: Historian who wrote about the political and administrative developments of the Sultanate.
-- Minhaj-us-Siraj: Historian associated with Iltutmish's court.
+- Minhaj-us-Siraj â†’ Tabaqat-i-Nasiri.
+- Amir Khusrau â†’ Khazain-ul-Futuh.
+- Ziauddin Barani â†’ Tarikh-i-Firoz Shahi.
+- Shams-i-Siraj Afif â†’ Tarikh-i-Firoz Shahi.
+- Isami â†’ Futuh-us-Salatin.
+- Ibn Battuta â†’ Rihla.
+- Firoz Shah Tughlaq â†’ Futuhat-i-Firoz Shahi.
 
-Languages
+**APPSC trap:** Both Ziauddin Barani and Shams-i-Siraj Afif wrote works titled *Tarikh-i-Firoz Shahi*. They are different authors and different works.
 
-- Persian – Official and court language.
-- Arabic – Religious and scholarly language.
-- Regional languages – Continued to develop.
-- Hindavi – Developed through interaction among different linguistic communities.
+### **6.2 Amir Khusrau**
 
-## 11. Decline of the Delhi Sultanate
+- Full name: Amir Khusrau Dehlavi.
+- Lived from 1253 to 1325.
+- Famous Persian poet, musician and scholar.
+- Associated with several Delhi Sultans.
+- Was a disciple of Nizamuddin Auliya.
+- Popularly called **Tuti-i-Hind (Parrot of India)**.
+- Contributed to the development of Hindavi literary expression.
 
-The Delhi Sultanate ended in 1526 after the First Battle of Panipat.
+**Major works**
 
-Major causes of decline
+| Work             | Associated ruler         |
+| ---------------- | ------------------------ |
+| Qiran-us-Sa'dain | Jalaluddin Khalji period |
+| Miftah-ul-Futuh  | Jalaluddin Khalji        |
+| Khazain-ul-Futuh | Alauddin Khalji          |
+| Nuh Sipihr       | Qutbuddin Mubarak Shah   |
+| Tughlaqnama      | Ghiyasuddin Tughlaq      |
 
-1. Weak successors: Several rulers after powerful Sultans could not maintain central authority.
-2. Noble rivalries: Conflicts among nobles weakened the Sultan's position.
-3. Provincial rebellions: Governors and regional rulers declared independence.
-4. Economic difficulties: Expensive military campaigns and unsuccessful administrative experiments affected the treasury.
-5. Mongol and foreign invasions: Repeated invasions weakened the Sultanate, particularly Timur's invasion in 1398.
-6. Weakness of the Lodi rulers: Ibrahim Lodi's harsh treatment of nobles created internal opposition.
-7. Babur's invasion: Babur defeated Ibrahim Lodi in 1526.
+**Important:** Amir Khusrau was not the founder of the Urdu language. His importance lies in Persian literature and the development of Hindavi literary traditions.
 
-Final event
+### **6.3 Ibn Battuta**
 
-- Year: 1526 CE.
-- Battle: First Battle of Panipat.
-- Between: Babur and Ibrahim Lodi.
-- Winner: Babur.
-- Result: End of the Delhi Sultanate and beginning of Mughal rule in India.
+- Moroccan traveller.
+- Arrived in India during Muhammad bin Tughlaq's reign.
+- Appointed as Qazi of Delhi.
+- Travelled to several parts of India.
+- Later travelled as an envoy to China.
+- His travel account is called **Rihla**.
 
-## 12. Important exam revision table
+**Important facts**
 
-### Five dynasties and their founders
+| Question                | Answer               |
+| ----------------------- | -------------------- |
+| Country of origin       | Morocco              |
+| Sultan during his visit | Muhammad bin Tughlaq |
+| Position                | Qazi of Delhi        |
+| Travel account          | Rihla                |
+| Language of account     | Arabic               |
 
-| Dynasty | Founder             | Period    |
-| ------- | ------------------- | --------- |
-| Slave   | Qutb-ud-din Aibak   | 1206–1290 |
-| Khalji  | Jalaluddin Khalji   | 1290–1320 |
-| Tughlaq | Ghiyasuddin Tughlaq | 1320–1414 |
-| Sayyid  | Khizr Khan          | 1414–1451 |
-| Lodi    | Bahlul Lodi         | 1451–1526 |
+### **6.4 Other foreign travellers and writers**
 
-### Important rulers and their contributions
+| Traveller / Writer | Period            | Important association                  |
+| ------------------ | ----------------- | -------------------------------------- |
+| Al-Biruni          | 11th century      | Mahmud of Ghazni; Kitab-ul-Hind        |
+| Marco Polo         | Late 13th century | Travelled through parts of South India |
+| Ibn Battuta        | 14th century      | Muhammad bin Tughlaq                   |
+| Abdur Razzaq       | 15th century      | Vijayanagara Empire under Deva Raya II |
 
-| Ruler                | Remember for                                   |
-| -------------------- | ---------------------------------------------- |
-| Qutb-ud-din Aibak    | Founder, Lakh Baksh, Qutub Minar started       |
-| Iltutmish            | Real consolidator, Tanka and Jital             |
-| Razia Sultan         | First woman ruler                              |
-| Balban               | Blood and Iron, Sijda, Paibos                  |
-| Jalaluddin Khalji    | Founder of Khalji Dynasty                      |
-| Alauddin Khalji      | Market reforms, Dagh, Chehra, Malik Kafur      |
-| Ghiyasuddin Tughlaq  | Founder of Tughlaq Dynasty                     |
-| Muhammad bin Tughlaq | Capital transfer, token currency, Diwan-i-Kohi |
-| Firoz Shah Tughlaq   | Irrigation, canals, hospitals, cities          |
-| Khizr Khan           | Founder of Sayyid Dynasty                      |
-| Bahlul Lodi          | Founder of Lodi Dynasty                        |
-| Sikandar Lodi        | Founded Agra                                   |
-| Ibrahim Lodi         | Last Sultan, defeated in 1526                  |
+**Important distinction:** Al-Biruni is not a Delhi Sultanate-period court writer. He belongs to the earlier Ghaznavid period, but is frequently included in medieval Indian history questions.
 
-### Important books and authors
+### **6.5 Development of languages**
 
-| Book                 | Author             |
-| -------------------- | ------------------ |
-| Taj-ul-Ma'asir       | Hasan Nizami       |
-| Tabaqat-i-Nasiri     | Minhaj-us-Siraj    |
-| Tarikh-i-Firoz Shahi | Ziauddin Barani    |
-| Tarikh-i-Firoz Shahi | Shams-i-Siraj Afif |
+| Language           | Development / importance                                                                            |
+| ------------------ | --------------------------------------------------------------------------------------------------- |
+| Persian            | Court and administrative language                                                                   |
+| Arabic             | Religious scholarship and Islamic learning                                                          |
+| Sanskrit           | Continued as an important language of scholarship                                                   |
+| Hindavi            | Developed through interaction between local North Indian speech forms and Persian-Arabic influences |
+| Urdu               | Developed gradually through contact between Persian, Arabic, Turkish and Indian languages           |
+| Regional languages | Growth of literary traditions in Hindi, Bengali, Marathi, Punjabi and other languages               |
 
-### Important monuments and builders
+**Hindavi and Urdu**
 
-| Monument               | Builder / Associated ruler               |
-| ---------------------- | ---------------------------------------- |
-| Quwwat-ul-Islam Mosque | Qutb-ud-din Aibak                        |
-| Adhai Din Ka Jhonpra   | Qutb-ud-din Aibak                        |
-| Qutub Minar            | Started by Aibak, completed by Iltutmish |
-| Sultan Ghari           | Iltutmish                                |
-| Alai Darwaza           | Alauddin Khalji                          |
-| Siri City              | Alauddin Khalji                          |
-| Tughlaqabad Fort       | Ghiyasuddin Tughlaq                      |
-| Firoz Shah Kotla       | Firoz Shah Tughlaq                       |
-| Mubarakabad            | Mubarak Shah                             |
+- Hindavi was an early North Indian vernacular literary and spoken tradition.
+- Persian and local Indian languages interacted through administration, trade, Sufi literature and urban life.
+- Urdu developed gradually over several centuries.
+- There is no historically reliable single individual who can be identified as the founder of Urdu.
 
-## 13. Important corrections and points to remember
+**Sanskrit-to-Persian translations**
 
-Some dates and statements in the video transcripts are affected by transcription errors. Use these corrected facts in your revision:
+- Sanskrit works continued to be studied during the Sultanate period.
+- Firoz Shah Tughlaq encouraged the translation of Sanskrit works into Persian.
+- The medical work *Dalail-i-Firoz Shahi* is associated with translations from Sanskrit medical knowledge.
+- Persian became an important medium for transmitting Indian knowledge to the Persian-reading world.
 
-| Topic                   | Correct information |
-| ----------------------- | ------------------- |
-| Delhi Sultanate         | 1206–1526           |
-| Slave Dynasty           | 1206–1290           |
-| Khalji Dynasty          | 1290–1320           |
-| Tughlaq Dynasty         | 1320–1414           |
-| Sayyid Dynasty          | 1414–1451           |
-| Lodi Dynasty            | 1451–1526           |
-| Muhammad bin Tughlaq    | 1325–1351           |
-| Firoz Shah Tughlaq      | 1351–1388           |
-| Timur's invasion        | 1398                |
-| First Battle of Panipat | 1526                |
-| Alauddin Khalji's reign | 1296–1316           |
+## **7. Top 15 High-Probability APPSC Trap Facts**
 
-Also remember:
+**MOST IMPORTANT REVISION**
 
-- The Third Battle of Tarain mentioned in your material (1215) is not the commonly accepted name for Iltutmish's conflict with Yildiz. The First and Second Battles of Tarain were fought in 1191 and 1192.
-- Iltutmish completed the main construction of Qutub Minar; subsequent rulers also made additions.
-- Malik Kafur was Alauddin Khalji's general, not an independent Sultan.
-- Khizr Khan founded the Sayyid Dynasty, not Timur.
-- Babur defeated Ibrahim Lodi in the First Battle of Panipat.
+15 facts
 
-## 14. Final preparation checklist
+These are commonly confused facts suitable for chronology, match-the-following and statement-based questions.
 
-These are the topics I would prioritise for APPSC revision.
+**1. Founder vs. real consolidator**
 
-Your revision progress
+- Qutb-ud-din Aibak = Founder of independent Delhi Sultanate rule.
+- Iltutmish = Real consolidator of the Sultanate.
 
-0/16 completed
+**2. Qutb Minar**
 
-Five dynasties – founders and chronological order
+- Aibak started it.
+- Iltutmish completed the major original construction.
+- Firoz Shah Tughlaq repaired its upper portion.
+- It has five storeys.
 
-Aibak – titles, monuments and death
+**3. Turkan-i-Chahalgani**
 
-Iltutmish – coins, Mongols, Qutub Minar and books
+- Organised by Iltutmish.
+- Group of forty Turkish nobles.
 
-Razia Sultan – Chahalgani and Yakut
+**4. Sijda and Paibos**
 
-Balban – Blood and Iron, Sijda and Paibos
+- Introduced as strict court practices by Balban.
+- Sijda = Prostration.
+- Paibos = Kissing the Sultan's feet.
 
-Alauddin Khalji – conquests and Malik Kafur
+**5. Original names**
 
-Alauddin Khalji – market and military reforms
+- Alauddin Khalji = Ali Gurshasp.
+- Muhammad bin Tughlaq = Juna Khan.
+- Ghiyasuddin Tughlaq = Ghazi Malik.
+- Sikandar Lodi = Nizam Khan.
 
-Muhammad bin Tughlaq – four major experiments
+**6. Malik Kafur**
 
-Firoz Shah Tughlaq – taxes, irrigation and public works
+- Commander of Alauddin Khalji.
+- Associated with Devagiri, Warangal, Dwarasamudra and Madurai campaigns.
 
-Sayyid and Lodi rulers – chronology and achievements
+**7. Ulugh Khan**
 
-Central, provincial and military administration
+- Another name/title of Muhammad bin Tughlaq before accession.
+- Led the 1323 Warangal campaign.
 
-Iqta system and revenue administration
+**8. Dagh and Chehra**
 
-Socio-economic and religious conditions
+- Dagh = Branding horses.
+- Chehra = Descriptive roll of soldiers.
+- Both associated with Alauddin Khalji.
 
-Architecture, monuments and literature
+**9. Market control**
 
-Timur's invasion and decline of the Sultanate
+- Shahna-i-Mandi = Market superintendent.
+- Sarai-i-Adl = Cloth and manufactured goods market.
+- Mandi = Grain market.
 
-First Battle of Panipat – 1526
+**10. Muhammad bin Tughlaq**
 
-Reset checklist
+- Token currency = Copper and brass.
+- Capital transfer = Delhi to Daulatabad.
+- Diwan-i-Kohi = Agricultural development.
 
-One important note about completeness: Your uploaded materials provide substantial information about the five dynasties and their important rulers. They provide much less detail about the complete central administration, provincial structure, military organisation, social conditions and literature. I have clearly marked the supplementary administrative framework rather than presenting missing video content as if it appeared in your sources.
+**11. Revenue terminology**
 
-My recommendation is to master the five dynasties and their rulers first, then study the administrative systems and cultural developments.
+- Kharaj = Land tax.
+- Zakat = Religious wealth tax.
+- Jizya = Poll tax on eligible non-Muslims.
+- Khums = One-fifth of war booty.
 
-The next useful step would be to prepare APPSC previous-year-style questions from these consolidated notes, arranged dynasty-wise and topic-wise.
+**12. Jizya on Brahmins**
+
+\- Firoz Shah Tughlaq extended Jizya to Brahmins, who had previously enjoyed exemption in the prevailing practice.
+
+**13. Iqta system**
+
+- Iqta = Revenue assignment.
+- Iqtadar / Muqti = Holder.
+- Fawazil = Surplus revenue payable to the central treasury.
+
+**14. Architecture**
+
+- Balban's tomb = Early true arch.
+- Alai Darwaza = True arch and dome.
+- Tughlaqabad = Battered walls.
+- Sikandar Lodi's tomb = Double dome.
+
+**15. Authorâ€“book matching**
+
+- Minhaj-us-Siraj = Tabaqat-i-Nasiri.
+- Amir Khusrau = Khazain-ul-Futuh.
+- Barani = Tarikh-i-Firoz Shahi and Fatawa-i-Jahandari.
+- Afif = Tarikh-i-Firoz Shahi.
+- Isami = Futuh-us-Salatin.
+- Ibn Battuta = Rihla.
+- Firoz Shah = Futuhat-i-Firoz Shahi.
+
+## **8. Final rapid-revision comparison tables**
+
+### **A. Sultan â€“ reform â€“ department**
+
+| Sultan               | Important reform / association                   |
+| -------------------- | ------------------------------------------------ |
+| Aibak                | Lakh Baksh; Qutb Minar started                   |
+| Iltutmish            | Tanka, Jital, Chahalgani                         |
+| Balban               | Sijda, Paibos, Zill-i-Ilahi                      |
+| Alauddin Khalji      | Dagh, Chehra, market control, Diwan-i-Mustakhraj |
+| Muhammad bin Tughlaq | Token currency, capital transfer, Diwan-i-Kohi   |
+| Firoz Shah Tughlaq   | Diwan-i-Khairat, Diwan-i-Bandagan, canals        |
+| Sikandar Lodi        | Agra founded in 1504                             |
+
+### **B. Important firsts and special titles**
+
+| Question                                                             | Answer               |
+| -------------------------------------------------------------------- | -------------------- |
+| Founder of Delhi Sultanate                                           | Qutb-ud-din Aibak    |
+| Real consolidator                                                    | Iltutmish            |
+| First woman Sultan of Delhi                                          | Razia Sultan         |
+| Lakh Baksh                                                           | Aibak                |
+| Zill-i-Ilahi                                                         | Balban               |
+| Sikandar-i-Sani                                                      | Alauddin Khalji      |
+| Tuti-i-Hind                                                          | Amir Khusrau         |
+| Chiragh-i-Delhi                                                      | Nasiruddin Mahmud    |
+| First Islamic royal tomb in India (traditional textbook description) | Sultan Ghari         |
+| Early true arch example                                              | Balban's tomb        |
+| Important true dome example                                          | Alai Darwaza         |
+| Double dome example                                                  | Sikandar Lodi's tomb |
+| First Afghan dynasty of Delhi                                        | Lodi                 |
+| Last Sultan of Delhi                                                 | Ibrahim Lodi         |
+
+### **C. Most important years**
+
+| Year                 | Event                                           |
+| -------------------- | ----------------------------------------------- |
+| 1206                 | Aibak established independent rule              |
+| 1211                 | Iltutmish became Sultan                         |
+| 1236                 | Razia became Sultan                             |
+| 1266                 | Balban became Sultan                            |
+| 1290                 | Khalji dynasty established                      |
+| 1296                 | Alauddin became Sultan; first Devagiri raid     |
+| 1309â€“1311            | Major Malik Kafur southern campaigns            |
+| 1311                 | Alai Darwaza constructed                        |
+| 1320                 | Tughlaq dynasty established                     |
+| 1323                 | Ulugh Khan's conquest of Warangal               |
+| 1327 (approximately) | Capital transfer to Daulatabad                  |
+| 1351                 | Firoz Shah became Sultan                        |
+| 1398                 | Timur invaded India                             |
+| 1414                 | Sayyid dynasty established                      |
+| 1451                 | Lodi dynasty established                        |
+| 1504                 | Agra founded by Sikandar Lodi                   |
+| 1526                 | First Battle of Panipat; end of Delhi Sultanate |

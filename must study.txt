@@ -1,0 +1,154 @@
+Understood. You want **definition-based multiple-choice questions**, where the question describes a graph, statistical term or method and asks you to identify its name.
+
+I'll collect these as a separate APPSC Group-II question bank, retaining the original PYQ wording and options wherever available.
+
+# **APPSC Group-II – Definition-Based PYQs**
+
+## **1. Graphs and Data Representation**
+
+**Q1. APPSC Group-II 2018 – Screening Test, Q16**
+
+What represents the frequency of occurrence of specific phenomena that lies within a specific range of values, arranged in consecutive and fixed intervals?
+
+A) Histogram\
+B) Bar graph\
+C) Pie chart\
+D) Frequency polygon
+
+**Answer: A) Histogram**
+
+## **2. Statistical Measures**
+
+**Q2. APPSC Group-II 2019 – Screening Test**
+
+For a moderately skewed distribution, what is the empirical relationship between Mean, Median and Mode?
+
+A) Median − Mean = 3(Mean − Mode)\
+B) Mean − Mode = 3(Mode − Median)\
+C) Mean − Mode = 3(Mean − Median)\
+D) Mean − Mode = 3(Median − Mean)
+
+**Answer: D) Mean − Mode = 3(Mean − Median)**
+
+This is the empirical relationship:
+
+\\[ \text{Mode}=3(\text{Median})-2(\text{Mean}) \\]
+
+Source:&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://wpassets.adda247.com\&sz=32)
+
+Adda247+1
+
+
+
+## **3. More definition-based questions for your preparation**
+
+These are additional practice questions, **not verified APPSC PYQs**. They cover important definitions that could be tested.
+
+**Q3. Which graph represents data using rectangular bars with gaps between them?**
+
+A) Histogram\
+B) Bar graph\
+C) Frequency polygon\
+D) Ogive
+
+Answer: B) Bar graph
+
+**Q4. Which diagram represents data in the form of sectors of a circle?**
+
+A) Histogram\
+B) Line graph\
+C) Pie chart\
+D) Frequency polygon
+
+Answer: C) Pie chart
+
+**Q5. Which curve represents cumulative frequency distribution?**
+
+A) Histogram\
+B) Ogive\
+C) Pie chart\
+D) Bar graph
+
+Answer: B) Ogive
+
+**Q6. Which graph is obtained by joining the midpoints of the tops of the rectangles in a histogram?**
+
+A) Frequency polygon\
+B) Ogive\
+C) Bar graph\
+D) Pie chart
+
+Answer: A) Frequency polygon
+
+**Q7. Which measure represents the arithmetic average of a set of observations?**
+
+A) Median\
+B) Mode\
+C) Mean\
+D) Range
+
+Answer: C) Mean
+
+**Q8. Which measure identifies the middle value when observations are arranged in ascending or descending order?**
+
+A) Mean\
+B) Median\
+C) Mode\
+D) Range
+
+Answer: B) Median
+
+**Q9. Which measure represents the value that occurs most frequently in a dataset?**
+
+A) Mean\
+B) Median\
+C) Mode\
+D) Range
+
+Answer: C) Mode
+
+**Q10. Which measure represents the difference between the highest and lowest values in a dataset?**
+
+A) Mean\
+B) Range\
+C) Median\
+D) Mode
+
+Answer: B) Range
+
+## **Important: Actual PYQs vs practice questions**
+
+| Category                       | Questions |
+| ------------------------------ | --------- |
+| Verified actual PYQs above     | 2         |
+| Additional definition practice | 8         |
+
+The 2018 and 2019 paper references are available here:
+
+- [APPSC Group-II 2018 question paper](https://wpassets.adda247.com/wp-content/uploads/multisite/sites/2/2023/12/12180319/APPSC-Group-II-2018-Prelims-Previous-Year-Question-Paper.pdf?utm_source=chatgpt.com#page=1)
+- [APPSC Group-II 2019 question paper](https://lakshyasadhana.com/appsc/group-2/previous-papers/2019/?q=g2-2019-q015\&utm_source=chatgpt.com)
+
+I can build the next collection as **50 definition-based MCQs covering Statistics, Data Interpretation and Graphs**, keeping actual PYQs clearly separated from practice questions.
+
+
+Pie Chart – Angle Formula
+\[
+\boxed{\text{Angle}=\frac{\text{Value}}{\text{Total}}\times360^\circ}
+\]
+
+If percentages are given:
+\[
+\boxed{\text{Angle}=\frac{\text{Percentage}}{100}\times360^\circ}
+\]
+
+Example
+If Food expenditure is 30%:
+\[
+=\frac{30}{100}\times360^\circ
+\]
+
+\[
+=\boxed{108^\circ}
+\]

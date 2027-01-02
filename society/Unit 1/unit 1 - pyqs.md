@@ -706,24 +706,21 @@ D. Brahma Marriage
 - No payment or bride price is accepted in return.
 - It is considered a religiously approved form of marriage.
 
-### **6. What is the practice of bride price commonly found in many tribal societies?**
 
-A. Payment made by the bride's family to the groom\
-B. Payment made by the groom's family to the bride's family\
-C. A tax paid to the tribal chief\
+6. What is the practice of bride price commonly found in many tribal societies?
+
+A. Payment made by the bride's family to the groom
+B. Payment made by the groom's family to the bride's family
+C. A tax paid to the tribal chief
 D. A religious fee paid to the priest
-
-**Answer: B. Payment made by the groom's family to the bride's family**
-
-**Explanation:**
-
-- Bride price is an amount of money or goods given by the groom or his family to the bride's family.
-- It is traditionally considered compensation for the bride leaving her parental household.
-- In the lecture, this practice is referred to as **Oli**.
-- Bride price and dowry are different:
-  - Bride price: Groom's family pays the bride's family.
-  - Dowry: Traditionally, the bride's family gives money or property to the groom's side.
-
+Answer: B. Payment made by the groom's family to the bride's family
+Explanation:
+• Bride price is an amount of money or goods given by the groom or his family to the bride's family.
+• It is traditionally considered compensation for the bride leaving her parental household.
+• In the lecture, this practice is referred to as Oli.
+• Bride price and dowry are different:
+	• Bride price: Groom's family pays the bride's family.
+  
 ### **7. Anuloma marriage refers to a union between:**
 
 A. High-caste woman and low-caste man\
