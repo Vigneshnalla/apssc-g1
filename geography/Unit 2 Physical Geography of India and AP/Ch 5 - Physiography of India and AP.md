@@ -1,6 +1,6 @@
-﻿# Chapter 5: Physiography of India and Andhra Pradesh
+# Chapter 5: Physiography of India and Andhra Pradesh
 
-*APPSC Group 2 Prelims ? Indian Geography ? High-yield revision notes*
+*APPSC Group 2 Prelims · Indian Geography · High-yield revision notes*
 
 ## Contents
 
@@ -14,24 +14,26 @@
 
 #### India's geographical extent
 
-![Map of India's geographical extent](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFd886fD7GNGoimtHgLxfI6fok6kK7IpwES9be9jUTgDpkH22VWt3xZh2L_bw)
+![Map showing India's location and geographical extent](https://commons.wikimedia.org/wiki/Special:FilePath/India_location_map.svg)
+
+[Map source: Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:India_location_map.svg)
 
 | Particular                         | Important fact                                                      |
 | ---------------------------------- | ------------------------------------------------------------------- |
-| Latitudinal extent                 | **8Â°4â€² N â€“ 37Â°6â€² N**                                                |
-| Longitudinal extent                | **68Â°7â€² E â€“ 97Â°25â€² E**                                              |
-| Northâ€“South extent                 | Approximately **3,214 km**                                          |
-| Eastâ€“West extent                   | Approximately **2,933 km**                                          |
-| Standard Meridian                  | **82Â°30â€² E**                                                        |
+| Latitudinal extent                 | **8°4′ N – 37°6′ N**                                                |
+| Longitudinal extent                | **68°7′ E – 97°25′ E**                                              |
+| North–South extent                 | Approximately **3,214 km**                                          |
+| East–West extent                   | Approximately **2,933 km**                                          |
+| Standard Meridian                  | **82°30′ E**                                                        |
 | Standard Meridian passes through   | Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh |
 | Indian Standard Time               | GMT + **5 hours 30 minutes**                                        |
-| Tropic of Cancer                   | **23Â°30â€² N**                                                        |
+| Tropic of Cancer                   | **23°30′ N**                                                        |
 | States crossed by Tropic of Cancer | **8 states**                                                        |
 | Total land boundary                | Approximately **15,200 km**                                         |
 | Mainland coastline                 | Approximately **6,100 km**                                          |
 | Total coastline including islands  | Approximately **7,516.6 km**                                        |
 
-#### Tropic of Cancer â€“ West to East
+#### Tropic of Cancer – West to East
 
 Very important matching question
 
@@ -46,7 +48,7 @@ Very important matching question
 | 7     | Tripura        |
 | 8     | Mizoram        |
 
-**Memory sequence:** Guâ€“Raâ€“MPâ€“Châ€“Jhâ€“WBâ€“Trâ€“Mi.
+**Memory sequence:** Gu–Ra–MP–Ch–Jh–WB–Tr–Mi.
 
 **Important traps**
 
@@ -62,10 +64,10 @@ Very important matching question
 - The Himalayas are **young fold mountains**.
 - They extend from the **Indus River to the Brahmaputra River**.
 - Approximate length: **2,400 km**.
-- Width: approximately **150â€“400 km**.
+- Width: approximately **150–400 km**.
 - They form an arc along India's northern boundary.
 
-#### 2.1 Longitudinal divisions â€“ North to South
+#### 2.1 Longitudinal divisions – North to South
 
 | Division          | Other name        | Important characteristics                   |
 | ----------------- | ----------------- | ------------------------------------------- |
@@ -98,7 +100,7 @@ Very important matching question
 
 - Outermost Himalayan range.
 - Made mainly of unconsolidated sediments.
-- Elevation: approximately **900â€“1,100 metres**.
+- Elevation: approximately **900–1,100 metres**.
 - Longitudinal valleys between Shiwalik and Himachal are called **Duns**.
 - Examples: **Dehra Dun, Kotli Dun and Patli Dun**.
 
@@ -106,23 +108,25 @@ Very important matching question
 
 | Peak               | Mountain range / Location            | Height (approx.) |
 | ------------------ | ------------------------------------ | ---------------- |
-| Mount Everest      | Mahalangur Himal, Nepalâ€“China border | 8,849 m          |
+| Mount Everest      | Mahalangur Himal, Nepal–China border | 8,849 m          |
 | K2 / Godwin Austen | Karakoram                            | 8,611 m          |
-| Kanchenjunga       | Sikkimâ€“Nepal border                  | 8,586 m          |
+| Kanchenjunga       | Sikkim–Nepal border                  | 8,586 m          |
 | Nanda Devi         | Uttarakhand                          | 7,816 m          |
 | Kamet              | Uttarakhand                          | 7,756 m          |
 | Namcha Barwa       | Eastern Himalayas, Tibet             | 7,782 m          |
 
+**Syntaxial bends:** Namcha Barwa marks the eastern Himalayan syntaxis, where the Tsangpo (Brahmaputra) makes a sharp U-turn into Arunachal Pradesh. Nanga Parbat marks the western syntaxis.
+
 **Exam point:** Kanchenjunga is India's highest mountain peak located entirely or partly within Indian territory, depending on the geographical convention used. K2 is higher but lies in the Karakoram in the disputed region.
 
-#### 2.2 Regional divisions â€“ West to East
+#### 2.2 Regional divisions – West to East
 
 | Himalayan division | Bounding rivers |
 | ------------------ | --------------- |
-| Punjab Himalayas   | Indus â€“ Sutlej  |
-| Kumaon Himalayas   | Sutlej â€“ Kali   |
-| Nepal Himalayas    | Kali â€“ Teesta   |
-| Assam Himalayas    | Teesta â€“ Dihang |
+| Punjab Himalayas   | Indus – Sutlej  |
+| Kumaon Himalayas   | Sutlej – Kali   |
+| Nepal Himalayas    | Kali – Teesta   |
+| Assam Himalayas    | Teesta – Dihang |
 
 **Important:**
 
@@ -133,33 +137,35 @@ Very important matching question
 
 | Pass            | State / UT        | Connects / Importance               |
 | --------------- | ----------------- | ----------------------------------- |
-| Zoji La         | Ladakh            | Kashmir Valley â€“ Ladakh             |
-| Banihal Pass    | Jammu & Kashmir   | Jammu region â€“ Kashmir Valley       |
-| Pir Panjal Pass | Jammu & Kashmir   | Jammu region â€“ Kashmir Valley       |
-| Khardung La     | Ladakh            | Leh â€“ Nubra Valley                  |
-| Chang La        | Ladakh            | Leh â€“ Pangong Lake region           |
-| Fotu La         | Ladakh            | Leh â€“ Kargil route                  |
-| Namika La       | Ladakh            | Kargil â€“ Leh route                  |
-| Karakoram Pass  | Ladakh            | Ladakh â€“ Xinjiang region            |
-| Shipki La       | Himachal Pradesh  | Himachal Pradesh â€“ Tibet            |
-| Rohtang Pass    | Himachal Pradesh  | Kullu Valley â€“ Lahaul and Spiti     |
-| Baralacha La    | Himachal Pradesh  | Lahaul â€“ Ladakh route               |
-| Kunzum Pass     | Himachal Pradesh  | Lahaul â€“ Spiti                      |
-| Mana Pass       | Uttarakhand       | Uttarakhand â€“ Tibet                 |
-| Niti Pass       | Uttarakhand       | Uttarakhand â€“ Tibet                 |
-| Lipulekh Pass   | Uttarakhand       | India â€“ Nepal â€“ Tibet border region |
-| Nathu La        | Sikkim            | Sikkim â€“ Tibet                      |
-| Jelep La        | Sikkim            | Sikkim â€“ Chumbi Valley, Tibet       |
-| Sela Pass       | Arunachal Pradesh | Tawang â€“ rest of Arunachal Pradesh  |
-| Bomdi La        | Arunachal Pradesh | West Kameng â€“ Tawang route          |
-| Pangsau Pass    | Arunachal Pradesh | India â€“ Myanmar                     |
+| Zoji La         | Ladakh            | Kashmir Valley – Ladakh             |
+| Banihal Pass    | Jammu & Kashmir   | Jammu region – Kashmir Valley       |
+| Pir Panjal Pass | Jammu & Kashmir   | Jammu region – Kashmir Valley       |
+| Khardung La     | Ladakh            | Leh – Nubra Valley                  |
+| Chang La        | Ladakh            | Leh – Pangong Lake region           |
+| Fotu La         | Ladakh            | Leh – Kargil route                  |
+| Namika La       | Ladakh            | Kargil – Leh route                  |
+| Karakoram Pass  | Ladakh            | Ladakh – Xinjiang region            |
+| Aghil Pass      | Karakoram region  | North of K2; route toward Xinjiang  |
+| Diphu Pass      | Arunachal Pradesh | Near the India–China–Myanmar tri-junction |
+| Shipki La       | Himachal Pradesh  | Himachal Pradesh – Tibet            |
+| Rohtang Pass    | Himachal Pradesh  | Kullu Valley – Lahaul and Spiti     |
+| Baralacha La    | Himachal Pradesh  | Lahaul – Ladakh route               |
+| Kunzum Pass     | Himachal Pradesh  | Lahaul – Spiti                      |
+| Mana Pass       | Uttarakhand       | Uttarakhand – Tibet                 |
+| Niti Pass       | Uttarakhand       | Uttarakhand – Tibet                 |
+| Lipulekh Pass   | Uttarakhand       | India – Nepal – Tibet border region |
+| Nathu La        | Sikkim            | Sikkim – Tibet                      |
+| Jelep La        | Sikkim            | Sikkim – Chumbi Valley, Tibet       |
+| Sela Pass       | Arunachal Pradesh | Tawang – rest of Arunachal Pradesh  |
+| Bomdi La        | Arunachal Pradesh | West Kameng – Tawang route          |
+| Pangsau Pass    | Arunachal Pradesh | India – Myanmar                     |
 
 **Remember:**
 
-- **Nathu La and Jelep La â€“ Sikkim**.
-- **Shipki La â€“ Himachal Pradesh**.
-- **Lipulekh, Mana and Niti â€“ Uttarakhand**.
-- **Zoji La â€“ Kashmir/Ladakh route**.
+- **Nathu La and Jelep La – Sikkim**.
+- **Shipki La – Himachal Pradesh**.
+- **Lipulekh, Mana and Niti – Uttarakhand**.
+- **Zoji La – Kashmir/Ladakh route**.
 
 ### 3. Northern Plains
 
@@ -191,7 +197,7 @@ Very important matching question
 | Ganga Plains       | Between Ghaggar and Teesta rivers                      |
 | Brahmaputra Plains | Mainly in Assam; riverine islands and braided channels |
 
-**Punjab â€“ Five Rivers**
+**Punjab – Five Rivers**
 
 | River  | Important fact                        |
 | ------ | ------------------------------------- |
@@ -204,7 +210,7 @@ Very important matching question
 - **Doab** = Land between two rivers.
 - **Punjab** = Land of five rivers.
 - **Majuli** = Famous large inhabited river island in the Brahmaputra.
-- **Sundarbans** = Gangaâ€“Brahmaputra delta.
+- **Sundarbans** = Ganga–Brahmaputra delta.
 
 ### 4. Peninsular Plateau
 
@@ -228,7 +234,7 @@ Very important matching question
 
 | Range        | Key facts                                                                                             |
 | ------------ | ----------------------------------------------------------------------------------------------------- |
-| Aravalli     | One of the oldest fold mountain systems; southwestâ€“northeast alignment                                |
+| Aravalli     | One of the oldest fold mountain systems; southwest–northeast alignment                                |
 | Vindhya      | Lies north of Narmada; separates northern and southern India in traditional geographical descriptions |
 | Satpura      | Lies between Narmada and Tapi rivers                                                                  |
 | Maikal Hills | Eastern extension of Satpura system                                                                   |
@@ -262,7 +268,7 @@ Very important matching question
 
 #### Aravalli Range
 
-- Runs mainly from **Delhiâ€“Haryana towards Gujarat**.
+- Runs mainly from **Delhi–Haryana towards Gujarat**.
 - One of the oldest mountain systems in India.
 - Highest peak: **Guru Shikhar (Mount Abu)**.
 - Important peak: Ser.
@@ -286,7 +292,7 @@ Very important matching question
 - More continuous and higher than the Eastern Ghats.
 - Important barrier for southwest monsoon winds.
 - UNESCO World Heritage natural region.
-- Highest peak: **Anamudi â€“ 2,695 m**.
+- Highest peak: **Anamudi – 2,695 m**.
 
 | Section / Hills  | Important peak or feature |
 | ---------------- | ------------------------- |
@@ -299,13 +305,12 @@ Very important matching question
 
 **Important gaps**
 
-- **Thal Ghat** â€“ Maharashtra.
-- **Bhor Ghat** â€“ Maharashtra.
-- **Palghat Gap** â€“ Between Nilgiri and Anaimalai hills; connects Kerala and Tamil Nadu.
+- **Thal Ghat** – Maharashtra.
+- **Bhor Ghat** – Maharashtra.
+- **Palghat Gap** – Between Nilgiri and Anaimalai hills; connects Kerala and Tamil Nadu.
+- **Shencottah Gap** – A southern gap in the Western Ghats along the Kerala–Tamil Nadu border.
 
 #### 4.5 Eastern Ghats
-
-[viacation.com](https://www.viacation.com/attractions/araku-valley-in-andhra-pradesh?utm_source=chatgpt.com)
 
 - Discontinuous and broken mountain system.
 - Runs roughly parallel to the eastern coast.
@@ -325,18 +330,18 @@ Very important matching question
 | Shevaroy Hills  | Tamil Nadu     |
 | Kolli Hills     | Tamil Nadu     |
 
-#### Highest peaks â€“ Must Memorise
+#### Highest peaks – Must Memorise
 
 High-yield matching pairs
 
 | Peak          | Mountain / Hills                |
 | ------------- | ------------------------------- |
-| Anamudi       | Anaimalai Hills â€“ Western Ghats |
+| Anamudi       | Anaimalai Hills – Western Ghats |
 | Doddabetta    | Nilgiri Hills                   |
 | Guru Shikhar  | Aravalli Range                  |
 | Dhupgarh      | Satpura Range                   |
 | Arma Konda    | Eastern Ghats                   |
-| Mahendragiri  | Eastern Ghats â€“ Odisha          |
+| Mahendragiri  | Eastern Ghats – Odisha          |
 | Mullayanagiri | Baba Budan Hills                |
 
 **Common confusion:** Anamudi is the highest peak of the Western Ghats and South India. Arma Konda is the highest peak of the Eastern Ghats.
@@ -359,7 +364,7 @@ High-yield matching pairs
 
 **Important**
 
-- Konkan = Maharashtraâ€“Goa region.
+- Konkan = Maharashtra–Goa region.
 - Kanara = Karnataka coast.
 - Malabar = Kerala coast.
 - **Vembanad Lake** is an important lagoon/backwater of Kerala.
@@ -380,10 +385,10 @@ High-yield matching pairs
 
 **Important river deltas**
 
-- Mahanadi â€“ Odisha.
-- Godavari â€“ Andhra Pradesh.
-- Krishna â€“ Andhra Pradesh.
-- Kaveri â€“ Tamil Nadu.
+- Mahanadi – Odisha.
+- Godavari – Andhra Pradesh.
+- Krishna – Andhra Pradesh.
+- Kaveri – Tamil Nadu.
 
 #### Western vs Eastern Coastal Plains
 
@@ -416,17 +421,18 @@ High-yield matching pairs
 
 | Channel / Passage  | Separates                           |
 | ------------------ | ----------------------------------- |
-| **8Â° Channel**     | Minicoy and Maldives                |
-| **9Â° Channel**     | Minicoy and rest of Lakshadweep     |
-| **10Â° Channel**    | Andaman Islands and Nicobar Islands |
+| **8° Channel**     | Minicoy and Maldives                |
+| **9° Channel**     | Minicoy and rest of Lakshadweep     |
+| **10° Channel**    | Little Andaman and Car Nicobar; about 150 km wide |
 | **Duncan Passage** | South Andaman and Little Andaman    |
 
 **Other important facts**
 
-- **Barren Island** â€“ India's only confirmed active volcano.
-- **Saddle Peak** â€“ Highest point of Andaman and Nicobar Islands; located in North Andaman.
-- **Indira Point** â€“ Southernmost point of India; Great Nicobar Island.
-- **Pitti Island** â€“ Important bird sanctuary in Lakshadweep.
+- **Barren Island** – India's only confirmed active volcano.
+- **Narcondam Island** – Volcanic island in the Andaman Sea; commonly described as dormant, unlike active Barren Island.
+- **Saddle Peak** – Highest point of Andaman and Nicobar Islands; located in North Andaman.
+- **Indira Point** – Southernmost point of India; Great Nicobar Island.
+- **Pitti Island** – Important bird sanctuary in Lakshadweep.
 - Lakshadweep islands are mainly **coral atolls**.
 
 ## Part 2: Physiography of Andhra Pradesh
@@ -439,11 +445,11 @@ Highest priority for APPSC Group 2: state geography, hill ranges, coastal plains
 
 | Particular                      | Important fact                                    |
 | ------------------------------- | ------------------------------------------------- |
-| Latitudinal extent              | **12Â°37â€² N â€“ 19Â°55â€² N** (commonly quoted)         |
-| Longitudinal extent             | **76Â°45â€² E â€“ 84Â°46â€² E**                           |
+| Latitudinal extent              | **12°41′ N – 19°07′ N**                     |
+| Longitudinal extent              | **77°00′ E – 84°40′ E**                     |
 | Area                            | Approximately 1,62,968 sq. km                     |
-| Coastline â€“ older figure        | **973.7 km (approximately 974 km)**               |
-| Coastline â€“ revised 2025 figure | **1,053.07 km**                                   |
+| Coastline – older figure        | **973.7 km (approximately 974 km)**               |
+| Coastline – revised 2025 figure | **1,053.07 km**                                   |
 | Old coastline ranking           | 2nd among Indian states                           |
 | Revised coastline ranking       | 3rd among Indian states                           |
 | Eastern boundary                | Bay of Bengal                                     |
@@ -452,7 +458,7 @@ Highest priority for APPSC Group 2: state geography, hill ranges, coastal plains
 | Southern boundary               | Tamil Nadu                                        |
 | Physiographic divisions         | Coastal Plains, Eastern Ghats, Western Pediplains |
 
-**Important 2025 update â€“ Coastline trap**
+**Important 2025 update – Coastline trap**
 
 The traditional APPSC study figure is **974 km and second longest** (after Gujarat). However, the Government revised India's coastline measurement in 2025.
 
@@ -467,13 +473,11 @@ Therefore:
 - Older examination material: AP = **974 km, second longest**.
 - Revised official measurement: AP = **1,053.07 km, third longest**.
 
-Read the wording of the question carefully.&#x20;
-
-Ministry of Earth Sciences+2
+Read the wording of the question carefully.
 
 #### 1.2 Coastal Districts of Andhra Pradesh
 
-**Current administrative arrangement: 12 coastal districts** (out of 26 districts).
+**District-count update:** Andhra Pradesh had 26 districts from April 2022 through December 2025. Markapuram and Polavaram districts were formed on 31 December 2025, bringing the total to 28. The state has 12 coastal districts.
 
 | North to South | Coastal districts           |
 | -------------- | --------------------------- |
@@ -505,7 +509,7 @@ Ministry of Earth Sciences+2
 | Eastern Ghats      | Middle belt             | Discontinuous hill ranges                 |
 | Western Pediplains | Interior western region | Undulating plateau and peneplain surfaces |
 
-**North-east to south-west:** The Coastal Plains and Eastern Ghats form elongated belts, while Western Pediplains occupy much of the interior.&#x20;
+**North-east to south-west:** The Coastal Plains and Eastern Ghats form elongated belts, while Western Pediplains occupy much of the interior.
 
 ### 3. Coastal Plains of Andhra Pradesh
 
@@ -515,7 +519,7 @@ Ministry of Earth Sciences+2
 | --------------------- | --------------------------------- | ------------------------------ |
 | Utkal / Kalinga Coast | Northern coastal region           | Odisha adjoining Srikakulam    |
 | Northern Circars      | Northern and central Andhra coast | Historical coastal division    |
-| Andhra Coast          | Central coastal Andhra            | Godavariâ€“Krishna delta region  |
+| Andhra Coast          | Central coastal Andhra            | Godavari–Krishna delta region  |
 | Coromandel Coast      | Southern coastal region           | Towards Nellore and Tamil Nadu |
 
 #### 3.2 Width and relief
@@ -523,7 +527,7 @@ Ministry of Earth Sciences+2
 - Coastal plains extend from **Kalingapatnam in the north to Pulicat in the south**.
 - Generally narrow in the northern and southern sections.
 - Widest around the **Godavari and Krishna deltas**.
-- The Godavariâ€“Krishna delta region forms a major continuous fertile coastal plain.
+- The Godavari–Krishna delta region forms a major continuous fertile coastal plain.
 - Coastal elevation increases gradually towards the interior.
 
 #### 3.3 Important Deltas
@@ -549,7 +553,7 @@ Ministry of Earth Sciences+2
 | Feature                | Kolleru Lake                        | Pulicat Lake                                                  |
 | ---------------------- | ----------------------------------- | ------------------------------------------------------------- |
 | Type                   | Freshwater lake                     | Brackish-water lagoon                                         |
-| Location               | Between Godavari and Krishna deltas | APâ€“Tamil Nadu border                                          |
+| Location               | Between Godavari and Krishna deltas | AP–Tamil Nadu border                                          |
 | Important districts    | Eluru and adjoining region          | Tirupati and Tamil Nadu                                       |
 | Important feature      | Ramsar wetland                      | Second-largest brackish-water lagoon in India (after Chilika) |
 | Important bird species | Migratory birds                     | Flamingos and migratory birds                                 |
@@ -563,8 +567,6 @@ Ministry of Earth Sciences+2
 
 ### 4. Eastern Ghats of Andhra Pradesh
 
-[outlooktraveller.com](https://www.outlooktraveller.com/destinations/india/ot-itinerary-your-two-day-guide-to-the-beautiful-araku-valley?utm_source=chatgpt.com)
-
 #### 4.1 General Characteristics
 
 - Eastern Ghats are **discontinuous and fragmented**.
@@ -573,7 +575,7 @@ Ministry of Earth Sciences+2
 - They extend through several districts of Andhra Pradesh.
 - The Godavari and Krishna valleys divide the hill systems into northern and southern sections.
 
-#### 4.2 Important Hill Ranges â€“ Region-wise
+#### 4.2 Important Hill Ranges – Region-wise
 
 | Hill range             | Region / District association            | Important identification      |
 | ---------------------- | ---------------------------------------- | ----------------------------- |
@@ -581,10 +583,13 @@ Ministry of Earth Sciences+2
 | Araku Hills            | Alluri Sitharama Raju district           | Araku Valley                  |
 | Ananthagiri Hills      | Visakhapatnam region                     | Coffee plantations            |
 | Papi Hills (Papikonda) | Godavari region                          | Godavari gorge                |
-| Kondapalli Hills       | Krishna region                           | Kondapalli toys and fort      |
-| Nallamala Hills        | Nandyal, Markapuram and adjoining region | Srisailam                     |
-| Erramala Hills         | Kurnoolâ€“Nandyal region                   | Western side of Nallamala     |
-| Velikonda Hills        | Nelloreâ€“Kadapa region                    | Eastern ridge                 |
+| Kondapalli Hills       | NTR district                            | Kondapalli toys and fort      |
+| Kondaveedu Hills       | Palnadu district                        | Historic hill fort            |
+| Mogalarajapuram Hills  | NTR district (Vijayawada)               | Urban hill caves               |
+| Indrakeeladri Hills    | NTR district (Vijayawada)               | Kanaka Durga temple            |
+| Nallamala Hills        | Nandyal, Prakasam, Palnadu and Markapuram districts | Srisailam                     |
+| Erramala Hills         | Kurnool–Nandyal region                   | Western side of Nallamala     |
+| Velikonda Hills        | Nellore–Kadapa region                    | Eastern ridge                 |
 | Palakonda Hills        | Kadapa region                            | Southern Eastern Ghats        |
 | Seshachalam Hills      | Tirupati region                          | Tirumala hills                |
 | Horsley Hills          | Annamayya district                       | Hill station near Madanapalle |
@@ -596,7 +601,7 @@ Must memorise
 
 | Peak                        | Height (approx.) | Location / Identification   |
 | --------------------------- | ---------------- | --------------------------- |
-| **Arma Konda / Jindhagada** | 1,680â€“1,690 m    | Arakuâ€“Madugula Konda region |
+| **Arma Konda / Jindhagada** | 1,680–1,690 m | Alluri Sitharama Raju district (ASR), Araku–Madugula Konda region |
 | **Sinkram Gutta**           | 1,620 m          | Northern Eastern Ghats      |
 | **Galikonda**               | 1,643 m          | Araku region                |
 
@@ -605,8 +610,7 @@ Must memorise
 - Arma Konda / Jindhagada = **Highest peak of Andhra Pradesh**.
 - Arma Konda = **Highest peak of Eastern Ghats**.
 - Galikonda and Sinkram Gutta are other important high peaks of the northern Eastern Ghats.
-- Different publications quote Arma Konda's elevation as 1,680 m or 1,690 m.&#x20;
-samagrashiksha.ap.gov.in+2
+- Different publications quote Arma Konda's elevation as 1,680 m or 1,690 m.
 
 #### 4.4 Nallamala and Other Southern Hill Ranges
 
@@ -617,23 +621,21 @@ samagrashiksha.ap.gov.in+2
 | Velikonda   | Eastern side of the southern hill system            |
 | Lankamala   | Kadapa region                                       |
 | Palakonda   | Southern hill system; continues towards Seshachalam |
-| Seshachalam | Tirumalaâ€“Tirupati region                            |
+| Seshachalam | Tirumala–Tirupati region                            |
 
 **North-to-South revision sequence (southern hill systems):**
 
-Nallamala â†’ Lankamala / Palakonda â†’ Seshachalam.
+Nallamala → Lankamala / Palakonda → Seshachalam.
 
 **Additional geographical points**
 
 - Erramala lies west of Nallamala; do not insert it into the eastern ridge sequence.
 - Velikonda is an eastern ridge.
 - Seshachalam is famous for **Red Sanders**.
-- Nallamala is associated with **Srisailam** and the Nagarjunasagarâ€“Srisailam Tiger Reserve.
+- Nallamala is associated with **Srisailam** and the Nagarjunasagar–Srisailam Tiger Reserve.
 - Papikonda is associated with the **Godavari gorge**.
 
 ### 5. Rayalaseema / Western Pediplains
-
-[team-bhp.com](https://www.team-bhp.com/forum/travelogues/131255-brief-rayalaseema-sojourn.html?utm_source=chatgpt.com)
 
 #### 5.1 Major Characteristics
 
@@ -642,7 +644,7 @@ Nallamala â†’ Lankamala / Palakonda â†’ Seshachalam.
 | Location            | Western interior Andhra Pradesh                                                        |
 | Relief              | Undulating plateau and pediplains                                                      |
 | Surface             | Rocky and gently rolling                                                               |
-| Elevation           | Mostly 150â€“600 m                                                                       |
+| Elevation           | Mostly 150–600 m                                                                       |
 | Climate             | Comparatively dry                                                                      |
 | Major soils         | Red soils and black soils                                                              |
 | Important districts | Anantapur, Sri Sathya Sai, Kurnool, Nandyal, YSR Kadapa, Annamayya and Chittoor region |
@@ -657,7 +659,7 @@ Nallamala â†’ Lankamala / Palakonda â†’ Seshachalam.
 
 **Exam point:** Western Pediplains are a major physiographic unit of Andhra Pradesh.
 
-#### 5.3 Anantapurâ€“Chittoor Plateau
+#### 5.3 Anantapur–Chittoor Plateau
 
 - Forms part of the interior plateau region.
 - Characterised by rocky and undulating terrain.
@@ -666,8 +668,6 @@ Nallamala â†’ Lankamala / Palakonda â†’ Seshachalam.
 - Horsley Hills are located in the Annamayya district, near Madanapalle.
 
 #### 5.4 Cuddapah Basin
-
-[liamtra.com](https://liamtra.com/blog/know-everything-about-grand-canyon-of-india/?utm_source=chatgpt.com)
 
 | Feature                         | Important fact                                                 |
 | ------------------------------- | -------------------------------------------------------------- |
@@ -691,10 +691,10 @@ Nallamala â†’ Lankamala / Palakonda â†’ Seshachalam.
 
 | No. | Common trap                                  | Correct fact                                             |
 | --- | -------------------------------------------- | -------------------------------------------------------- |
-| 1   | Anamudi is the highest peak of Eastern Ghats | **Anamudi â€“ Western Ghats; Arma Konda â€“ Eastern Ghats**  |
-| 2   | Doddabetta is in Anaimalai Hills             | **Doddabetta â€“ Nilgiri Hills**                           |
-| 3   | Guru Shikhar is in Satpura                   | **Guru Shikhar â€“ Aravalli Range**                        |
-| 4   | Nathu La is in Arunachal Pradesh             | **Nathu La â€“ Sikkim**                                    |
+| 1   | Anamudi is the highest peak of Eastern Ghats | **Anamudi – Western Ghats; Arma Konda – Eastern Ghats**  |
+| 2   | Doddabetta is in Anaimalai Hills             | **Doddabetta – Nilgiri Hills**                           |
+| 3   | Guru Shikhar is in Satpura                   | **Guru Shikhar – Aravalli Range**                        |
+| 4   | Nathu La is in Arunachal Pradesh             | **Nathu La – Sikkim**                                    |
 | 5   | Erramala is east of Nallamala                | **Erramala lies west of Nallamala; Velikonda lies east** |
 
 #### Additional high-probability traps
@@ -707,8 +707,8 @@ Nallamala â†’ Lankamala / Palakonda â†’ Seshachalam.
 | Western Ghats are discontinuous                   | Eastern Ghats are discontinuous                               |
 | Kolleru is a brackish-water lake                  | Kolleru is freshwater                                         |
 | Pulicat is a freshwater lake                      | Pulicat is brackish water                                     |
-| 9Â° Channel separates Andaman and Nicobar          | 10Â° Channel separates Andaman and Nicobar                     |
-| 10Â° Channel separates Minicoy                     | 9Â° Channel separates Minicoy from the rest of Lakshadweep     |
+| 9° Channel separates Andaman and Nicobar          | 10° Channel separates Andaman and Nicobar                     |
+| 10° Channel separates Minicoy                     | 9° Channel separates Minicoy from the rest of Lakshadweep     |
 | Arma Konda is in Nallamala                        | Arma Konda is in northern Eastern Ghats                       |
 | Godavari flows through Nallamala                  | Godavari flows through Papikonda gorge                        |
 | AP has 9 coastal districts currently              | AP has 12 coastal districts under the 26-district arrangement |
@@ -716,7 +716,7 @@ Nallamala â†’ Lankamala / Palakonda â†’ Seshachalam.
 
 ### 2. Five Rapid-Fire APPSC PYQ-Style MCQs
 
-**Practice test â€“ 5 questions**
+**Practice test – 5 questions**
 
 **Q1. Which of the following is the correct west-to-east sequence of states crossed by the Tropic of Cancer?**
 
@@ -730,23 +730,23 @@ D. Rajasthan, Madhya Pradesh, Gujarat, West Bengal
 
 **Q2. Which of the following Himalayan regional divisions is correctly matched with its bounding rivers?**
 
-A. Kumaon Himalayas â€“ Indus and Sutlej
+A. Kumaon Himalayas – Indus and Sutlej
 
-B. Nepal Himalayas â€“ Sutlej and Kali
+B. Nepal Himalayas – Sutlej and Kali
 
-C. Assam Himalayas â€“ Teesta and Dihang
+C. Assam Himalayas – Teesta and Dihang
 
-D. Punjab Himalayas â€“ Kali and Teesta
+D. Punjab Himalayas – Kali and Teesta
 
 **Q3. Which of the following pairs is correctly matched?**
 
-A. Anamudi â€“ Eastern Ghats
+A. Anamudi – Eastern Ghats
 
-B. Doddabetta â€“ Nilgiri Hills
+B. Doddabetta – Nilgiri Hills
 
-C. Guru Shikhar â€“ Satpura
+C. Guru Shikhar – Satpura
 
-D. Dhupgarh â€“ Aravalli
+D. Dhupgarh – Aravalli
 
 **Q4. Which lake is located between the Godavari and Krishna deltas?**
 
@@ -768,21 +768,22 @@ C. Pulicat Lake is a freshwater lake
 
 D. Western Pediplains lie east of the Eastern Ghats
 
+**Answer key:** 1-B, 2-C, 3-B, 4-C, 5-B
+
 ### 3. Last-Minute Revision Sheet
 
 These are the facts to revise immediately before the examination.
 
 | Question clue                      | Answer                                            |
 | ---------------------------------- | ------------------------------------------------- |
-| Standard Meridian of India         | 82Â°30â€² E                                          |
+| Standard Meridian of India         | 82°30′ E                                          |
 | Tropic of Cancer states            | 8                                                 |
 | Southernmost point of India        | Indira Point                                      |
 | Highest peak of Western Ghats      | Anamudi                                           |
-| Highest peak of Eastern Ghats      | Arma Konda                                        |
+| Highest peak of Eastern Ghats and Andhra Pradesh | Arma Konda / Jindhagada                    |
 | Highest peak of Aravalli           | Guru Shikhar                                      |
 | Highest peak of Satpura            | Dhupgarh                                          |
 | Highest peak of Nilgiri            | Doddabetta                                        |
-| Highest peak of Andhra Pradesh     | Arma Konda / Jindhagada                           |
 | Old alluvium                       | Bhangar                                           |
 | New alluvium                       | Khadar                                            |
 | Pebble belt                        | Bhabar                                            |
@@ -790,9 +791,9 @@ These are the facts to revise immediately before the examination.
 | Pass in Sikkim                     | Nathu La                                          |
 | Pass in Himachal Pradesh           | Shipki La                                         |
 | Pass in Uttarakhand                | Lipulekh                                          |
-| 8Â° Channel                         | Minicoyâ€“Maldives                                  |
-| 9Â° Channel                         | Minicoyâ€“Lakshadweep                               |
-| 10Â° Channel                        | Andamanâ€“Nicobar                                   |
+| 8° Channel                         | Minicoy–Maldives                                  |
+| 9° Channel                         | Minicoy–Lakshadweep                               |
+| 10° Channel                        | Little Andaman–Car Nicobar (Andaman–Nicobar groups) |
 | Active volcano                     | Barren Island                                     |
 | Highest point of Andaman           | Saddle Peak                                       |
 | Freshwater lake of AP              | Kolleru                                           |
@@ -800,7 +801,6 @@ These are the facts to revise immediately before the examination.
 | Godavari gorge                     | Papikonda                                         |
 | Nallamala                          | Srisailam                                         |
 | Seshachalam                        | Tirumala                                          |
-| Highest peak of AP                 | Arma Konda                                        |
 | AP's three physiographic divisions | Coastal Plains, Eastern Ghats, Western Pediplains |
 | River at Gandikota Gorge           | Pennar                                            |
 
@@ -808,11 +808,10 @@ These are the facts to revise immediately before the examination.
 
 The following references are particularly useful for revising this chapter:
 
-1. [NCERT â€“ Physical Features of India](https://www.ncert.nic.in/textbook/pdf/iess102.pdf?utm_source=chatgpt.com#page=1) â€“ Himalayan divisions and major physiographic divisions.
-2. [NCERT â€“ Structure and Physiography](https://ncert.nic.in/textbook/pdf/kegy102.pdf?utm_source=chatgpt.com#page=5) â€“ Northern Plains and alluvial divisions.
-3. [Telangana SCERT â€“ India Relief Features](https://scert.telangana.gov.in/pdf/publication/ebooks2019/10th%20social%20em.pdf?utm_source=chatgpt.com#page=22) â€“ Western and Eastern Ghats and important peaks.
-4. [Central Ground Water Board â€“ Andhra Pradesh Yearbook](https://gwdata.cgwb.gov.in/download/Yearbook/Andhra%20Pradesh_GWYB%202023-24.pdf?utm_source=chatgpt.com#page=14) â€“ AP physiography and hill ranges.
-5. [Government of India â€“ Revised coastline measurements, 2025](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2198800\&lang=2\&reg=3\&utm_source=chatgpt.com) â€“ Updated AP coastline ranking.
+1. [NCERT – Physical Features of India](https://www.ncert.nic.in/textbook/pdf/iess102.pdf?utm_source=chatgpt.com#page=1) – Himalayan divisions and major physiographic divisions.
+2. [NCERT – Structure and Physiography](https://ncert.nic.in/textbook/pdf/kegy102.pdf?utm_source=chatgpt.com#page=5) – Northern Plains and alluvial divisions.
+3. [Telangana SCERT – India Relief Features](https://scert.telangana.gov.in/pdf/publication/ebooks2019/10th%20social%20em.pdf?utm_source=chatgpt.com#page=22) – Western and Eastern Ghats and important peaks.
+4. [Central Ground Water Board – Andhra Pradesh Yearbook](https://gwdata.cgwb.gov.in/download/Yearbook/Andhra%20Pradesh_GWYB%202023-24.pdf?utm_source=chatgpt.com#page=14) – AP physiography and hill ranges.
+5. [Government of India – Revised coastline measurements, 2025](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2198800\&lang=2\&reg=3\&utm_source=chatgpt.com) – Updated AP coastline ranking.
 
-**Important exam strategy:** Give extra revision time to (1) Himalayan river boundaries, (2) mountain passes and states, (3) peakâ€“range matching, (4) Bhabarâ€“Teraiâ€“Bhangarâ€“Khadar differences, and (5) Andhra Pradesh hill ranges and lakes.
-
+**Important exam strategy:** Give extra revision time to (1) Himalayan river boundaries, (2) mountain passes and states, (3) peak–range matching, (4) Bhabar–Terai–Bhangar–Khadar differences, and (5) Andhra Pradesh hill ranges and lakes.
