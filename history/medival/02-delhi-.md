@@ -1,9 +1,5 @@
 ﻿# **DELHI SULTANATE (1206–1526 AD)**
 
-APPSC GROUP 2 PRELIMS | INDIAN HISTORY | COMPLETE REVISION NOTES
-
-**Exam focus:** Dynastic chronology, original names and titles, administrative departments, revenue terminology, Alauddin Khalji's reforms, Muhammad bin Tughlaq's experiments, Sufi saints, monuments, and author–book matching.
-
 ## **1. Dynastic Chronology & Key Rulers**
 
 ### **1.1 Five dynasties of the Delhi Sultanate**
@@ -16,11 +12,10 @@ APPSC GROUP 2 PRELIMS | INDIAN HISTORY | COMPLETE REVISION NOTES
 | Sayyid         | 1414–1451 | Khizr Khan              | Alauddin Alam Shah     |
 | Lodi           | 1451–1526 | Bahlul Lodi             | Ibrahim Lodi           |
 
-*The Slave dynasty's terminal phase needs a little care: Kaiqubad was the last effective Sultan of the Mamluk line, while his successor Kayumars was briefly proclaimed before Khalji rule began.*
 
 **Important chronology:**
 
-- **1206:** Qutb-ud-din Aibak established independent Turkish rule after Muhammad Ghori's death.
+
 - **1398:** Timur invaded India during the reign of Nasiruddin Mahmud Tughlaq.: Before leaving, Timur appointed Khizr Khan as his governor of Multan, who later captured Delhi in 1414 to found the Sayyid dynasty,
 
 - **1526:** Babur defeated Ibrahim Lodi in the First Battle of Panipat. Delhi Sultanate rule ended and Mughal rule began.
@@ -31,146 +26,105 @@ APPSC GROUP 2 PRELIMS | INDIAN HISTORY | COMPLETE REVISION NOTES
 
 - Originally a Turkish slave of Muhammad Ghori.
 - Received the title **Malik** and later became a commander.
-- Established independent rule in Delhi in 1206.
+- 1206: Qutb-ud-din Aibak established independent Turkish rule after Muhammad Ghori's death.
 - Popularly known as **Lakh Baksh** – giver of lakhs (generous donor).
 - Built:
   - Quwwat-ul-Islam Mosque, Delhi.
-  - Adhai Din Ka Jhonpra, Ajmer.
+  - Adhai Din Ka Jhonpra, Ajmer n-  Originally built as a Sanskrit college by the Chahamana king Vigraharaja IV, Qutb ud-Din Aibak converted it into a mosque in 1199 CE.
 - Started the construction of Qutb Minar.
 - Died while playing Chaugan (polo) at Lahore in 1210.
 
-**Important rulers**
+Iltutmish (r. 1211–1236) – Important Facts
+• Real Consolidator: Regarded as the true founder/consolidator of the Delhi Sultanate.
+• Capital Shift: Moved the administrative capital from Lahore to Delhi, establishing Delhi as the permanent political center.
+• Caliph’s Recognition (1229): Received the Mansur (letter of investiture) from the Abbasid Caliph of Baghdad, giving his rule legal and religious legitimacy.
+• Turkan-i-Chahalgani (The Forty): Organized a loyal elite corps of 40 Turkic slave-nobles (Chalisa) to strengthen royal control.
+• Iqta System: Institutionalized the Iqta system, dividing the empire into land assignments (Iqtas) granted to officers (Iqtadars) in lieu of cash salaries.
+• Coinage Reform: Introduced standard Arabic coins—the Silver Tanka and Copper Jital.
+• Architecture: Completed the construction of the Qutb Minar in Delhi.
+(Optional quick additions if you want full exam coverage: saved India from Genghis Khan in 1221, built Sultan Ghari—the first Islamic tomb in India—and nominated Razia Sultan as his successor.)
 
-| Ruler        | Period    | Important contributions                                                                |
-| ------------ | --------- | -------------------------------------------------------------------------------------- |
-| Aibak        | 1206–1210 | Founded Mamluk rule; began Qutb Minar                                                  |
-| Iltutmish    | 1211–1236 | Consolidated Sultanate; completed Qutb Minar; introduced silver Tanka and copper Jital |
-| Razia Sultan | 1236–1240 | First and only woman to rule Delhi as Sultan                                           |
-| Balban       | 1266–1287 | Strong monarchy; blood and iron policy; court ceremonies                               |
+### Razia Sultan (r. 1236–1240)
+* Daughter of Iltutmish - Ruled from 1236 to 1240.
+* **First and only female Muslim ruler** to sit on the throne of Delhi.
+* Preferred the title **Sultan**, rather than *Sultana*.
+* **Discarded the veil (*purdah*)**, wore male royal attire (*qaba* and *kulah*), and held open court.
+* Faced opposition from Turkish nobles (*Turkan-i-Chahalgani*).
+* Her association with Abyssinian noble **Jamaluddin Yaqut** contributed to opposition among the Turkish aristocracy.
+* **Married Malik Altunia** (Governor of Bhatinda) after his rebellion to reclaim her throne, before being defeated and killed near **Kaithal** in 1240.
 
-**Iltutmish – important facts**
 
-- Real consolidator of the Delhi Sultanate.
-- Received formal recognition from the Abbasid Caliph in 1229.
-- Organised the **Turkan-i-Chahalgani (Group of Forty)**.
-  - A group of forty powerful Turkish nobles.
-  - Helped the Sultan initially.
-  - Later became a threat to royal authority.
-- Introduced:
-  - Silver **Tanka**.
-  - Copper **Jital**.
-- Completed Qutb Minar.
-- Shifted the capital's administrative centre firmly to Delhi.
+### Ghiyas-ud-Din Balban (r. 1266–1287)
+* **Original Name & Title:** Bahauddin; titled **Ulugh Khan** before becoming Sultan.
+* **Blood and Iron Policy:** Suppressed rebellions ruthlessly and broke the power of the **Turkan-i-Chahalgani** (The Forty).
+* **Theory of Kingship:** Claimed the title **Zill-i-Ilahi** (*Shadow of God*) to assert divine royal authority.
+* **Court Etiquette:** Introduced **Sijda** (prostration) and **Paibos** (kissing the Sultan's feet) *(PYQ note: introduced by Balban, not Alauddin Khalji)*.
+* **Administration:** Created a strong spy network (*Barids*) and established a separate military department (**Diwan-i-Arz**).
 
-**Razia Sultan**
 
-- Daughter of Iltutmish.
-- Ruled from 1236 to 1240.
-- Preferred the title **Sultan**, rather than Sultana.
-- Faced opposition from Turkish nobles.
-- Her association with Abyssinian noble Jamaluddin Yaqut contributed to opposition among the Turkish aristocracy.
-- Defeated and killed in 1240.
+### **1.3 Khalji Dynasty (1290–1320)**
 
-**Balban (1266–1287)**
+#### Jalaluddin Firuz Khalji (r. 1290–1296)
 
-- Original name: **Bahauddin**.
-- Before becoming Sultan, he was known as **Ulugh Khan**, a title bestowed during Nasiruddin Mahmud's reign.
-- Followed the policy of **Blood and Iron**.
-- Strengthened monarchy and suppressed rebellious nobles.
-- Broke the power of the Turkan-i-Chahalgani.
-- Introduced strict court practices:
-  - **Sijda:** Prostration before the Sultan.
-  - **Paibos:** Kissing the Sultan's feet.
-- Claimed the title **Zill-i-Ilahi** – Shadow of God.
-- Emphasised the divine authority of kingship.
-- Maintained a strong intelligence network.
+-  **Alauddin Khalji**, assassinated him in 1296.
 
-PYQ distinction: Sijda and Paibos are associated with Balban, not Alauddin Khalji.
+#### Alauddin Khalji (r. 1296–1316)
 
-### **1.3 Khalji dynasty (1290–1320)**
+| Particular | Fact |
+| :--- | :--- |
+| **Title** | **Sikandar-i-Sani** (Second Alexander) |
+| **Southern commander** | **Malik Kafur**, who led campaigns into the Deccan and South India- Origins: Bought for 1,000 dinars during Alauddin Khalji's Gujarat campaign (1299), earning him the famous title **Hazar Dinari**. |
+| **Capital** | **Siri**, a fortified city in Delhi |
+| **Monuments** | **Alai Darwaza**, completed in 1311; **Alai Minar**, left unfinished |
 
-**Founder: Jalaluddin Firuz Khalji (1290–1296)**
 
-- Established Khalji rule in 1290.
-- Adopted a relatively conciliatory approach towards nobles and opponents.
-- Was killed by his nephew Alauddin Khalji in 1296.
+- **Market reforms:** Introduced strict **price controls** to support a large standing army at lower cost. 
+- The **Shahna-i-Mandi** supervised the markets. [ mandi menas market ]
+- **Military reforms:** He was the first Delhi Sultan to pay soldiers in cash. He also introduced **Dagh** (branding horses) and **Chehra** (descriptive rolls of soldiers).
+- **Revenue reforms:** Introduced systematic land measurement (**Masahat**) for revenue assessment, with cultivated area recorded in units such as the **Bigha** and **Biswa**.
 
-**Alauddin Khalji (1296–1316)**
+#### Later Khalji rulers
 
-| Particular                               | Fact                               |
-| ---------------------------------------- | ---------------------------------- |
-| Original name                            | Ali Gurshasp                       |
-| Other title                              | Sikandar-i-Sani (Second Alexander) |
-| Uncle and predecessor                    | Jalaluddin Khalji                  |
-| Military commander in southern campaigns | Malik Kafur                        |
-| Capital city established                 | Siri                               |
-| Famous market policy                     | Price-control system               |
-| Military reforms                         | Dagh and Chehra                    |
-| Famous monument                          | Alai Darwaza                       |
+- **Khusrau Khan (1320):** Overthrew Mubarak Shah, but was defeated and killed by **Ghiyasuddin Tughlaq**, ending the Khalji dynasty.
 
-**Major contributions**
 
-- Expanded the Sultanate into Gujarat, Rajasthan, the Deccan and South India.
-- Defeated repeated Mongol invasions.
-- Established a large standing army.
-- Introduced strict market regulations.
-- Introduced Dagh and Chehra military systems.
-- Established Siri as a fortified capital.
-- Started Alai Minar, which remained unfinished.
-- Built Alai Darwaza.
 
-**Other important Khalji rulers**
+### 1.4 Tughlaq Dynasty (1320–1414)
 
-- Qutbuddin Mubarak Shah (1316–1320): Last effective Khalji Sultan.
-- Khusrau Khan: Defeated Mubarak Shah and briefly occupied the throne in 1320; overthrown by Ghiyasuddin Tughlaq.
+#### Ghiyasuddin Tughlaq (r. 1320–1325)
+* **Founder:** Ghazi Malik; founded the Tughlaq dynasty and built the fortified city of **Tughlaqabad**.
 
-### **1.4 Tughlaq dynasty (1320–1414)**
+#### Muhammad bin Tughlaq (r. 1325–1351)
 
-**Founder: Ghiyasuddin Tughlaq (1320–1325)**
+| Particular | Fact |
+| :--- | :--- |
+| **Original Name & Title** | Jauna Khan; titled **Ulugh Khan** before becoming Sultan |
 
-- Original name: **Ghazi Malik**.
-- Established the Tughlaq dynasty.
-- Built Tughlaqabad Fort.
-- Followed a comparatively moderate revenue policy compared with Alauddin Khalji.
-- Died in 1325.
+| **Agricultural Department** | **Diwan-i-Amir-i-Kohi** (created to improve farming and give loans/*Sondhar*) |
+| **Foreign Traveller** | **Ibn Battuta** (Moroccan traveller; wrote *Rihla*; appointed Qazi of Delhi) |
 
-**Muhammad bin Tughlaq (1325–1351)**
+* **Five Ambitious Experiments (All Failed):**
+  1. **Capital Transfer (1327):** Shifted capital from **Delhi to Daulatabad** (Devagiri) for better control of the Deccan, then reversed it due to water scarcity and northern unrest.
+  2. **Token Currency (1329):** Issued **bronze/copper coins** equal in value to silver *Tankas*, leading to widespread counterfeiting.
+  3. **Doab Taxation:** Raised land taxes in the fertile **Ganga-Yamuna Doab** during a severe famine, sparking peasant revolts.
+  4. **Khorasan Expedition:** Raised a huge army to invade Central Asia, then disbanded it, draining the treasury.
+  5. **Qarachil Expedition:** Sent an army into the Himalayas (Kumaon region), resulting in heavy casualties.
 
-| Particular              | Fact                                 |
-| ----------------------- | ------------------------------------ |
-| Original name           | Juna Khan                            |
-| Other title             | Ulugh Khan                           |
-| Father                  | Ghiyasuddin Tughlaq                  |
-| Famous for              | Ambitious administrative experiments |
-| Capital transfer        | Delhi to Daulatabad                  |
-| Token currency          | Copper and brass token money         |
-| Agricultural department | Diwan-i-Kohi                         |
-| Famous traveller        | Ibn Battuta                          |
+#### Firoz Shah Tughlaq (r. 1351–1388)
+* **Welfare & New Departments:**
+  * **Diwan-i-Khairat:** Charity department (aided poor families and girls' marriages).
+  * **Diwan-i-Bandagan:** Department for slaves (maintained ~1,80,000 slaves).
+  * **Dar-ul-Shifa:** Free public hospital in Delhi.
+* **Irrigation & Towns:** Built major irrigation canals (including the Yamuna canal) and founded **Firozabad, Hisar, Fatehabad, and Jaunpur** (named after Jauna Khan).
+* **Tax Reforms:** Abolished 24 harsh taxes and kept only four Islamic taxes (*Kharaj, Khams, Jizya, Zakat*); imposed **Jizya** separately on Brahmins and levied an irrigation tax (*Haqq-i-Sharb*).
+* **Architecture & Culture:**
+  * Repaired the top storey of **Qutb Minar** after lightning damage and built **Firoz Shah Kotla**.
+  * Transported two **Ashokan pillars** from **Topra** and **Meerut** to Delhi.
+  * Wrote his autobiography, **Futuhat-i-Firoz Shahi**.
 
-**Important contributions**
+#### End of the Dynasty
+* **Nasiruddin Mahmud Tughlaq (r. 1394–1413):** Last Tughlaq ruler; **Timur invaded Delhi in 1398** during his reign.
 
-- Attempted to shift the capital from Delhi to Daulatabad.
-- Introduced token currency.
-- Increased taxation in the Doab region.
-- Established Diwan-i-Kohi for agricultural development.
-- Planned expeditions towards Khorasan and Qarachil.
-- His experiments faced serious administrative and financial difficulties.
-
-**Firoz Shah Tughlaq (1351–1388)**
-
-- Introduced several public welfare measures.
-- Constructed canals for irrigation.
-- Established **Diwan-i-Khairat** for charity.
-- Established **Diwan-i-Bandagan** for slaves.
-- Founded new towns, including:
-  - Firozabad.
-  - Hisar.
-  - Jaunpur (traditionally associated with his period and named after Muhammad bin Tughlaq).
-- Repaired Qutb Minar after lightning damage.
-- Built Firoz Shah Kotla.
-- Constructed a madrasa and royal tomb complex at Hauz Khas.
-- Brought Ashokan pillars from Topra and Meerut to Delhi.
-- Authored **Futuhat-i-Firoz Shahi**, an account of his achievements and policies.
 
 ### **1.5 Sayyid dynasty (1414–1451)**
 
